@@ -1,61 +1,59 @@
 ## 1. Introduction
 
-As DeepSeek continues to evolve, more and more developers are applying it to their daily development work. The plugin architecture of DeepSeek Harness (DSH) also gives developers plenty of room to extend it, and the open-source community has built many practical tools around different development needs.
+As DeepSeek continues to evolve, more developers are incorporating it into their everyday development work. The plugin-based architecture of DeepSeek Harness (DSH) offers considerable room for extension, and the open-source community has introduced numerous practical tools for different development needs.
 
-In the r/DeepSeek community on Reddit, we often see discussions like this: [Which plugins are worth using in DeepSeek Harness?](https://www.reddit.com/r/DeepSeek/comments/1xakeuy/which_plugins_are_the_best_in_deepseek_harness/) Developers want to extend their agents' capabilities with different tools and improve their day-to-day development efficiency.
+In Reddit's r/DeepSeek community, discussions such as [Which DeepSeek Harness plugins are worth using?](https://www.reddit.com/r/DeepSeek/comments/1xakeuy/which_plugins_are_the_best_in_deepseek_harness/) are common. Developers want to extend their agents' capabilities with different tools and make everyday development more efficient.
 
 ![image](https://static-docs.nocobase.com/image-b0rtiq.png)
 
-While browsing the [dsh-plugin Topic](https://github.com/topics/dsh-plugin?o=desc&s=stars) on GitHub, we also found many open-source projects worth watching. They include mobile and desktop clients for DeepSeek Harness, tools for AI agent memory management, knowledge retrieval and multi-agent orchestration, and platforms for software development, product design and enterprise application building.
+While browsing GitHub's [dsh-plugin topic](https://github.com/topics/dsh-plugin?o=desc&s=stars), we also found many open-source projects worth exploring. They include mobile and desktop clients for DeepSeek Harness, tools for AI agent memory management, knowledge retrieval and multi-agent orchestration, as well as platforms for software development, product design and enterprise application development.
 
-These projects apply AI to more specific development and business scenarios. Developers can choose tools that fit their actual needs and incorporate them into their existing workflows.
+These projects bring AI capabilities to more specific development and business scenarios. Developers can select tools that meet their actual needs and integrate them into existing workflows.
 
-This article selects 12 open-source projects worth watching and introduces their product positioning, core features and use cases, to help you find AI tools that suit you or your team.
-
----
-
-💬 Hi! You're reading the NocoBase blog. NocoBase is an open-source platform for enterprise application development that lets AI take part in building and continuously improving business systems. Learn more about us on [GitHub](https://github.com/nocobase/nocobase).
+In this article, we introduce 12 noteworthy open-source projects, covering their purpose, core features and use cases to help you find AI tools that suit you or your team.
 
 ---
 
+💬 Hi there! You are reading the NocoBase blog. NocoBase is an open-source platform for enterprise application development that lets AI take part in building and continuously improving business systems. Come and find us on [GitHub](https://github.com/nocobase/nocobase).
 
+---
 
 ## 2. What Is DeepSeek Harness (DSH)?
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) is an open-source agent harness from DeepSeek. It uses a plugin-centric architecture and is built on the idea of Everything is a Plugin.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) is an open-source agent harness from DeepSeek, built around a plugin-based architecture with the design philosophy “Everything is a Plugin.”
 
 ![DeepSeek Harness official banner: Everything is a Plugin](https://repository-images.githubusercontent.com/1333065091/05ca062c-0277-415c-90b5-f43277f73436)
 
-To understand DeepSeek Harness, it helps to first look at the relationship between large language models and agent harnesses.
+To understand DeepSeek Harness, it helps to first understand the relationship between a large language model and an agent harness.
 
-A large language model understands user requests, reasons and generates content, while an agent harness provides the runtime environment a model needs to carry out tasks. It organizes tool calls, manages context and handles interaction with external resources.
+A large language model interprets user requirements, reasons and generates content. An agent harness provides the runtime environment the model needs to perform tasks, coordinating tool calls, managing context and interacting with external resources.
 
-For example, when you ask AI to analyze a codebase and modify one of its features, the model needs to fetch the relevant files, understand the project structure, call development tools and decide what to do next based on the results. All of this work depends on the harness.
+For example, when you ask AI to analyze a codebase and modify a feature, the model needs to retrieve relevant files, understand the project structure, invoke development tools and determine its next steps based on the results. All of this requires support from the harness.
 
-The plugin-based design of DeepSeek Harness lets developers extend an agent's capabilities for different tasks, for example by adding new tools, knowledge resources or interaction methods, without rebuilding the entire agent runtime.
+DeepSeek Harness's plugin-based design lets developers extend an agent's capabilities for different tasks, such as introducing new tools, knowledge resources or interaction methods, without rebuilding the entire agent runtime framework.
 
-## 3. Open-Source Projects Worth Watching Under the GitHub dsh-plugin Topic
+## 3. Open-Source Projects Worth Exploring Under GitHub's dsh-plugin Topic
 
-The projects below span enterprise application development, agent infrastructure, clients, knowledge management, information research and visual design.
+The following projects cover enterprise application development, agent infrastructure, clients, knowledge management, information research and visual design.
 
-You can start with the table to see what each project is mainly used for, then dig into the ones that interest you.
+Use the table below to get a quick overview of each project's purpose before exploring the tools that interest you.
 
-| Project | Primary Use | Best For | GitHub Stars |
-|---|---|---|---:|
-| [NocoBase](https://github.com/nocobase/nocobase) | Enterprise application development and governance | Enterprise IT teams, developers | 25.0k |
-| [DSH Go](https://github.com/ccch1mneyyy/dsh-go) | DeepSeek Harness mobile client | Developers, mobile workers | 33.7k |
-| [DSH Desktop](https://github.com/anywhere-labs/dsh-desktop) | DeepSeek Harness desktop client | AI agent users | 37.0k |
-| [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | AI diagram generation and editing | Developers, product managers | 37.2k |
-| [WeKnora](https://github.com/Tencent/WeKnora) | Enterprise knowledge base and RAG | Enterprise knowledge management teams | 38.4k |
-| [OpenViking](https://github.com/volcengine/OpenViking) | Agent context management | AI agent developers | 43.0k |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | Long-term agent memory | AI application developers | 64.0k |
-| [Last30Days](https://github.com/mvanhorn/last30days-skill) | Recent information retrieval and research | Researchers, marketing teams | 76.7k |
-| [Ruflo](https://github.com/ruvnet/ruflo) | Multi-agent orchestration and collaboration | Software development teams | 82.6k |
-| [Archify](https://github.com/tt-a1i/archify) | Software architecture analysis and visualization | Software architects, developers | 101.2k |
-| [Open Design](https://github.com/nexu-io/open-design) | AI design and prototyping | Designers, product teams | 110.0k |
-| [REA](https://github.com/morluto/rea) | AI-assisted reverse engineering | Software security researchers | 482k |
 
-*Note: GitHub Stars change over time. The figures above are preliminary research data and will be updated across the board before publication.*
+| Project                                                           | Primary Use                                       | Best For                              | GitHub Stars |
+| ----------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------- | -----------: |
+| [NocoBase](https://github.com/nocobase/nocobase)                  | Enterprise application development and governance | Enterprise IT teams and developers    |        25.0k |
+| [DSH Go](https://github.com/ccch1mneyyy/dsh-go)                   | DeepSeek Harness mobile client                    | Developers and mobile workers         |        33.7k |
+| [DSH Desktop](https://github.com/anywhere-labs/dsh-desktop)       | DeepSeek Harness desktop client                   | AI agent users                        |        37.0k |
+| [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | AI diagram generation and editing                 | Developers and product managers       |        37.2k |
+| [WeKnora](https://github.com/Tencent/WeKnora)                     | Enterprise knowledge bases and RAG                | Enterprise knowledge management teams |        38.4k |
+| [OpenViking](https://github.com/volcengine/OpenViking)            | Agent context management                          | AI agent developers                   |        43.0k |
+| [Hindsight](https://github.com/vectorize-io/hindsight)            | Agent long-term memory                            | AI application developers             |        64.0k |
+| [Last30Days](https://github.com/mvanhorn/last30days-skill)        | Recent information retrieval and research         | Researchers and marketing teams       |        76.7k |
+| [Ruflo](https://github.com/ruvnet/ruflo)                          | Multi-agent orchestration and collaboration       | Software development teams            |        82.6k |
+| [Archify](https://github.com/tt-a1i/archify)                      | Software architecture analysis and visualization  | Software architects and developers    |       101.2k |
+| [Open Design](https://github.com/nexu-io/open-design)             | AI design and prototyping                         | Designers and product teams           |       110.0k |
+| [REA](https://github.com/morluto/rea)                             | AI-assisted reverse engineering                   | Software security researchers         |         482k |
+
 
 ### 1. NocoBase
 
@@ -63,350 +61,348 @@ You can start with the table to see what each project is mainly used for, then d
 - **Website:** [https://www.nocobase.com/](https://www.nocobase.com/)
 - **GitHub Stars:** 25.0k
 
-![Customer list in a CRM app built on NocoBase, with status, sales owner and next follow-up](https://docs.nocobase.com/assets/core/tutorials/crm/customer-list-en.png)
+![NocoBase role editor: configuring permissions for business operations and data scopes](https://docs.nocobase.com/assets/core/developing-apps/authentication-and-permissions/permissions.png)
 
 NocoBase is an open-source platform for enterprise application development that lets AI take part in building and continuously improving business systems.
 
-With a coding agent, developers can quickly turn business requirements into a working application. But for business systems meant to be used for years, development also involves data management, permission control, business processes, system integration and ongoing maintenance. If every application is built from scratch, these common capabilities tend to be rebuilt over and over.
+With a Coding Agent, developers can quickly turn business requirements into working applications. However, business systems intended for long-term use also require data management, access control, business processes, system integration and ongoing maintenance. When every application is built from scratch, these common capabilities often have to be implemented repeatedly.
 
-NocoBase provides a shared development foundation for enterprise applications and uses development standards and Skills to guide coding agents in building business applications on top of it. Developers can connect the AI agent they already use and develop or extend applications based on actual business needs.
+NocoBase provides a unified development foundation for enterprise applications and guides Coding Agents in building on it through development conventions and Skills. Developers can connect the AI agents they already use and develop or extend applications according to actual business requirements.
 
-While reusing common capabilities, NocoBase keeps the flexibility of code development. Different applications can have their own business logic, interfaces and interactions, and developers can customize them as needed without being constrained by fixed features or preset business templates.
+While enabling reuse of foundational capabilities, NocoBase retains the flexibility of code-based development. Each application can have its own business logic, interface and interactions, allowing developers to customize it without being constrained by fixed features or predefined business templates.
 
-![NocoBase role editor configuring business operations and record scopes](https://docs.nocobase.com/assets/core/developing-apps/authentication-and-permissions/permissions.png)
+**Core Features:**
 
-**Core features:**
+- **NocoBase Core:** Provides foundational enterprise application capabilities such as data, permissions, workflows and approvals, files and operation logs, allowing developers and Coding Agents to focus more on specific business requirements.
+  ![NocoBase order payment workflow definition with status and parameter settings](https://static-docs.nocobase.com/20261108090920.png)
+- **AI-assisted application development:** Provides development conventions and operational guidance to Coding Agents through Skills, supporting application creation, feature extensions and continuous improvement.
+- **NocoBase Studio:** Centrally organizes and manages Coding Agent development tasks, with task tracking, application previews, human acceptance and approval, and release management. Teams can participate in key development decisions and maintain oversight of application delivery.
+  ![NocoBase Studio task details: current step, agent notes and checks](https://static-docs.nocobase.com/studio-en-req-now-20261111-normal-2x.webp)
 
-- **NocoBase Core:** Provides foundational enterprise application capabilities such as data, permissions, workflows and approvals, files and operation logs, so developers and coding agents can focus more on specific business requirements.
-- **AI-assisted application development:** Skills give coding agents development standards and operational guidance, supporting application creation, feature extension and continuous improvement.
-- **NocoBase Studio:** Organizes and manages coding agents' development tasks in one place, with task tracking, application preview, human acceptance and approval, and release management, so teams can take part in key development decisions and stay in control of the delivery process.
+**Use Cases:**
 
-![NocoBase Studio issue view showing the current step, agent notes and checks](https://static-docs.nocobase.com/studio-en-req-now-20261111-normal-2x.webp)
+NocoBase is suitable for individual developers, software service providers and enterprise teams looking to build and manage business systems with AI.
 
-![NocoBase workflow definition for order payment, with states and parameter settings](https://static-docs.nocobase.com/20261108090920.png)
-
-**Use cases:**
-
-NocoBase suits individual developers, software vendors and enterprise teams that want to build and manage business systems with AI.
-
-- **Individuals and independent developers:** Use coding agents to quickly turn ideas into working applications, cut down on building basic features and focus on product ideas and user needs.
-- **Enterprise IT and business teams:** Build internal systems that fit their own business needs, such as CRM, procurement, inventory and ticketing, and support long-term maintenance of multiple applications through unified development standards and governance.
-- **Software vendors and implementation teams:** Build customized business systems for different customers on a reusable application foundation, improving project delivery efficiency.
+- **Individuals and independent developers:** Quickly turn ideas into working applications with Coding Agents, reduce work on foundational features and focus on product ideas and user needs.
+- **Enterprise IT and business teams:** Build internal CRM, procurement management, inventory management and ticketing systems that fit their own business needs, and support long-term maintenance of multiple applications through unified development conventions and governance mechanisms.
+- **Software service providers and implementation teams:** Build customized business systems for different clients on a reusable application foundation and improve project delivery efficiency.
 
 ### 2. DSH Go
 
-- **GitHub:** [https://github.com/ccch1mneyyy/dsh-go](https://github.com/ccch1mneyyy/dsh-go)
-- **Website:** [https://go.dshtui.com/](https://go.dshtui.com/)
+- **GitHub:** [ccch1mneyyy/dsh-go](https://github.com/ccch1mneyyy/dsh-go)
+- **Website:** https://go.dshtui.com/
 - **GitHub Stars:** 33.7k
 
-![DSH Go running DeepSeek Harness on a phone and tablet](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/hero-en-light.webp)
+![DSH Go running DeepSeek Harness on phones and tablets](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/hero-en-light.webp)
 
-DSH Go is a third-party mobile client for DeepSeek Harness. It can run the DSH engine directly on Android devices and can also connect to a DSH environment on a computer or server.
+DSH Go is a third-party mobile client for DeepSeek Harness. It can run the DSH engine directly on Android devices or connect to a DSH environment on a computer or server.
 
-Its distinguishing feature is two ways to use it: you can treat your phone as a standalone agent device, or use it to interact with a remote development environment.
+Its distinguishing feature is its two ways of working: users can use their phones as standalone agent runtime devices or interact with a remote development environment from their phones.
 
-For developers already using DeepSeek Harness on a computer, the mobile client complements daily development work, making it easy to keep handling agent tasks after leaving the desk.
+For developers who already use DeepSeek Harness on a computer, the mobile client complements everyday development by letting them continue managing agent tasks while away from their desks.
 
-**Core features:**
+**Core Features:**
 
-- **Local Android runtime:** A built-in Linux environment runs DSH on Android without root or a separate Termux install.
-- **Remote connection:** Connect to a DSH environment on a computer or server via SSH and other methods.
-- **Mobile interaction:** An interface adapted for phones and tablets, with voice input, image input and tool-call approvals.
+- **Local Android execution:** A built-in Linux runtime lets users run DSH on Android without root access or a separate Termux installation.
+- **Remote connectivity:** Connects to DSH environments on computers or servers through SSH and other methods.
+- **Mobile interaction:** Offers an interface optimized for phones and tablets, with voice input, image input and tool-call approvals.
 
-![DSH Go switching between a chat on the phone and a chat on the computer](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/f-remote-en-light.webp)
+![DSH Go switching between mobile and desktop conversations](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/f-remote-en-light.webp)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to users who need to work on the go or manage AI development tasks remotely. For example, when an agent is running a long development task on a server, developers can check progress, handle approval requests or give further instructions from their phone.
+Suitable for users who need to work on the go or manage AI development tasks remotely. For example, while an agent is carrying out a lengthy development task on a server, a developer can check progress, handle approval requests or provide further instructions from a phone.
 
 ### 3. DSH Desktop
 
-- **GitHub:** [https://github.com/anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
-- **Website:** [https://dshdesktop.cn/](https://dshdesktop.cn/)
+- **GitHub:** [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
+- **Website:** https://dshdesktop.cn/
 - **GitHub Stars:** 37.0k
 
-![DSH Desktop, an open-source desktop client built on DeepSeek Harness](https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/master/assets/desktop-hero-en.png)
+![DSH Desktop: open-source desktop client for DeepSeek Harness](https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/master/assets/desktop-hero-en.png)
 
-DSH Desktop is a community open-source desktop client for DeepSeek Harness that brings the DSH runtime, Web UI and plugin system into a desktop app.
+DSH Desktop is a community-built open-source desktop client for DeepSeek Harness that integrates the DSH runtime, Web UI and plugin system into a desktop application.
 
-For users unfamiliar with command-line tools, or teams that want to use DeepSeek Harness as an everyday development tool, DSH Desktop offers an experience closer to regular desktop software.
+For users unfamiliar with command-line tools, or teams looking to use DeepSeek Harness in everyday development, DSH Desktop offers an experience closer to conventional desktop software.
 
-Users can install the desktop app to use DeepSeek Harness, reducing the work of manually configuring the runtime and managing startup commands while keeping DSH's plugin extensibility.
+Users can install the desktop application to use DeepSeek Harness, reducing manual runtime configuration and startup-command management while retaining DSH's plugin extensibility.
 
-**Core features:**
+**Core Features:**
 
-- **Integrated runtime:** Bundles a specified version of DeepSeek Harness into the desktop app, simplifying installation and startup.
-- **Cross-platform desktop support:** Supports Windows, macOS and Linux, with desktop features such as window management, a system tray and a terminal.
-- **Plugin extensions:** Extend client capabilities through DeepSeek Harness's plugin mechanism.
+- **Integrated runtime:** Bundles a specified version of DeepSeek Harness into the desktop application to simplify installation and startup.
+- **Cross-platform desktop support:** Supports Windows, macOS and Linux, with desktop features such as window management, system tray integration and a terminal.
+- **Plugin extensions:** Extends client capabilities through the DeepSeek Harness plugin mechanism.
 
-![DSH Desktop chat interface in English](https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/master/assets/desktop-chat-en.png)
+**Use Cases:**
 
-**Use cases:**
+Suitable for developers who prefer a graphical interface for DeepSeek Harness and users who frequently interact with AI agents in their daily development and office work.
 
-Suited to developers who want to use DeepSeek Harness through a graphical interface, and to users who interact with AI agents frequently during daily development and office work.
-
-DSH Go focuses more on mobile use and remote interaction, while DSH Desktop mainly improves the installation, running and operating experience on the desktop.
+DSH Go focuses on mobile use and remote interaction, while DSH Desktop primarily improves installation, execution and interaction on desktop computers.
 
 ### 4. Next AI Draw.io
 
-- **GitHub:** [https://github.com/DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
-- **Website:** [https://next-ai-drawio.jiang.jp/](https://next-ai-drawio.jiang.jp/)
+- **GitHub:** [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
+- **Website:** https://next-ai-drawio.jiang.jp/
 - **GitHub Stars:** 37.2k
 
-![Highly available web app on AWS, a diagram from the Next AI Draw.io gallery](https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/public/gallery/aws-ha.svg)
+![Next AI Draw.io official gallery: highly available AWS web application architecture](https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/public/gallery/aws-ha.svg)
 
-Next AI Draw.io is an open-source diagramming tool that integrates large language models with Draw.io. It supports creating flowcharts, system architecture diagrams, sequence diagrams and other visual content through natural language.
+Next AI Draw.io is an open-source diagramming tool that integrates large language models with Draw.io, allowing users to create flowcharts, system architecture diagrams, sequence diagrams and other visual content through natural language.
 
-Compared with AI drawing tools that generate static images directly, Next AI Draw.io keeps the generated result editable. Users can adjust nodes, connections and layout on the Draw.io canvas, or keep modifying existing diagrams with natural language.
+Unlike AI drawing tools that directly generate static images, Next AI Draw.io keeps generated diagrams editable. Users can adjust nodes, connections and layouts on the Draw.io canvas or continue modifying existing diagrams using natural language.
 
-For teams that frequently update technical documentation and business process diagrams, this way of working reduces repeated drawing.
+For teams that frequently update technical documentation and business process diagrams, this interaction model can reduce repetitive drawing work.
 
-**Core features:**
+**Core Features:**
 
-- **Multimodal diagram generation:** Generate structured diagrams from natural language, screenshots, sketches and code, for example turning an existing system design sketch into an editable architecture diagram.
-- **AI-assisted editing:** Users can ask for changes to an existing diagram while keeping the ability to edit manually and restore earlier versions.
-- **Multiple integration options:** A web app, desktop client and MCP server make it available in different working environments.
+- **Multimodal diagram generation:** Generates structured diagrams from natural language, screenshots, sketches and code, such as turning an existing system design sketch into an editable architecture diagram.
+- **AI-assisted editing:** Lets users request changes to existing diagrams while retaining manual editing and version-history restoration.
+- **Multiple integration options:** Offers a web application, desktop client and MCP Server for use in different development environments.
 
-![Kubernetes deployment for a web shop, a diagram from the Next AI Draw.io gallery](https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/public/gallery/kubernetes.svg)
+**Use Cases:**
 
-**Use cases:**
-
-Suited to software developers, product managers and technical writers. For example, developers can generate architecture diagrams from system designs, and product managers can turn business requirements into flowcharts and keep adjusting them during requirements reviews.
+Suitable for software developers, product managers and technical writers. For example, developers can generate architecture diagrams from system designs, while product managers can turn business requirements into flowcharts and refine them during subsequent requirements reviews.
 
 ### 5. WeKnora
 
-- **GitHub:** [https://github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora)
+- **GitHub:** [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 - **GitHub Stars:** 38.4k
 
-![WeKnora capabilities: RAG, Agent and Wiki](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/capabilities-en-light.svg)
+![WeKnora capabilities: RAG, agents and Wiki](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/capabilities-en-light.svg)
 
-WeKnora is an open-source LLM knowledge management platform from Tencent, focused on document understanding, semantic retrieval and RAG-based (Retrieval-Augmented Generation) knowledge Q&A.
+WeKnora is Tencent's open-source LLM knowledge management platform, focused on document understanding, semantic retrieval and knowledge Q&A based on retrieval-augmented generation (RAG).
 
-It organizes unstructured information a company has accumulated, such as product materials, technical documentation and policies, into a searchable knowledge base. When a user asks a question, the system can find relevant information in the knowledge base and provide the reference content a large language model needs to generate an answer.
+It organizes unstructured information accumulated by businesses, such as product materials, technical documents and management policies, into a searchable knowledge base. When users ask questions, the system retrieves relevant information to provide the large language model with reference material for generating answers.
 
-WeKnora covers multiple stages from document processing and knowledge organization to retrieval and reasoning, and suits teams that want to build and deploy an AI knowledge base on their own.
+WeKnora covers multiple stages from document processing and knowledge organization to retrieval and reasoning, making it suitable for teams that want to build and deploy their own AI knowledge bases.
 
-**Core features:**
+**Core Features:**
 
-- **Document understanding and knowledge organization:** Parse and process source documents, turning information scattered across files into searchable knowledge resources.
-- **RAG knowledge retrieval:** Use semantic retrieval and related techniques to find content relevant to a user's question, giving the model a knowledge basis for its answer.
-- **Agent reasoning:** Support more complex information queries and analysis tasks on top of the knowledge base, handling questions that require combining multiple sources.
+- **Document understanding and knowledge organization:** Parses and processes source documents, turning information scattered across files into searchable knowledge resources.
+- **RAG-based knowledge retrieval:** Uses techniques such as semantic retrieval to find content relevant to user questions and ground model responses in knowledge.
+- **Agent reasoning:** Supports more complex knowledge-based queries and analysis, including questions that require information from multiple documents.
 
-![WeKnora architecture](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/architecture-en-light.svg)
+![WeKnora architecture diagram](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/architecture-en-light.svg)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to internal knowledge bases, intelligent customer service and technical support.
+Suitable for internal enterprise knowledge bases, intelligent customer service and technical support.
 
-For example, a software company's technical support team can add product manuals, FAQs and internal technical documentation to the knowledge base. When a customer asks a question, staff can query the material in natural language, cutting down the time spent searching across multiple documents.
+For example, a software company's technical support team can add product manuals, FAQs and internal technical documentation to its knowledge base. When responding to customer inquiries, employees can retrieve relevant information using natural language instead of repeatedly searching across documents.
 
 ### 6. OpenViking
 
-- **GitHub:** [https://github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking)
+- **GitHub:** [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
 - **GitHub Stars:** 43.0k
 
-![OpenViking Studio Filesystem: browse memories and resources in a directory tree](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/studio-filesystem.png)
+![OpenViking Studio Filesystem: browsing memories and resources in a directory tree](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/studio-filesystem.png)
 
-OpenViking is an AI agent context database open-sourced by Volcano Engine. It mainly addresses how agents organize and manage context in complex tasks.
+OpenViking is an open-source AI agent context database from Volcano Engine, designed primarily to organize and manage context for agents handling complex tasks.
 
-In practice, the context an agent needs can come from many places, including past conversations, project files, external knowledge resources and Skills. As tasks grow more complex, how this information is organized and how relevant content is identified directly affects an agent's efficiency.
+In practice, agents may need context from multiple sources, including past conversations, project files, external knowledge resources and Skills. As tasks become more complex, how this information is organized and how relevant content is identified directly affect agent efficiency.
 
-OpenViking uses a file-system-like structure to bring different kinds of context resources into a unified management system, and uses layered loading so an agent can fetch the information it needs step by step.
+OpenViking uses a file-system-like structure to manage different types of context resources in one system, with hierarchical loading that lets agents retrieve the information they need progressively.
 
-**Core features:**
+**Core Features:**
 
-- **File-system-style context management:** Organize memories, resources and Skills through directory hierarchies, giving different kinds of context a unified access method.
-- **Three-level context loading:** Divide content into L0 summaries, L1 overviews and L2 full content, so an agent can first learn the basics of a resource and then fetch details as needed.
-- **Memory and resource retrieval:** Let agents find relevant historical information and knowledge resources, and accumulate new memories over ongoing interactions.
+- **File-system-style context management:** Organizes memories, resources and Skills in a directory hierarchy, providing a consistent way to access different types of context.
+- **Three-level context loading:** Divides content into L0 summaries, L1 overviews and L2 full content. Agents can first understand the basics of a resource and then retrieve details as needed.
+- **Memory and resource retrieval:** Supports retrieval of relevant historical information and knowledge resources, while accumulating new memories through ongoing interactions.
 
-![Benchmark results published in the OpenViking README](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/benchmark-light.svg)
+![Benchmark results published in the OpenViking README (official figures, not independently tested for this article)](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/benchmark-light.svg)
 
-Layered loading is one of OpenViking's more distinctive designs. By reading summaries and overviews first, an agent can locate relevant resources before loading full content, avoiding dumping large amounts of irrelevant information into the model on every task.
+Hierarchical loading is a particularly distinctive part of OpenViking's design. By reading summaries and overviews first, agents can locate relevant resources before loading their full content, avoiding the need to send large amounts of irrelevant information to the model for every task.
 
-**Use cases:**
+**Use Cases:**
 
-Suited to building long-running AI agents, complex codebase assistants and AI applications that manage multiple knowledge sources.
+Suitable for developing long-running AI agents, assistants for complex codebases and AI applications that need to manage multiple knowledge sources.
 
-For example, in a large software project, a development agent may need to access code, development standards, historical task records and technical documentation at the same time. OpenViking gives these resources a unified way to manage context, helping the agent get what it needs for the current development task.
+For example, in a large software project, a development agent may need simultaneous access to code, development conventions, historical task records and technical documentation. OpenViking can provide a unified way to manage these resources as context, helping agents retrieve the information required for the current development task.
 
 ### 7. Hindsight
 
-- **GitHub:** [https://github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+- **GitHub:** [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
 - **GitHub Stars:** 64.0k
 
-![Hindsight UI showing an agent memory graph](https://raw.githubusercontent.com/vectorize-io/hindsight/main/hindsight-docs/static/img/memory-graph.jpg)
+![Agent memory graph in Hindsight](https://raw.githubusercontent.com/vectorize-io/hindsight/main/hindsight-docs/static/img/memory-graph.jpg)
 
-Hindsight is an open-source system focused on long-term memory for AI agents, letting agents save information from past interactions and retrieve and use that memory in later tasks.
+Hindsight is an open-source system focused on long-term memory for AI agents. It allows agents to retain information from previous interactions and retrieve and use those memories in later tasks.
 
-For agents that need to serve the same user over time or take part in a piece of work for a long time, relying only on the current session's context has limits. User preferences, past decisions and completed tasks can all be important references for later work.
+For agents that continually serve the same user or participate in ongoing work, relying only on the current conversation's context has limitations. User preferences, past decisions and completed tasks can all be important references for future work.
 
-Hindsight designs a fairly complete mechanism around saving, retrieving and reasoning over memory. Beyond finding past information, an agent can also analyze it alongside existing memories to form new judgments about the current problem.
+Hindsight provides a relatively comprehensive mechanism for storing, retrieving and reasoning over memories. Beyond recalling historical information, agents can analyze existing memories to develop new judgments about the current question.
 
-**Core features:**
+**Core Features:**
 
-- **Retain:** Extract and save valuable information from past interactions and task execution, building memory for later tasks.
-- **Recall:** Retrieve relevant past memories based on the current problem, giving the agent background information related to the task.
-- **Reflect:** Analyze and reason over existing memories, using what was learned before to answer more complex questions.
+- **Retain:** Extracts and stores valuable information from previous interactions and task execution, accumulating memories for later tasks.
+- **Recall:** Retrieves relevant historical memories based on the current question, giving agents background information related to the task.
+- **Reflect:** Analyzes and reasons over existing memories to answer more complex questions using previously acquired information.
 
-![Hindsight overview: Retain, Recall and Reflect](https://raw.githubusercontent.com/vectorize-io/hindsight/main/hindsight-docs/static/img/hindsight-overview.webp)
+Compared with OpenViking, Hindsight has a narrower focus. OpenViking manages the various context resources an agent needs, whereas Hindsight concentrates on how agents accumulate, retrieve and use long-term memories.
 
-Compared with OpenViking, Hindsight has a narrower focus. OpenViking manages the various context resources an agent needs, while Hindsight focuses more on how an agent accumulates, retrieves and uses long-term memory.
+**Use Cases:**
 
-**Use cases:**
+Suitable for long-term personal assistants, enterprise AI assistants and AI applications that require ongoing interactions.
 
-Suited to long-term personal assistants, enterprise AI assistants and AI applications that require ongoing interaction.
-
-For example, an AI assistant serving enterprise customers can save business requirements, customer preferences and past issues from earlier conversations. In later interactions, this memory helps the agent understand customer needs faster and reduces repeated questions about background.
+For example, an AI assistant serving business customers can retain business requirements, customer preferences and past issues from earlier communications. In subsequent interactions, these memories can help the agent understand customer needs faster and reduce repeated requests for background information.
 
 ### 8. Last30Days
 
-- **GitHub:** [https://github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- **GitHub:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - **GitHub Stars:** 76.7k
 
-![Last30Days demo from the official repository](https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif)
+![Demo from the official Last30Days repository](https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif)
 
-Last30Days is an open-source agent Skill for recent-information research. It can search multiple platforms around a given topic and organize the results into a combined research output.
+Last30Days is an open-source agent Skill for research on recent information. It retrieves information about a given topic from multiple platforms and organizes it into synthesized research findings.
 
-It is especially suited to fast-changing topics, such as recently released AI tools, technical questions the developer community is discussing, or user feedback a product has received lately.
+It is particularly useful for fast-changing topics, such as recently released AI tools, technical issues being discussed in developer communities or recent user feedback about a product.
 
-A distinguishing feature of Last30Days is that it includes community discussion in its research. Beyond regular web content, user discussions and hands-on experience on platforms such as Reddit, X, YouTube and Hacker News can also serve as information sources.
+A distinguishing feature of Last30Days is its inclusion of community discussions in research. In addition to ordinary web content, user discussions and real-world experiences on Reddit, X, YouTube and Hacker News can serve as information sources.
 
-**Core features:**
+**Core Features:**
 
-- **Multi-platform recent-information research:** Collect recent content on a given topic from social media, developer communities and the web, reducing the work of searching each platform separately.
-- **Information filtering and synthesis:** Filter relevant information using recency and community engagement data, and organize content from multiple sources into a research summary.
+- **Recent multi-platform research:** Collects recent content on a specified topic from social media, developer communities and web pages, reducing the need to search each platform separately.
+- **Information filtering and synthesis:** Filters relevant information based on recency and community engagement data, then organizes content from multiple sources into a research summary.
 
-*[Image: Last30Days combined recent-information results across platforms (official English UI screenshot)]*
+*[Image placeholder: Last30Days summary of recent information across platforms (official English interface screenshot)]*
 
-**Use cases:**
+**Use Cases:**
 
-Suited to market research, competitor analysis, technology selection, user-feedback research and SEO content planning.
+Suitable for market research, competitive analysis, technology selection, user feedback research and SEO content planning.
 
-For example, when evaluating a newly released AI coding tool, a development team can use Last30Days to see recent discussion of its features, stability and user experience, then judge with official documentation and hands-on testing.
+For example, when evaluating a newly released AI coding tool, a development team can use Last30Days to explore recent discussions about its features, stability and user experience, then make a judgment based on official documentation and hands-on testing as well.
 
-Access to some platforms depends on APIs, account authorization and the runtime environment. Community discussion volume is not by itself a basis for accuracy, and important conclusions still need to be checked against original sources.
+Access to information on some platforms depends on APIs, account authorization and the runtime environment. The popularity of community discussions is not a direct measure of information accuracy, and important conclusions still need to be verified against primary sources.
 
 ### 9. Ruflo
 
-- **GitHub:** [https://github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+- **GitHub:** [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 - **GitHub Stars:** 82.6k
 
-![Ruflo agent teams](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/readme/card-swarm.svg)
+![Ruflo agent team](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/readme/card-swarm.svg)
 
-Ruflo is an open-source framework for multi-agent collaboration, with capabilities for agent orchestration, task coordination, memory management and automated workflows.
+Ruflo is an open-source framework for multi-agent collaboration, offering agent orchestration, task coordination, memory management and automated workflows.
 
-For complex tasks that span several development stages, different agents can be given relatively clear responsibilities. For example, one agent analyzes requirements and designs the architecture, another implements the code, and a dedicated agent handles testing or code review.
+For complex tasks involving several development stages, different agents can be assigned relatively distinct responsibilities. One agent might analyze requirements and design the architecture, another implement the code, and a specialized agent perform testing or code review.
 
-Ruflo provides the mechanisms for organizing these agents to work together, so developers can manage the division of labor and execution across multiple agents around an overall task.
+Ruflo provides mechanisms for organizing these agents to work together, allowing developers to manage their division of responsibilities and execution around an overall task.
 
-**Core features:**
+**Core Features:**
 
-- **Specialized agents:** Agents for different tasks such as coding, testing, architecture design, security checks and documentation.
-- **Multi-agent orchestration:** Task assignment and collaboration under different organizational structures, coordinating multiple agents to complete complex tasks.
-- **Memory and task management:** Manage task execution state and use information from past tasks as reference for later work.
+- **Specialized agents:** Provides agents for tasks including coding, testing, architecture design, security checks and documentation.
+- **Multi-agent orchestration:** Supports task allocation and collaboration across different organizational structures, coordinating multiple agents to complete complex tasks together.
+- **Memory and task management:** Manages task execution status and uses historical task information as a reference for subsequent work.
 
-![Ruflo console: overview, swarm view and missions in a sample project](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/ruflo-console-tour.gif)
+![Ruflo console: overview, Swarm view and tasks in a sample project](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/ruflo-console-tour.gif)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to technical teams that want to bring multiple specialized agents into software development.
+Suitable for technical teams looking to introduce multiple specialized agents into software development.
 
-For example, when building a new business module, a team can give architecture design, code implementation and testing to different agents, then have developers review key technical decisions and code changes. Compared with handing all the work to a single agent, multi-agent collaboration offers clearer task division, but teams also need to watch dependencies and coordination costs.
+For example, when developing a new business module, a team can assign architecture design, code implementation and testing to different agents, with developers reviewing key technical decisions and code changes. Compared with assigning all work to one agent, multi-agent collaboration offers clearer task division, but teams must also account for dependencies and coordination costs.
 
 ### 10. Archify
 
-- **GitHub:** [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
-- **Website:** [https://archify.si/](https://archify.si/)
+- **GitHub:** [tt-a1i/archify](https://github.com/tt-a1i/archify)
+- **Website:** https://archify.si/
 - **GitHub Stars:** 101.2k
 
 ![Archify interactive diagrams](https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png)
 
 Archify is a visualization Skill for AI agents that turns project plans, codebases and technical concepts into interactive diagrams or HTML pages.
 
-When maintaining a large software project, developers often need to understand module dependencies, data flows and the impact a code change may have. Code and static technical documentation alone sometimes make it hard to quickly build a picture of the whole system.
+When maintaining large software projects, developers frequently need to understand dependencies between modules, data flows and the potential impact of code changes. Code and static technical documentation alone sometimes make it difficult to quickly build an understanding of the entire system.
 
-Archify combines software architecture analysis with visualization to help developers understand a codebase more intuitively. Beyond generating architecture diagrams, it can help surface potential architecture issues such as module coupling and circular dependencies.
+Archify combines software architecture analysis with visualization to help developers understand codebases more intuitively. Besides generating architecture diagrams, it can help identify potential architectural issues such as module coupling and circular dependencies.
 
-**Core features:**
+**Core Features:**
 
-- **Codebase visualization:** Show system structure, module relationships and data flows based on the actual code, helping developers understand how components connect.
-- **Architecture diagnosis:** Analyze module dependencies and coupling, helping identify circular dependencies and areas of high complexity.
-- **PR visualization:** Present code changes and the modules they may affect as diagrams, as a reference for code review.
+- **Codebase visualization:** Displays system structure, module relationships and data flows based on actual code, helping developers understand connections between components.
+- **Architecture diagnostics:** Analyzes module dependencies and coupling to help identify circular dependencies and areas of high code complexity.
+- **PR visualization:** Presents code changes and potentially affected modules in diagrams to support code review.
 
-![Archify Code Analysis Atlas view with findings and module coupling](https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/code-analysis-views/atlas.png)
+![Archify Code Analysis Atlas view: analysis results and module coupling](https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/code-analysis-views/atlas.png)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to software development teams and architects who maintain complex codebases.
+Suitable for software development teams and architects maintaining complex codebases.
 
-For example, when a new member takes over a large project, visual architecture diagrams can help them understand how the main modules relate; during code review, PR visualization can show which system components a change may affect.
+For example, when new team members take over a large project, visual architecture diagrams can help them understand relationships between major modules. During code review, PR visualization can also help identify system components potentially affected by a change.
 
-If your main need is creating and editing flowcharts, Next AI Draw.io offers a flexible diagram editing experience; if you care more about understanding codebases, architecture diagnosis and code-change analysis, Archify offers more targeted capabilities.
+If your main requirement is creating and editing flowcharts, Next AI Draw.io offers a flexible diagramming experience. If you are more interested in codebase understanding, architecture diagnostics and code change analysis, Archify offers more targeted capabilities.
 
 ### 11. Open Design
 
-- **GitHub:** [https://github.com/nexu-io/open-design](https://github.com/nexu-io/open-design)
-- **Website:** [https://open-design.ai/](https://open-design.ai/)
+- **GitHub:** [nexu-io/open-design](https://github.com/nexu-io/open-design)
+- **Website:** https://open-design.ai/
 - **GitHub Stars:** 110.0k
 
 ![Open Design home workspace](https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png)
 
-Open Design is an open-source AI design platform built local-first, where users work with AI agents on designs for web pages, app interfaces, product prototypes, presentations and more.
+Open Design is an open-source, local-first AI design platform that lets users collaborate with AI agents on design tasks such as websites, application interfaces, product prototypes and presentations.
 
-Users can describe product requirements in natural language, view the results in a visual workspace and refine the design as needed.
+Users can describe product requirements in natural language, review generated results in a visual workspace and refine designs according to actual needs.
 
-Open Design also supports managing design standards through `DESIGN.md`, giving agents a reference for color, typography and design style. This is especially valuable for teams that need to design many pages or maintain an existing product interface, as it reduces style inconsistency across design tasks.
+Open Design also supports design conventions managed through `DESIGN.md`, giving agents guidance on colors, typography and design style. This is particularly valuable for teams that continuously design multiple pages or maintain existing product interfaces, reducing stylistic inconsistencies across design tasks.
 
-**Core features:**
+**Core Features:**
 
-- **AI prototyping:** Generate designs for web pages, mobile and desktop apps and dashboards from requirements, supporting quick validation of product ideas.
-- **Design standards management:** Use `DESIGN.md` to give agents consistent design guidance, so generated content better matches an existing product's design style.
-- **Editable design output:** Further modify generated prototypes and pages, and keep adjusting content and interaction during design.
+- **AI prototyping:** Generates designs for web pages, mobile apps, desktop applications and dashboards based on requirements, enabling rapid validation of product ideas.
+- **Design convention management:** Uses `DESIGN.md` to provide consistent guidance to agents so generated content better matches the existing product's design style.
+- **Editable design results:** Supports further modification of generated prototypes and pages, allowing content and interactions to be refined throughout the design process.
 
-![Prototype in the Open Design studio](https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp)
+![Product prototype in Open Design Studio](https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to product managers, designers and development teams that need to validate product ideas quickly.
+Suitable for product managers, designers and development teams that need to validate product concepts quickly.
 
-For example, before formally developing a new enterprise management system, a product manager can use Open Design to generate a prototype with data lists, detail pages and a statistics dashboard, confirm page layout and interaction requirements with business staff, and then move on to development.
+For example, before formally developing a new enterprise management system, a product manager can use Open Design to generate a prototype containing data lists, detail pages and analytics dashboards, confirm layouts and interaction requirements with business users, and then proceed to development.
 
 ### 12. REA
 
-- **GitHub:** [https://github.com/morluto/rea](https://github.com/morluto/rea)
-- **Website:** [https://rea.tools/](https://rea.tools/)
+- **GitHub:** [morluto/rea](https://github.com/morluto/rea)
+- **Website:** https://rea.tools/
 - **GitHub Stars:** 482k
 
-![REA launching its analysis bridge inside Hopper while inspecting a native binary](https://raw.githubusercontent.com/morluto/rea/main/docs/assets/rea-hopper-analysis.png)
+![REA starting an analysis bridge in Hopper to inspect a native binary](https://raw.githubusercontent.com/morluto/rea/main/docs/assets/rea-hopper-analysis.png)
 
-REA (Reverse Engineer Anything) is an open-source reverse engineering tool for AI agents that provides program analysis capabilities to agents through MCP (Model Context Protocol).
+REA (Reverse Engineer Anything) is an open-source reverse-engineering tool for AI agents that provides program analysis capabilities through MCP (Model Context Protocol).
 
-Reverse engineering usually involves analyzing compiled programs, runtime behavior and internal structures. Researchers need to combine several specialized tools to gather information and understand how the software is implemented.
+Reverse engineering typically involves analyzing compiled programs, runtime behavior and internal structure. Researchers need to combine several specialized tools to gather information and understand software implementation based on their findings.
 
-REA packages related analysis capabilities as tool interfaces an agent can call, letting AI agents take part in program analysis, information organization and interpretation of research results.
+REA packages these analysis capabilities as tool interfaces callable by agents, enabling AI agents to participate in program analysis, information organization and interpretation of research findings.
 
-Its value lies in giving specialized reverse engineering tools a way to integrate with AI agents, helping researchers cut down some repetitive analysis work. Specific conclusions still need to be verified with professional expertise and original evidence.
+Its value lies in integrating specialized reverse-engineering tools with AI agents, helping researchers reduce some repetitive analysis work. Specific findings still need to be verified against professional expertise and original evidence.
 
-**Core features:**
+**Core Features:**
 
-- **Binary analysis:** Help researchers understand the internal structure of compiled programs and related code information.
-- **Runtime analysis:** Gather information about a program's behavior while running, as a reference for understanding its features and execution logic.
-- **MCP integration:** Provide related analysis tools to MCP-compatible AI agents, making them easier to call and organize during research.
+- **Binary analysis:** Helps researchers understand the internal structure of compiled programs and related code information.
+- **Runtime analysis:** Obtains information about program behavior during execution to support understanding of software functionality and execution logic.
+- **MCP integration:** Exposes analysis tools to MCP-compatible AI agents so researchers can invoke and organize these capabilities during research.
 
-![REA investigation flow: your agent asks, REA inspects and traces, the agent reads the evidence](https://raw.githubusercontent.com/morluto/rea/main/website/public/assets/figures/rea-investigation-flow.svg)
+![REA investigation flow: agent asks, REA inspects and traces, agent reads evidence](https://raw.githubusercontent.com/morluto/rea/main/website/public/assets/figures/rea-investigation-flow.svg)
 
-**Use cases:**
+**Use Cases:**
 
-Suited to software security researchers, reverse engineers and technical teams that need to analyze their own or legacy systems.
+Suitable for software security researchers, reverse engineers and technical teams that need to analyze their own software or legacy systems.
 
-For example, when a company maintains an old system with incomplete technical documentation, it can, with proper authorization, use analysis tools to help understand program behavior as a reference for maintenance and later modernization.
+For example, when maintaining a legacy system without complete technical documentation, an enterprise can use relevant analysis tools, with authorization, to help understand program behavior and inform maintenance and subsequent technical upgrades.
 
 ## 4. Conclusion
 
-As AI agents grow more capable, open architectures, rich tool ecosystems and collaboration among developers will also become important forces driving AI applications forward. Developers can combine tools to fit their own needs and gradually form an AI development workflow that suits them or their team.
+As AI agents become more capable, open architectures, rich tool ecosystems and collaboration among developers will also play an important role in advancing AI applications. Developers can combine different tools based on their own requirements and gradually create AI development workflows that suit themselves or their teams.
 
-For individual developers and enterprise teams alike, what really matters is using these open-source tools to solve real problems, lower development costs and create applications that can be used long-term and continuously improved.
+For individual developers and enterprise teams, what really matters is how these open-source tools can solve practical problems, reduce development costs and create applications that can be used and continuously improved over the long term.
 
-If you're exploring more possibilities with AI development, keep an eye on the [GitHub dsh-plugin Topic](https://github.com/topics/dsh-plugin?o=desc&s=stars) to discover more valuable open-source projects.
+If you are exploring more possibilities for AI development, keep an eye on the [GitHub dsh-plugin topic](https://github.com/topics/dsh-plugin?o=desc&s=stars) to discover more valuable open-source projects.
 
-**We hope this article helps you, and feel free to share it with friends who follow AI agents and open-source development tools.**
+**We hope you found this article helpful. Feel free to share it with others interested in AI agents and open-source development tools.**
+
+## Further Reading
+
+- [6 Top Open-Source AI Tools on GitHub to Empower AI Agents](https://www.nocobase.com/zh-CN/blog/6-github-top-open-source-ai-tools-for-ai-agents)
+- [8 Open-Source AI Agent Platforms for Internal Tools](https://www.nocobase.com/zh-CN/blog/8-open-source-ai-agent-platforms-for-internal-tools)
+- [Top 5 Open Source AI Internal Tools on GitHub](https://www.nocobase.com/zh-CN/blog/top-5-open-source-ai-internal-tools-on-github)
+- [6 Open-Source Tools to Use with WorkBuddy](https://www.nocobase.com/zh-CN/blog/workbuddy-open-source-tools)
+- [10 Open-Source Tools Developers Use to Reduce Repetitive CRUD](https://www.nocobase.com/zh-CN/blog/10-open-source-tools-developers-use-to-reduce-repetitive-crud)

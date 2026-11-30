@@ -1,6 +1,6 @@
 ## 1. 引言
 
-随着 DeepSeek 的不断发展，越来越多的开发者开始将其应用于日常开发工作。DeepSeek Harness （DSH）的插件化架构也为开发者提供了丰富的扩展空间，开源社区围绕不同的开发需求推出了许多实用工具。
+随着 DeepSeek 的不断发展，越来越多的开发者开始将其应用于日常开发工作。DeepSeek Harness（DSH）的插件化架构也为开发者提供了丰富的扩展空间，开源社区围绕不同的开发需求推出了许多实用工具。
 
 在 Reddit 的 r/DeepSeek 社区，我们经常能看到类似的讨论：[DeepSeek Harness 有哪些值得使用的插件？](https://www.reddit.com/r/DeepSeek/comments/1xakeuy/which_plugins_are_the_best_in_deepseek_harness/) 开发者们希望通过不同的工具扩展 Agent 的能力，提高日常开发效率。
 
@@ -17,22 +17,6 @@
 💬 嗨！你正在阅读 NocoBase 博客。NocoBase 是一个面向企业应用开发的开源平台，让 AI 参与业务系统的构建和持续改进。欢迎在 [GitHub](https://github.com/nocobase/nocobase) 上了解我们。
 
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## 2. 什么是 DeepSeek Harness（DSH）？
 
@@ -54,22 +38,22 @@ DeepSeek Harness 的插件化设计允许开发者根据不同的任务需求扩
 
 你可以先通过这张表格了解各个项目的主要用途，再进一步查看感兴趣的工具。
 
-| 项目 | 主要用途 | 适合人群 | GitHub Stars |
-|---|---|---|---:|
-| [NocoBase](https://github.com/nocobase/nocobase) | 企业应用开发与治理 | 企业 IT 团队、开发者 | 25.0k |
-| [DSH Go](https://github.com/ccch1mneyyy/dsh-go) | DeepSeek Harness 移动端客户端 | 开发者、移动办公用户 | 33.7k |
-| [DSH Desktop](https://github.com/anywhere-labs/dsh-desktop) | DeepSeek Harness 桌面客户端 | AI Agent 用户 | 37.0k |
-| [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | AI 图表生成与编辑 | 开发者、产品经理 | 37.2k |
-| [WeKnora](https://github.com/Tencent/WeKnora) | 企业知识库与 RAG | 企业知识管理团队 | 38.4k |
-| [OpenViking](https://github.com/volcengine/OpenViking) | Agent 上下文管理 | AI Agent 开发者 | 43.0k |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | Agent 长期记忆 | AI 应用开发者 | 64.0k |
-| [Last30Days](https://github.com/mvanhorn/last30days-skill) | 近期信息检索与研究 | 研究人员、市场团队 | 76.7k |
-| [Ruflo](https://github.com/ruvnet/ruflo) | 多 Agent 编排与协作 | 软件开发团队 | 82.6k |
-| [Archify](https://github.com/tt-a1i/archify) | 软件架构分析与可视化 | 软件架构师、开发者 | 101.2k |
-| [Open Design](https://github.com/nexu-io/open-design) | AI 设计与原型开发 | 设计师、产品团队 | 110.0k |
-| [REA](https://github.com/morluto/rea) | AI 辅助逆向工程 | 软件安全研究人员 | 482k |
 
-*注：GitHub Stars 会随时间变化，以上为前期调研参考数据，发布前将统一更新。*
+| 项目                                                              | 主要用途                      | 适合人群             | GitHub Stars |
+| ----------------------------------------------------------------- | ----------------------------- | -------------------- | -----------: |
+| [NocoBase](https://github.com/nocobase/nocobase)                  | 企业应用开发与治理            | 企业 IT 团队、开发者 |        25.0k |
+| [DSH Go](https://github.com/ccch1mneyyy/dsh-go)                   | DeepSeek Harness 移动端客户端 | 开发者、移动办公用户 |        33.7k |
+| [DSH Desktop](https://github.com/anywhere-labs/dsh-desktop)       | DeepSeek Harness 桌面客户端   | AI Agent 用户        |        37.0k |
+| [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | AI 图表生成与编辑             | 开发者、产品经理     |        37.2k |
+| [WeKnora](https://github.com/Tencent/WeKnora)                     | 企业知识库与 RAG              | 企业知识管理团队     |        38.4k |
+| [OpenViking](https://github.com/volcengine/OpenViking)            | Agent 上下文管理              | AI Agent 开发者      |        43.0k |
+| [Hindsight](https://github.com/vectorize-io/hindsight)            | Agent 长期记忆                | AI 应用开发者        |        64.0k |
+| [Last30Days](https://github.com/mvanhorn/last30days-skill)        | 近期信息检索与研究            | 研究人员、市场团队   |        76.7k |
+| [Ruflo](https://github.com/ruvnet/ruflo)                          | 多 Agent 编排与协作           | 软件开发团队         |        82.6k |
+| [Archify](https://github.com/tt-a1i/archify)                      | 软件架构分析与可视化          | 软件架构师、开发者   |       101.2k |
+| [Open Design](https://github.com/nexu-io/open-design)             | AI 设计与原型开发             | 设计师、产品团队     |       110.0k |
+| [REA](https://github.com/morluto/rea)                             | AI 辅助逆向工程               | 软件安全研究人员     |         482k |
+
 
 ### 1. NocoBase
 
