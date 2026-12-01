@@ -585,7 +585,7 @@
                                 <p class="answer text-muted mb-0 pb-2">個別購入時は：</p>
                                 <ul class="text-muted">
                                     <li>特定のプラグインのみが必要な場合、そのプラグインのみ購入</li>
-                                    <li>多数のプラグインが必要な場合、割引価格で<a href="https://www.nocobase.com/cn/plugins-bundles" target="_blank">プラグインパック</a>を先に購入し、その後にプラグインを交換</li>
+                                    <li>多数のプラグインが必要な場合、割引価格で<a href="https://docs.nocobase.com/ja/plugins/" target="_blank">プラグインパック</a>を先に購入し、その後にプラグインを交換</li>
                                 </ul>
                             </div>
                         </div>

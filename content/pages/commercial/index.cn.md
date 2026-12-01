@@ -570,7 +570,7 @@
                                 <p class="answer text-muted mb-0 pb-2">单独购买时，你可以：</p>
                                 <ul class="text-muted">
                                     <li>当只需要个别插件时，直接购买某个插件</li>
-                                    <li>当需要较多插件时，先以折扣价格购买<a href="https://www.nocobase.com/cn/plugins-bundles" target="_blank">插件包</a>，再兑换插件</li>
+                                    <li>当需要较多插件时，先以折扣价格购买<a href="https://docs.nocobase.com/cn/plugins/" target="_blank">插件包</a>，再兑换插件</li>
                                 </ul>
                             </div>
                         </div>

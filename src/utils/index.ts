@@ -582,64 +582,6 @@ export async function listPluginCategories() {
   }
 }
 
-// Get plugins grouped by status (newly, coming, normal categories)
-export async function getPluginsGrouped() {
-  const data = await listPluginCategories();
-  const allPlugins = data.flatMap((group: any) => group.plugins);
-
-  // Filter different types of plugins
-  const newlyPlugins = allPlugins.filter((p: any) => p.newly && !p.internal);
-  const comingPlugins = allPlugins.filter((p: any) => p.coming && !p.internal);
-
-  // Remove special plugins from categories, keep only normal ones
-  // Note: newly plugins should still appear in their original categories
-  const normalCategories = data
-    .map((group: any) => ({
-      ...group,
-      plugins: group.plugins.filter((p: any) =>
-        !p.coming && !p.internal && !p.user_specific
-      )
-    }))
-    .filter((group: any) => group.plugins.length > 0);
-
-  // Build final groups array: newly -> coming -> normal categories
-  const finalGroups = [];
-
-  if (newlyPlugins.length > 0) {
-    finalGroups.push({
-      id: 'newly-launched',
-      title: 'Newly Launched',
-      title_cn: '最新发布',
-      title_ja: '新着リリース',
-      title_ru: 'Недавно запущенные',
-      title_fr: 'Nouveautés',
-      plugins: newlyPlugins,
-    });
-  }
-
-  if (comingPlugins.length > 0) {
-    finalGroups.push({
-      id: 'coming-soon',
-      title: 'Coming Soon',
-      title_cn: '即将发布',
-      title_ja: '近日公開',
-      title_ru: 'Скоро',
-      title_fr: 'À venir',
-      plugins: comingPlugins,
-    });
-  }
-
-  finalGroups.push(...normalCategories);
-
-  return {
-    finalGroups,
-    allPlugins,
-    newlyPlugins,
-    comingPlugins,
-    normalCategories
-  };
-}
-
 function groupPluginsByCategory(plugins: any[]): any[] {
   const groupMap = new Map<number, any>();
   const blockedPlugins = ['Migration manager', 'Password policy'];
@@ -703,22 +645,6 @@ export async function listLightSolutions(options?: {
 
 export async function getLightSolution(slug?: string, locale = DEFAULT_LANGUAGE) {
   return loadContent(slug || '', 'ai-blueprints', locale);
-}
-
-export async function listHelpCenterItems(_options?: {
-  pageSize?: number,
-  page?: number,
-  tree?: boolean
-}) {
-  const helpCenterPath = path.join(CONFIG.contentRoot, 'help-center', 'help-center-tree.json');
-  const items = readJsonFile(helpCenterPath) || [];
-
-  return {
-    data: items,
-    meta: {
-      total: items.length
-    }
-  };
 }
 
 // RSS items generation

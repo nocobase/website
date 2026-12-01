@@ -548,7 +548,7 @@
                             <p class="answer text-muted mb-0 pb-2">When purchasing separately, you can:</p>
                             <ul class="text-muted">
                                 <li>If you only need specific plugins, purchase them individually.</li>
-                                <li>If you need multiple plugins, you can first buy a <a href="https://www.nocobase.com/en/plugins-bundles" target="_blank">plugin bundle</a> at a discounted price, then redeem the plugins.</li>
+                                <li>If you need multiple plugins, you can first buy a <a href="https://docs.nocobase.com/plugins/" target="_blank">plugin bundle</a> at a discounted price, then redeem the plugins.</li>
                             </ul>
                         </div>
                     </div>
