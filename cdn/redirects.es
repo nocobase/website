@@ -125,101 +125,62 @@ if and(not(handled), match_re(p, '^/(cn|ja|fr|es|de|pt|id|vi)/tutorials(/.*)?$')
 #    help -> docs home; partners -> NocoBase 3 find-partner;
 #    plugins / bundles / commercial plugins -> docs plugin list.
 #    join-us and recruitment have no replacement and answer 404.
+#    Kept to one rule per page: the console rejects a script whose
+#    compiled main function has more than 200 local variables.
 # ---------------------------------------------------------------------
-if and(not(handled), match_re(p, '^/en/help/?$')) {
-    rewrite(concat('https://docs.nocobase.com/', q), 'enhance_redirect', 301)
+docs = 'https://docs.nocobase.com'
+if and(not(handled), match_re(p, '^/(en|cn|ja|fr)/help/?$')) {
+    lang = get(capture_re(p, '^/([a-z]+)/'), 1)
+    prefix = concat('/', lang)
+    if match_re(lang, '^en$') {
+        prefix = ''
+    }
+    rewrite(concat(docs, prefix, '/', q), 'enhance_redirect', 301)
     handled = true
 }
-if and(not(handled), match_re(p, '^/cn/help/?$')) {
-    rewrite(concat('https://docs.nocobase.com/cn/', q), 'enhance_redirect', 301)
+if and(not(handled), match_re(p, '^/(en|cn|tw|ja|fr|es|de|pt|id|vi)/partners/?$')) {
+    lang = get(capture_re(p, '^/([a-z]+)/'), 1)
+    prefix = ''
+    if match_re(lang, '^cn$') {
+        prefix = '/zh-CN'
+    }
+    if match_re(lang, '^tw$') {
+        prefix = '/zh-TW'
+    }
+    if match_re(lang, '^ja$') {
+        prefix = '/ja-JP'
+    }
+    if match_re(lang, '^fr$') {
+        prefix = '/fr-FR'
+    }
+    if match_re(lang, '^es$') {
+        prefix = '/es-ES'
+    }
+    if match_re(lang, '^de$') {
+        prefix = '/de-DE'
+    }
+    if match_re(lang, '^pt$') {
+        prefix = '/pt-BR'
+    }
+    if match_re(lang, '^id$') {
+        prefix = '/id-ID'
+    }
+    if match_re(lang, '^vi$') {
+        prefix = '/vi-VN'
+    }
+    rewrite(concat(www, prefix, '/find-partner/', q), 'enhance_redirect', 301)
     handled = true
 }
-if and(not(handled), match_re(p, '^/ja/help/?$')) {
-    rewrite(concat('https://docs.nocobase.com/ja/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/fr/help/?$')) {
-    rewrite(concat('https://docs.nocobase.com/fr/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/en/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/cn/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/zh-CN/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/ja/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/ja-JP/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/fr/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/fr-FR/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/es/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/es-ES/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/de/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/de-DE/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/pt/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/pt-BR/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/id/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/id-ID/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/vi/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/vi-VN/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/tw/partners/?$')) {
-    rewrite(concat('https://www.nocobase.com/zh-TW/find-partner/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/en/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/cn/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/cn/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/ja/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/ja/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/fr/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/fr/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/es/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/es/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/de/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/de/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/pt/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/pt/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/id/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/id/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/vi/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/vi/plugins/', q), 'enhance_redirect', 301)
-    handled = true
-}
-if and(not(handled), match_re(p, '^/tw/plugins(-bundles|-commercial)?/?$')) {
-    rewrite(concat('https://docs.nocobase.com/cn/plugins/', q), 'enhance_redirect', 301)
+if and(not(handled), match_re(p, '^/(en|cn|tw|ja|fr|es|de|pt|id|vi)/plugins(-bundles|-commercial)?/?$')) {
+    lang = get(capture_re(p, '^/([a-z]+)/'), 1)
+    prefix = concat('/', lang)
+    if match_re(lang, '^en$') {
+        prefix = ''
+    }
+    if match_re(lang, '^tw$') {
+        prefix = '/cn'
+    }
+    rewrite(concat(docs, prefix, '/plugins/', q), 'enhance_redirect', 301)
     handled = true
 }
 
