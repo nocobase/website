@@ -4,7 +4,7 @@ DeepSeek の進化に伴い、日々の開発業務に活用する開発者が�
 
 Reddit の r/DeepSeek コミュニティでは、[DeepSeek Harness でおすすめのプラグインは？](https://www.reddit.com/r/DeepSeek/comments/1xakeuy/which_plugins_are_the_best_in_deepseek_harness/) といった議論がよく見られます。開発者はさまざまなツールで Agent の機能を拡張し、日々の開発を効率化したいと考えています。
 
-![画像](https://static-docs.nocobase.com/image-b0rtiq.png)
+![画像](https://static-docs.nocobase.com/1-lqh3c3.png)
 
 GitHub の [dsh-plugin Topic](https://github.com/topics/dsh-plugin?o=desc&s=stars) を調べると、注目すべきオープンソースプロジェクトが数多く見つかりました。DeepSeek Harness 向けのモバイル・デスクトップクライアントに加え、AI Agent のメモリ管理、知識検索、マルチ Agent オーケストレーションを支援するツールや、ソフトウェア開発、製品デザイン、企業向けアプリケーション開発のプラットフォームもあります。
 
@@ -22,7 +22,7 @@ GitHub の [dsh-plugin Topic](https://github.com/topics/dsh-plugin?o=desc&s=star
 
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) は、DeepSeek が公開したオープンソースの Agent Harness です。「Everything is a Plugin（すべてはプラグイン）」という設計思想のもと、プラグインを中心としたアーキテクチャを採用しています。
 
-![DeepSeek Harness 公式バナー：Everything is a Plugin](https://repository-images.githubusercontent.com/1333065091/05ca062c-0277-415c-90b5-f43277f73436)
+![DeepSeek Harness 公式バナー：Everything is a Plugin](https://static-docs.nocobase.com/2-l4pfwc.png)
 
 DeepSeek Harness を理解するには、まず大規模言語モデルと Agent Harness の関係を押さえておくとよいでしょう。
 
@@ -54,14 +54,13 @@ DeepSeek Harness のプラグイン設計により、開発者は Agent の実�
 | [Open Design](https://github.com/nexu-io/open-design)             | AI デザインとプロトタイプ開発             | デザイナー、プロダクトチーム     |       110.0k |
 | [REA](https://github.com/morluto/rea)                             | AI によるリバースエンジニアリング支援     | ソフトウェアセキュリティ研究者   |         482k |
 
-
 ### 1. NocoBase
 
 - **GitHub:** [https://github.com/nocobase/nocobase](https://github.com/nocobase/nocobase)
 - **Website:** [https://www.nocobase.com/](https://www.nocobase.com/)
 - **GitHub Stars:** 25.0k
 
-![NocoBase のロール編集画面：業務操作とデータ範囲の権限設定](https://docs.nocobase.com/assets/core/developing-apps/authentication-and-permissions/permissions.png)
+![NocoBase のロール編集画面：業務操作とデータ範囲の権限設定](https://static-docs.nocobase.com/3-4j08xn.png)
 
 NocoBase は企業向けアプリケーション開発のためのオープンソースプラットフォームで、業務システムの構築と継続的な改善に AI を参加させることができます。
 
@@ -74,10 +73,10 @@ NocoBase は企業向けアプリケーションの共通開発基盤を提供�
 **主な機能：**
 
 - **NocoBase Core：** データ、権限、ワークフローと承認、ファイル、操作ログなどの企業向けアプリケーションの基盤機能を提供し、開発者と Coding Agent が具体的な業務要件に集中できるようにします。
-  ![NocoBase の注文支払いワークフロー定義：状態とパラメーターの設定](https://static-docs.nocobase.com/20261108090920.png)
+  ![NocoBase の注文支払いワークフロー定義：状態とパラメーターの設定](https://static-docs.nocobase.com/4-8syt22.png)
 - **AI によるアプリケーション開発支援：** Skills を通じて Coding Agent に開発規約や操作ガイドを提供し、アプリケーションの作成、機能拡張、継続的な改善を支援します。
 - **NocoBase Studio：** Coding Agent の開発タスクを一元的に管理し、タスクの進捗確認、アプリケーションのプレビュー、人による受け入れ確認と承認、リリース管理を支援します。チームは重要な開発判断に参加し、アプリケーションの提供プロセスを把握できます。
-  ![NocoBase Studio のタスク詳細：現在のステップ、Agent の説明、チェック項目](https://static-docs.nocobase.com/studio-en-req-now-20261111-normal-2x.webp)
+  ![NocoBase Studio のタスク詳細：現在のステップ、Agent の説明、チェック項目](https://static-docs.nocobase.com/5-khma27.png)
 
 **活用シーン：**
 
@@ -89,11 +88,11 @@ NocoBase は、個人開発者、ソフトウェアサービス事業者、AI �
 
 ### 2. DSH Go
 
-- **GitHub:** [ccch1mneyyy/dsh-go](https://github.com/ccch1mneyyy/dsh-go)
+- **GitHub:** [https://github.com/ccch1mneyyy/dsh-go](https://github.com/ccch1mneyyy/dsh-go)
 - **Website:** https://go.dshtui.com/
 - **GitHub Stars:** 33.7k
 
-![スマートフォンとタブレットで DeepSeek Harness を実行する DSH Go](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/hero-en-light.webp)
+![スマートフォンとタブレットで DeepSeek Harness を実行する DSH Go](https://static-docs.nocobase.com/6-u8pudd.png)
 
 DSH Go は DeepSeek Harness 向けのサードパーティ製モバイルクライアントです。Android 端末上で DSH エンジンを直接実行できるほか、PC やサーバー上の DSH 環境にも接続できます。
 
@@ -107,7 +106,7 @@ DSH Go は DeepSeek Harness 向けのサードパーティ製モバイルクラ�
 - **リモート接続：** SSH などを通じて PC やサーバーの DSH 環境へ接続できます。
 - **モバイル操作：** スマートフォンやタブレット向けの UI を備え、音声入力、画像入力、ツール呼び出しの承認に対応します。
 
-![DSH Go でモバイルと PC の会話を切り替える](https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/docs/assets/f-remote-en-light.webp)
+![DSH Go でモバイルと PC の会話を切り替える](https://static-docs.nocobase.com/7-rs4wko.png)
 
 **活用シーン：**
 
@@ -115,11 +114,11 @@ DSH Go は DeepSeek Harness 向けのサードパーティ製モバイルクラ�
 
 ### 3. DSH Desktop
 
-- **GitHub:** [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
+- **GitHub:** [https://github.com/anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)
 - **Website:** https://dshdesktop.cn/
 - **GitHub Stars:** 37.0k
 
-![DSH Desktop：DeepSeek Harness ベースのオープンソースデスクトップクライアント](https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/master/assets/desktop-hero-en.png)
+![DSH Desktop：DeepSeek Harness ベースのオープンソースデスクトップクライアント](https://static-docs.nocobase.com/8-n5sm9r.png)
 
 DSH Desktop は DeepSeek Harness 向けのコミュニティ主導のオープンソースデスクトップクライアントです。DSH の実行環境、Web UI、プラグインシステムをデスクトップアプリケーションに統合しています。
 
@@ -141,11 +140,11 @@ DSH Go はモバイル利用とリモート操作に重点を置き、DSH Deskto
 
 ### 4. Next AI Draw.io
 
-- **GitHub:** [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
+- **GitHub:** [https://github.com/DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
 - **Website:** https://next-ai-drawio.jiang.jp/
 - **GitHub Stars:** 37.2k
 
-![Next AI Draw.io 公式ギャラリー：AWS の高可用性 Web アプリケーション構成図](https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/main/public/gallery/aws-ha.svg)
+![Next AI Draw.io 公式ギャラリー：AWS の高可用性 Web アプリケーション構成図](https://static-docs.nocobase.com/9-lqu2lq.jpg)
 
 Next AI Draw.io は、大規模言語モデルと Draw.io を統合したオープンソースの作図ツールです。自然言語を使ってフローチャート、システム構成図、シーケンス図などを作成できます。
 
@@ -165,10 +164,10 @@ Next AI Draw.io は、大規模言語モデルと Draw.io を統合したオー�
 
 ### 5. WeKnora
 
-- **GitHub:** [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
+- **GitHub:** [https://github.com/Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 - **GitHub Stars:** 38.4k
 
-![WeKnora の機能概要：RAG、Agent、Wiki](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/capabilities-en-light.svg)
+![WeKnora の機能概要：RAG、Agent、Wiki](https://static-docs.nocobase.com/10-b8ckfo.jpg)
 
 WeKnora は Tencent が公開したオープンソースの LLM 知識管理プラットフォームです。文書理解、セマンティック検索、RAG（Retrieval-Augmented Generation、検索拡張生成）による知識ベースの質問応答に特化しています。
 
@@ -182,7 +181,7 @@ WeKnora は文書処理、知識の整理、検索、推論まで複数の工程
 - **RAG による知識検索：** セマンティック検索などを用いて質問に関連する内容を探し、モデルの回答に根拠となる知識を提供します。
 - **Agent による推論：** ナレッジベースを活用した複雑な情報検索・分析や、複数の資料を総合する必要がある質問に対応します。
 
-![WeKnora のアーキテクチャ図](https://raw.githubusercontent.com/Tencent/WeKnora/main/docs/images/readme/architecture-en-light.svg)
+![WeKnora のアーキテクチャ図](https://static-docs.nocobase.com/11-4yxtr6.jpg)
 
 **活用シーン：**
 
@@ -192,10 +191,10 @@ WeKnora は文書処理、知識の整理、検索、推論まで複数の工程
 
 ### 6. OpenViking
 
-- **GitHub:** [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
+- **GitHub:** [https://github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking)
 - **GitHub Stars:** 43.0k
 
-![OpenViking Studio Filesystem：ディレクトリツリーでメモリとリソースを閲覧](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/studio-filesystem.png)
+![OpenViking Studio Filesystem：ディレクトリツリーでメモリとリソースを閲覧](https://static-docs.nocobase.com/12-m50hc8.png)
 
 OpenViking は Volcano Engine（火山引擎）が公開したオープンソースの AI Agent 向けコンテキストデータベースです。主に複雑なタスクにおける Agent のコンテキスト整理と管理を支援します。
 
@@ -209,7 +208,7 @@ OpenViking はファイルシステムに似た構造を採用し、異なる種
 - **3 段階のコンテキスト読み込み：** 内容を L0 の要約、L1 の概要、L2 の全文に分けます。Agent はまずリソースの基本情報を確認し、必要に応じて詳細を取得できます。
 - **メモリとリソースの検索：** 関連する過去の情報や知識リソースを検索し、継続的なやり取りの中で新しいメモリを蓄積できます。
 
-![OpenViking README 掲載のベンチマーク結果（公式データ、本記事での実測ではない）](https://raw.githubusercontent.com/volcengine/OpenViking/main/docs/images/benchmark-light.svg)
+![OpenViking README 掲載のベンチマーク結果（公式データ、本記事での実測ではない）](https://static-docs.nocobase.com/13-zd7bm2.jpg)
 
 階層的な読み込みは OpenViking の特徴的な設計です。Agent は要約と概要を先に読み、関連リソースを特定してから全文を取得できるため、タスクごとに大量の無関係な情報をモデルに渡すことを避けられます。
 
@@ -221,10 +220,10 @@ OpenViking はファイルシステムに似た構造を採用し、異なる種
 
 ### 7. Hindsight
 
-- **GitHub:** [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+- **GitHub:** [https://github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
 - **GitHub Stars:** 64.0k
 
-![Hindsight の Agent メモリグラフ](https://raw.githubusercontent.com/vectorize-io/hindsight/main/hindsight-docs/static/img/memory-graph.jpg)
+![Hindsight の Agent メモリグラフ](https://static-docs.nocobase.com/14-zn9e2s.jpg)
 
 Hindsight は AI Agent の長期記憶に特化したオープンソースシステムです。過去のやり取りに含まれる情報を保存し、後続のタスクで検索・活用できるようにします。
 
@@ -248,10 +247,10 @@ OpenViking と比較すると、Hindsight は対象をより絞っています�
 
 ### 8. Last30Days
 
-- **GitHub:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- **GitHub:** [https://github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - **GitHub Stars:** 76.7k
 
-![Last30Days 公式リポジトリのデモ](https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif)
+![Last30Days 公式リポジトリのデモ](https://static-docs.nocobase.com/image-y9788c.png)
 
 Last30Days は直近の情報調査に特化したオープンソースの Agent Skill です。指定したテーマについて複数のプラットフォームから情報を検索し、総合的な調査結果にまとめます。
 
@@ -264,8 +263,6 @@ Last30Days の特徴は、コミュニティでの議論も調査対象に含め
 - **複数プラットフォームの最新情報調査：** 指定したテーマについてソーシャルメディア、開発者コミュニティ、Web ページから直近の情報を収集し、それぞれのプラットフォームで個別に検索する手間を減らします。
 - **情報の選別と総合分析：** 情報の新しさやコミュニティでの反応をもとに関連情報を選別し、複数の情報源の内容を調査概要にまとめます。
 
-*【画像挿入予定：Last30Days の複数プラットフォームの直近情報をまとめた結果（公式英語 UI のスクリーンショット）】*
-
 **活用シーン：**
 
 市場調査、競合分析、技術選定、ユーザーフィードバック調査、SEO コンテンツの企画に適しています。
@@ -276,10 +273,10 @@ Last30Days の特徴は、コミュニティでの議論も調査対象に含め
 
 ### 9. Ruflo
 
-- **GitHub:** [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+- **GitHub:** [https://github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 - **GitHub Stars:** 82.6k
 
-![Ruflo の Agent チーム](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/readme/card-swarm.svg)
+![Ruflo の Agent チーム](https://static-docs.nocobase.com/16-x7j6dp.jpg)
 
 Ruflo はマルチ Agent 協調のためのオープンソースフレームワークです。Agent のオーケストレーション、タスク調整、メモリ管理、自動化ワークフローなどを提供します。
 
@@ -293,7 +290,7 @@ Ruflo はこうした Agent が協調して作業する仕組みを提供し、�
 - **マルチ Agent オーケストレーション：** 異なる組織構造でのタスク割り当てと協調を支援し、複数の Agent が複雑なタスクを共同で完了できるようにします。
 - **メモリとタスク管理：** タスクの実行状態を管理し、過去のタスク情報を後続の作業に活用します。
 
-![Ruflo コンソール：サンプルプロジェクトの概要、Swarm ビュー、タスク](https://raw.githubusercontent.com/ruvnet/ruflo/main/docs/assets/ruflo-console-tour.gif)
+![Ruflo コンソール：サンプルプロジェクトの概要、Swarm ビュー、タスク](https://static-docs.nocobase.com/image-bxth8x.png)
 
 **活用シーン：**
 
@@ -303,11 +300,11 @@ Ruflo はこうした Agent が協調して作業する仕組みを提供し、�
 
 ### 10. Archify
 
-- **GitHub:** [tt-a1i/archify](https://github.com/tt-a1i/archify)
+- **GitHub:** [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
 - **Website:** https://archify.si/
 - **GitHub Stars:** 101.2k
 
-![Archify のインタラクティブな図](https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png)
+![Archify のインタラクティブな図](https://static-docs.nocobase.com/18-fjlwhj.jpg)
 
 Archify は AI Agent 向けの可視化 Skill です。プロジェクトの計画、コードベース、技術的な概念をインタラクティブな図や HTML ページに変換できます。
 
@@ -321,7 +318,7 @@ Archify はソフトウェアアーキテクチャ分析と可視化を組み合
 - **アーキテクチャ診断：** モジュールの依存関係や結合を分析し、循環依存や複雑度の高いコード領域の特定を支援します。
 - **PR の可視化：** コード変更と影響を受ける可能性があるモジュールを図で表示し、コードレビューの参考情報を提供します。
 
-![Archify Code Analysis Atlas ビュー：分析結果とモジュール間の結合](https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/code-analysis-views/atlas.png)
+![Archify Code Analysis Atlas ビュー：分析結果とモジュール間の結合](https://static-docs.nocobase.com/19-7ptcbx.jpg)
 
 **活用シーン：**
 
@@ -333,11 +330,11 @@ Archify はソフトウェアアーキテクチャ分析と可視化を組み合
 
 ### 11. Open Design
 
-- **GitHub:** [nexu-io/open-design](https://github.com/nexu-io/open-design)
+- **GitHub:** [https://github.com/nexu-io/open-design](https://github.com/nexu-io/open-design)
 - **Website:** https://open-design.ai/
 - **GitHub Stars:** 110.0k
 
-![Open Design のホームワークスペース](https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png)
+![Open Design のホームワークスペース](https://static-docs.nocobase.com/20-ptx2wu.jpg)
 
 Open Design は Local-first（ローカルファースト）の設計を採用したオープンソースの AI デザインプラットフォームです。ユーザーと AI Agent が協力して Web ページ、アプリケーション UI、製品プロトタイプ、プレゼンテーションなどをデザインできます。
 
@@ -351,7 +348,7 @@ Open Design は `DESIGN.md` によるデザイン規約の管理にも対応し�
 - **デザイン規約の管理：** `DESIGN.md` を通じて Agent に共通のデザイン指針を提供し、生成内容を既存製品のデザインスタイルに合わせやすくします。
 - **編集可能なデザイン成果物：** 生成されたプロトタイプやページをさらに修正でき、デザインの過程で内容や操作方法を継続的に調整できます。
 
-![Open Design Studio の製品プロトタイプ](https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp)
+![Open Design Studio の製品プロトタイプ](https://static-docs.nocobase.com/21-b484zw.jpg)
 
 **活用シーン：**
 
@@ -361,11 +358,11 @@ Open Design は `DESIGN.md` によるデザイン規約の管理にも対応し�
 
 ### 12. REA
 
-- **GitHub:** [morluto/rea](https://github.com/morluto/rea)
+- **GitHub:** [https://github.com/morluto/rea](https://github.com/morluto/rea)
 - **Website:** https://rea.tools/
 - **GitHub Stars:** 482k
 
-![REA が Hopper で分析ブリッジを起動しネイティブバイナリを調査](https://raw.githubusercontent.com/morluto/rea/main/docs/assets/rea-hopper-analysis.png)
+![REA が Hopper で分析ブリッジを起動しネイティブバイナリを調査](https://static-docs.nocobase.com/22-klh67x.jpg)
 
 REA（Reverse Engineer Anything）は AI Agent 向けのオープンソースのリバースエンジニアリングツールです。MCP（Model Context Protocol、モデルコンテキストプロトコル）を通じて、Agent にプログラム分析機能を提供します。
 
@@ -381,7 +378,7 @@ REA は関連する分析機能を Agent が呼び出せるツールインター
 - **実行時分析：** プログラム実行中の挙動に関する情報を取得し、ソフトウェアの機能や実行ロジックを理解するための参考情報を提供します。
 - **MCP 連携：** MCP 対応の AI Agent に分析ツールを提供し、調査時にこれらの機能を呼び出して活用できるようにします。
 
-![REA の調査フロー：Agent が質問し、REA が調査・追跡し、Agent が証拠を読む](https://raw.githubusercontent.com/morluto/rea/main/website/public/assets/figures/rea-investigation-flow.svg)
+![REA の調査フロー：Agent が質問し、REA が調査・追跡し、Agent が証拠を読む](https://static-docs.nocobase.com/23-174lu6.jpg)
 
 **活用シーン：**
 
