@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseVI from "../../../../layouts/BaseVI.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseVI
-  title="CRM Hệ thống quản lý khách hàng — Mã nguồn mở, tự triển khai | NocoBase"
+  title="NocoBase 2: CRM Hệ thống quản lý khách hàng — Mã nguồn mở, tự triển khai | NocoBase"
   description="Hệ thống CRM mã nguồn mở dựa trên nền tảng no-code NocoBase: quản lý lead, theo dõi khách hàng, chuyển đổi, gộp/khử trùng lặp, chế độ xem khách hàng 360. Dùng được ngay, hỗ trợ tự triển khai."
   keywords="CRM, CRM mã nguồn mở, hệ thống quản lý khách hàng, quản lý quan hệ khách hàng, quản lý lead, theo dõi khách hàng, khách hàng 360, CRM no-code, CRM tự triển khai, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Được xây dựng trên nền tảng no-code NocoBase. Bao quát quy trình hoàn chỉnh từ lead, theo dõi, chuyển đổi đến gộp/khử trùng lặp; chế độ xem khách hàng 360 tổng hợp lịch sử đơn hàng, phiếu hỗ trợ, dự án, tài sản.
             </p>
+            <V2Notice className="mt-3">
+              Trang này nói về giải pháp CRM xây dựng trên NocoBase 2. Với NocoBase 3, xem <a href="https://www.nocobase.com/vi-VN/solution-crm/">NocoCRM</a>, CRM bán hàng mã nguồn mở với 6 agent bán hàng.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Quản lý giai đoạn lead</span></div></div>

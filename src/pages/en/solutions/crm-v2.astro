@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import AIAvatar from "../../../components/AIAvatar.astro";
@@ -7,7 +8,7 @@ import { generateSolutionSchema } from "../../../seo/schema";
 ---
 
 <Layout
-  title="CRM 2.0 Sales Management System - NocoBase"
+  title="NocoBase 2: CRM 2.0 Sales Management System - NocoBase"
   description="CRM 2.0 sales management system built on NocoBase no-code platform. Modular design with complete sales cycle. Supports AI-assisted lead scoring, opportunity win-rate prediction, and more."
   keywords="NocoBase CRM, AI CRM, sales management, opportunity management, customer relationship management, lead management, no-code CRM"
 >
@@ -26,6 +27,9 @@ import { generateSolutionSchema } from "../../../seo/schema";
             <p class="para-desc text-muted">
               Built on NocoBase no-code platform. Modular design with complete sales cycle. Workflow automation handles routine tasks, AI assists with lead scoring, opportunity analysis, and more.
             </p>
+            <V2Notice className="mt-3">
+              This page is about a CRM solution built on NocoBase 2. For NocoBase 3, see <a href="https://www.nocobase.com/solution-crm/">NocoCRM</a>, an open-source sales CRM with 6 sales agents.
+            </V2Notice>
 
             <!-- Core Values -->
             <div class="row mt-4 g-3">

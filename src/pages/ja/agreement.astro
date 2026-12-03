@@ -1,11 +1,12 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage, processor } from "../../utils";
 
 const page = await getPage("agreement", "ja");
 
-const title = page.title_ja || page.title;
+const title = `NocoBase 2 ${(page.title_ja || page.title).replace(/^NocoBase\s*/, '')}`;
 const description = page.description_ja || page.description;
 const keywords = page.keywords_ja || page.keywords;
 ---
@@ -13,6 +14,13 @@ const keywords = page.keywords_ja || page.keywords;
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description}>
   </PageHeader>
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        これは NocoBase 2 以前のバージョンのライセンス契約です。NocoBase 3 については <a href="https://www.nocobase.com/license/">NocoBase 3 ライセンス契約</a>（英語）をご覧ください。
+      </V2Notice>
+    </div>
+  </section>
 
   <!-- Start Agreement -->
   <section class="section">

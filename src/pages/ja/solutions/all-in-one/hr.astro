@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseJA from "../../../../layouts/BaseJA.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseJA
-  title="HR 人事管理 — オープンソースの人事システム | NocoBase"
+  title="NocoBase 2：HR 人事管理 — オープンソースの人事システム | NocoBase"
   description="NocoBase ノーコードプラットフォームをベースにしたオープンソースの HR 人事管理。従業員台帳、入社、退職、休暇、試用期間の追跡、職位と部門の組織構造に対応。軽量でセルフホストでき、中小企業の HR チームに適しています。"
   keywords="HR 人事管理, 人事管理システム, オープンソース HR, 従業員管理, 入社管理, 退職管理, 休暇承認, 試用期間管理, 組織構造管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBase ノーコードプラットフォーム上に構築。従業員台帳、<strong>入社、退職、休暇、試用期間</strong> の流れを全体的に追跡し、職位と部門の組織構造と連動します。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 のソリューションの説明です。NocoBase 3 については<a href="https://www.nocobase.com/ja-JP/solutions/">オープンソースアプリ</a>をご覧ください。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">入社 / 退職チェックリスト</span></div></div>

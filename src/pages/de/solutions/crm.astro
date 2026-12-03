@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -51,7 +52,7 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Flexible und Leistungsstarke No-Code-CRM-Plattform"
+  title="NocoBase 2 CRM-Lösung: Flexible und Leistungsstarke No-Code-CRM-Plattform"
   description="Sofort einsatzbereit, mit weitreichender Anpassbarkeit und voller Datensouveraenitaet. Erweitern Sie Felder, Bloecke, Funktionen und Seiten, damit das CRM exakt zu Ihrem Unternehmen passt."
   keywords="NocoBase CRM, No-Code CRM, Open-Source CRM, individuelles CRM, Customer Relationship Management"
 >
@@ -68,11 +69,9 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Flexible und Leistungsstarke<br/>No-Code-CRM-Plattform</h1>
             <p class="para-desc text-muted">Direkt einsatzbereit und zugleich stark anpassbar fuer Ihre individuellen Anforderungen. Erweitern Sie Felder, Bloecke und Seiten, um die passende Loesung fuer Ihr Unternehmen aufzubauen, waehrend Sie die volle Kontrolle ueber Ihre Daten behalten.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Erstellt mit NocoBase 1.x (2.0 in Entwicklung)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Diese Seite beschreibt die CRM-Lösung für NocoBase 2 und frühere Versionen. Für NocoBase 3 siehe <a href="https://www.nocobase.com/de-DE/solution-crm/">NocoCRM</a>, ein Open-Source-Vertriebs-CRM mit 6 Vertriebs-Agenten.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">

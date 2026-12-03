@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseID from "../../../../layouts/BaseID.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseID
-  title="Sistem Manajemen Aset Tetap — Manajemen Aset IT dan Kantor Open Source | NocoBase"
+  title="NocoBase 2: Sistem Manajemen Aset Tetap — Manajemen Aset IT dan Kantor Open Source | NocoBase"
   description="Sistem manajemen aset tetap open source di atas platform tanpa kode NocoBase: manajemen siklus hidup penuh dari pembelian, alokasi, pemeliharaan, hingga penghapusan; mencakup aset IT dan aset kantor; dilengkapi katalog pemasok, tiket pemeliharaan, dan analisis pengadaan."
   keywords="manajemen aset tetap, manajemen aset IT, sistem manajemen aset, manajemen aset open source, manajemen aset kantor, sistem manajemen aset tetap, siklus hidup aset, sistem manajemen peralatan, stok opname aset, manajemen pemasok, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Dibangun di atas platform tanpa kode NocoBase. Manajemen siklus hidup penuh <strong>pembelian → alokasi → pemeliharaan → penghapusan</strong>, mencakup aset IT dan aset kantor, dilengkapi katalog pemasok dan tiket pemeliharaan.
             </p>
+            <V2Notice className="mt-3">
+              Halaman ini membahas solusi manajemen aset TI yang dibangun dengan NocoBase 2. Untuk NocoBase 3, lihat <a href="https://www.nocobase.com/id-ID/solution-itam/">NocoITAM</a>, manajemen aset TI open source dengan 3 agen TI.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Siklus hidup penuh</span></div></div>

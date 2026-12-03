@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseTW from "../../../../layouts/BaseTW.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseTW
-  title="工單系統 — 開源客服工單管理 | NocoBase"
+  title="NocoBase 2：工單系統 — 開源客服工單管理 | NocoBase"
   description="基於 NocoBase 無程式碼平台的開源工單系統：客戶報修、智慧派工、SLA 計時、優先級、AI 分類、滿意度評價、客服工作台。開箱即用，適合中小客服團隊與售後服務團隊。"
   keywords="工單系統, 客服工單系統, 開源工單, help desk, ticketing 系統, 工單管理, SLA 管理, 售後系統, 客戶服務系統, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基於 NocoBase 無程式碼平台構建。<strong>客戶報修 → 智慧派工 → 處理 → 滿意度評價</strong> 的完整鏈路，內建 SLA 計時、優先級管理、AI 智慧分類與客服工作台。
             </p>
+            <V2Notice className="mt-3">
+              本頁介紹的是 NocoBase 2 的方案。NocoBase 3 請見<a href="https://www.nocobase.com/zh-TW/solutions/">開源應用</a>。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">SLA 自動計時</span></div></div>

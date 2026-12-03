@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseID from "../../../../layouts/BaseID.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseID
-  title="Sistem Manajemen Pesanan — Pesanan Penjualan dan Piutang Open Source | NocoBase"
+  title="NocoBase 2: Sistem Manajemen Pesanan — Pesanan Penjualan dan Piutang Open Source | NocoBase"
   description="Sistem manajemen pesanan open source di atas platform tanpa kode NocoBase: alur lengkap dari penawaran, pesanan penjualan, faktur, hingga penerimaan pembayaran, dengan alur persetujuan, multi-mata uang, KPI piutang, dan analisis keterlambatan yang sudah tertanam."
   keywords="sistem manajemen pesanan, manajemen pesanan penjualan, penawaran, manajemen faktur, manajemen piutang, manajemen penerimaan pembayaran, alur penjualan, persetujuan penjualan, manajemen pesanan open source, penawaran multi-mata uang, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Dibangun di atas platform tanpa kode NocoBase. Alur lengkap <strong>penawaran → pesanan → faktur → penerimaan pembayaran</strong>, dengan alur kerja persetujuan penjualan, penawaran multi-mata uang, KPI piutang, dan analisis keterlambatan yang sudah tertanam.
             </p>
+            <V2Notice className="mt-3">
+              Halaman ini membahas NocoBase 2. Untuk NocoBase 3, lihat <a href="https://www.nocobase.com/id-ID/solutions/">aplikasi open source</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Penawaran multi-mata uang</span></div></div>

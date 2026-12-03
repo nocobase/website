@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseFR from "../../../../layouts/BaseFR.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseFR
-  title="Gestion d'actifs — parc informatique et mobilier open source | NocoBase"
+  title="NocoBase 2 : Gestion d'actifs — parc informatique et mobilier open source | NocoBase"
   description="Système de gestion d'actifs open source basé sur la plateforme no-code NocoBase : cycle de vie complet achat, attribution, maintenance et mise au rebut, couvrant les actifs informatiques et mobiliers, avec registre des fournisseurs, tickets de maintenance et analyse des achats."
   keywords="gestion d'actifs, gestion parc informatique, logiciel gestion d'actifs, gestion d'actifs open source, gestion d'actifs de bureau, cycle de vie d'actif, gestion d'équipement, inventaire d'actifs, gestion des fournisseurs, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construit sur la plateforme no-code NocoBase. Cycle de vie complet <strong>achat → attribution → maintenance → mise au rebut</strong>, couvrant les actifs informatiques et mobiliers, avec registre des fournisseurs et tickets de maintenance.
             </p>
+            <V2Notice className="mt-3">
+              Cette page concerne une solution de gestion de parc informatique construite sur NocoBase 2. Pour NocoBase 3, consultez <a href="https://www.nocobase.com/fr-FR/solution-itam/">NocoITAM</a>, gestion de parc informatique open source avec 3 agents IT.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Cycle de vie complet</span></div></div>

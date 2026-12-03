@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseTW from "../../../../layouts/BaseTW.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseTW
-  title="CRM 客戶管理系統 — 開源、可自架 | NocoBase"
+  title="NocoBase 2：CRM 客戶管理系統 — 開源、可自架 | NocoBase"
   description="基於 NocoBase 無程式碼平台的開源 CRM 系統：線索管理、客戶跟進、轉化、合併去重、客戶 360 視圖。開箱即用，支援自架部署。"
   keywords="CRM 系統, 開源 CRM, 客戶管理系統, 客戶關係管理, 線索管理, 客戶跟進, 客戶 360, 無程式碼 CRM, 自架 CRM, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基於 NocoBase 無程式碼平台構建。涵蓋線索、跟進、轉化、合併去重的完整流程，客戶 360 視圖彙整訂單、工單、專案、資產歷史紀錄。
             </p>
+            <V2Notice className="mt-3">
+              本頁介紹的是基於 NocoBase 2 的 CRM 方案。NocoBase 3 請見 <a href="https://www.nocobase.com/zh-TW/solution-crm/">NocoCRM</a>：開源即用，配備 6 個銷售 Agent。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">線索階段管理</span></div></div>

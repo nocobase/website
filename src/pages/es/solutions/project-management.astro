@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -37,7 +38,7 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Solución integral de gestión de proyectos de I+D"
+  title="NocoBase 2: Solución integral de gestión de proyectos de I+D"
   description="El sistema de gestión de proyectos de I+D de NocoBase cubre todo el ciclo de desarrollo: planificación, asignación de tareas, seguimiento del progreso, calidad y colaboración del equipo."
   keywords="NocoBase gestión de proyectos I+D, tareas, colaboración, agile, calidad"
 >
@@ -54,11 +55,9 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Solución integral de<br/>gestión de proyectos de I+D</h1>
             <p class="para-desc text-muted">Una plataforma potente y flexible de gestión de proyectos de I+D construida con NocoBase. Soporta metodologías Agile, Waterfall y enfoques híbridos para gestionar requisitos, tareas, equipos, iteraciones y calidad desde un único lugar.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Construido con NocoBase 1.x (2.0 en desarrollo)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">

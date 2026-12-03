@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseFR from "../../../../layouts/BaseFR.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseFR
-  title="Gestion de projet — collaboration légère et open source | NocoBase"
+  title="NocoBase 2 : Gestion de projet — collaboration légère et open source | NocoBase"
   description="Système de gestion de projet open source basé sur la plateforme no-code NocoBase : gestion à deux niveaux projets + tâches, responsables, avancement, jalons, alertes de retard, répartition de la charge de travail. Léger, auto-hébergeable, adapté aux PME et à la collaboration interservices."
   keywords="gestion de projet, logiciel de gestion de projet, gestion des tâches, gestion de projet open source, projet léger, collaboration projet, suivi de projet, gestion des jalons, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construit sur la plateforme no-code NocoBase. Gestion à deux niveaux <strong>projets + tâches</strong>, couvrant responsables, avancement, jalons, alertes de retard et répartition de la charge de travail ; léger et auto-hébergeable.
             </p>
+            <V2Notice className="mt-3">
+              Cette page concerne NocoBase 2. Pour NocoBase 3, consultez les <a href="https://www.nocobase.com/fr-FR/solutions/">applications open source</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Projets + tâches</span></div></div>

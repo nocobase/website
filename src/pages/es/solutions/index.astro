@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import BaseES from "../../../layouts/BaseES.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import JsonLd from "../../../components/JsonLd.astro";
@@ -128,7 +129,7 @@ const categories = ["Todas", "Integral", "Clientes y ventas", "Atención al clie
 ---
 
 <BaseES
-  title="Más soluciones - Biblioteca de soluciones de NocoBase"
+  title="NocoBase 2: Más soluciones - Biblioteca de soluciones de NocoBase"
   description="Biblioteca de soluciones de NocoBase: la Suite empresarial integral, además de soluciones de negocio independientes como CRM, ventas, tickets y gestión de proyectos. Filtra por escenario — todas se basan en la plataforma sin código de NocoBase, listas para usar y autoalojables."
   keywords="soluciones NocoBase, biblioteca de soluciones, suite empresarial integral, sistema CRM, sistema de tickets, sistema de gestión de proyectos, soluciones sin código, sistemas de negocio de código abierto"
 >
@@ -142,6 +143,9 @@ const categories = ["Todas", "Integral", "Clientes y ventas", "Atención al clie
             <p class="para-desc mx-auto text-muted mb-0">
               Soluciones de negocio construidas sobre la plataforma sin código de NocoBase — elige la que se ajuste a tu escenario. Todo está listo para usar y es autoalojable, y se incorporan nuevas soluciones constantemente.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
           </div>
         </div>
       </div>

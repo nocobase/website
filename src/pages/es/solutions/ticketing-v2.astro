@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import AIAvatar from "../../../components/AIAvatar.astro";
@@ -7,7 +8,7 @@ import { generateSolutionSchema } from "../../../seo/schema";
 ---
 
 <Layout
-  title="Sistema inteligente de tickets impulsado por IA"
+  title="NocoBase 2: Sistema inteligente de tickets impulsado por IA"
   description="Sistema inteligente de tickets de NocoBase con arquitectura de datos en T para distintos escenarios de negocio. Equipo de empleados de IA para clasificación automática, respuestas inteligentes y recomendaciones de conocimiento, con seguimiento SLA completo."
   keywords="NocoBase ticketing, tickets con IA, atención inteligente, SLA, base de conocimiento, clasificación"
 >
@@ -26,6 +27,9 @@ import { generateSolutionSchema } from "../../../seo/schema";
             <p class="para-desc text-muted">
               Permite que los equipos de soporte se centren en resolver problemas, no en lidiar con procesos complejos. Construido sobre la plataforma no-code de NocoBase y con una arquitectura de datos en T para gestionar múltiples líneas de negocio de forma unificada. El equipo de empleados de IA acompaña todo el ciclo del ticket, desde la creación hasta el cierre.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
 
             <!-- Core Values -->
             <div class="row mt-4 g-3">

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BasePT from "../../../../layouts/BasePT.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BasePT
-  title="Recursos Humanos — sistema open source de RH | NocoBase"
+  title="NocoBase 2: Recursos Humanos — sistema open source de RH | NocoBase"
   description="Sistema open source de RH baseado na plataforma no-code NocoBase: cadastro de funcionários, integração, desligamento, controle de férias, período de experiência, cargos e estrutura departamental. Leve e auto-hospedável, indicado para equipes de RH de pequeno e médio porte."
   keywords="sistema de RH, recursos humanos, RH open source, sistema de gestão de funcionários, gestão de admissão, gestão de desligamento, aprovação de férias, período de experiência, estrutura organizacional, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construído sobre a plataforma no-code NocoBase. Cadastro de funcionários e acompanhamento de <strong>admissão, desligamento, férias e período de experiência</strong>, com estrutura de cargos e departamentos.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata do NocoBase 2. Para o NocoBase 3, veja os <a href="https://www.nocobase.com/pt-BR/solutions/">apps open source</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Checklist de admissão / desligamento</span></div></div>

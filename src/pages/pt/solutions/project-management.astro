@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -37,7 +38,7 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Comprehensive R&D Project Management Solution"
+  title="NocoBase 2: Comprehensive R&D Project Management Solution"
   description="NocoBase R&D project management system provides complete development lifecycle management capabilities. From requirements planning, task assignment, progress tracking to quality management, achieving full-process digital management and team collaboration."
   keywords="NocoBase R&D Project Management, Task Management, Team Collaboration, Agile Development, Quality Management"
 >
@@ -54,11 +55,9 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Comprehensive<br/>R&D Project Management Solution</h1>
             <p class="para-desc text-muted">A powerful, flexible R&D project management platform built with NocoBase. Supports multiple development methodologies including Agile, Waterfall, and hybrid approaches. Manage requirements, tasks, teams, iterations, and quality all in one place.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Built with NocoBase 1.x (2.0 in development)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Esta página trata do NocoBase 2. Para o NocoBase 3, veja os <a href="https://www.nocobase.com/pt-BR/solutions/">apps open source</a>.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">

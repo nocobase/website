@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseES from "../../../../layouts/BaseES.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseES
-  title="Sistema de Gestión de Activos — open source para activos TI y de oficina | NocoBase"
+  title="NocoBase 2: Sistema de Gestión de Activos — open source para activos TI y de oficina | NocoBase"
   description="Sistema de gestión de activos open source basado en la plataforma no-code de NocoBase: gestión del ciclo de vida completo (compra, asignación, mantenimiento y baja) para activos TI y de oficina, con registro de proveedores, tickets de mantenimiento y análisis de compras."
   keywords="gestión de activos TI, sistema de gestión de activos, gestión de activos de oficina, gestión de activos open source, ciclo de vida de activos, sistema de gestión de equipos, inventario de activos, gestión de proveedores, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construido sobre la plataforma no-code de NocoBase. Gestión integral del ciclo de vida <strong>compra → asignación → mantenimiento → baja</strong>, cubriendo activos TI y de oficina, con registro de proveedores y tickets de mantenimiento.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre una solución de gestión de activos de TI creada con NocoBase 2. Para NocoBase 3, consulta <a href="https://www.nocobase.com/es-ES/solution-itam/">NocoITAM</a>, gestión de activos de TI de código abierto con 3 agentes de TI.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Ciclo de vida completo</span></div></div>

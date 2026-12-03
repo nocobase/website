@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseES from "../../../../layouts/BaseES.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseES
-  title="Help Desk — sistema de tickets open source | NocoBase"
+  title="NocoBase 2: Help Desk — sistema de tickets open source | NocoBase"
   description="Sistema de tickets de soporte open source basado en la plataforma no-code de NocoBase: incidencias del cliente, asignación inteligente, cronometraje SLA, prioridades, clasificación con AI, valoración de satisfacción y escritorio de atención. Listo para usar, adecuado para equipos pequeños y medianos de atención y postventa."
   keywords="sistema de tickets, software help desk, help desk open source, ticketing, gestión de tickets, gestión SLA, sistema de postventa, sistema de atención al cliente, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construido sobre la plataforma no-code de NocoBase. Flujo completo <strong>incidencia del cliente → asignación inteligente → tratamiento → valoración de satisfacción</strong>, con cronometraje SLA, gestión de prioridades, clasificación con AI y escritorio de atención al cliente integrados.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Cronometraje SLA automático</span></div></div>

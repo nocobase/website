@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseVI from "../../../../layouts/BaseVI.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseVI
-  title="Hệ thống quản lý dự án — Cộng tác dự án nhẹ mã nguồn mở | NocoBase"
+  title="NocoBase 2: Hệ thống quản lý dự án — Cộng tác dự án nhẹ mã nguồn mở | NocoBase"
   description="Hệ thống quản lý dự án mã nguồn mở dựa trên nền tảng no-code NocoBase: quản lý hai cấp dự án + công việc, người phụ trách, tiến độ, mốc, cảnh báo trễ, phân bố khối lượng. Nhẹ, có thể tự triển khai, phù hợp cho nhóm vừa và nhỏ và cộng tác dự án liên phòng ban."
   keywords="hệ thống quản lý dự án, phần mềm quản lý dự án, hệ thống quản lý công việc, quản lý dự án mã nguồn mở, quản lý dự án nhẹ, quản lý công việc, cộng tác dự án, theo dõi dự án, quản lý mốc, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Được xây dựng trên nền tảng no-code NocoBase. Quản lý hai cấp <strong>dự án + công việc</strong>, bao gồm người phụ trách, tiến độ, mốc, cảnh báo trễ và phân bố khối lượng, nhẹ và có thể tự triển khai.
             </p>
+            <V2Notice className="mt-3">
+              Trang này nói về NocoBase 2. Với NocoBase 3, xem <a href="https://www.nocobase.com/vi-VN/solutions/">ứng dụng mã nguồn mở</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Hai cấp dự án + công việc</span></div></div>

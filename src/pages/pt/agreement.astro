@@ -1,17 +1,25 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage } from "../../utils";
 
 const page = await getPage("agreement", "en");
 
-const title = "Contrato de licenca";
+const title = `NocoBase 2 Contrato de licenca`;
 const description = "Consulte o contrato de licenca da NocoBase. O conteudo juridico permanece em ingles.";
 const keywords = "NocoBase, contrato de licenca, licenca, termos legais";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Este é o contrato de licença do NocoBase 2 e versões anteriores. Para o NocoBase 3, veja o <a href="https://www.nocobase.com/license/">contrato de licença do NocoBase 3</a> (em inglês).
+      </V2Notice>
+    </div>
+  </section>
 
   <section class="section">
     <div class="container">

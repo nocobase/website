@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseJA from "../../../../layouts/BaseJA.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseJA
-  title="受注管理 — オープンソースの受注・売掛管理 | NocoBase"
+  title="NocoBase 2：受注管理 — オープンソースの受注・売掛管理 | NocoBase"
   description="NocoBase ノーコードプラットフォームをベースにしたオープンソースの受注管理。見積、受注、請求、入金までの一連の流れに対応し、承認ワークフロー、多通貨、売掛 KPI、滞留分析を標準装備しています。"
   keywords="受注管理, 受注管理, 見積, 請求管理, 売掛管理, 入金管理, 販売プロセス, 販売承認, オープンソース 受注管理, 多通貨見積, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBase ノーコードプラットフォーム上に構築。<strong>見積 → 受注 → 請求 → 入金</strong> までの一連の流れを網羅し、販売承認ワークフロー、多通貨見積、売掛 KPI、滞留分析を標準搭載しています。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 のソリューションの説明です。NocoBase 3 については<a href="https://www.nocobase.com/ja-JP/solutions/">オープンソースアプリ</a>をご覧ください。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">多通貨見積</span></div></div>

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseVI from "../../../../layouts/BaseVI.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseVI
-  title="Hệ thống quản lý tài sản — Quản lý tài sản IT và tài sản văn phòng mã nguồn mở | NocoBase"
+  title="NocoBase 2: Hệ thống quản lý tài sản — Quản lý tài sản IT và tài sản văn phòng mã nguồn mở | NocoBase"
   description="Hệ thống quản lý tài sản mã nguồn mở dựa trên nền tảng no-code NocoBase: quản lý toàn bộ vòng đời mua sắm, phân bổ, bảo trì, thanh lý, bao gồm tài sản IT, tài sản văn phòng, kèm sổ theo dõi nhà cung cấp, phiếu bảo trì, phân tích mua sắm."
   keywords="quản lý tài sản cố định, quản lý tài sản IT, hệ thống quản lý tài sản, quản lý tài sản mã nguồn mở, quản lý tài sản văn phòng, hệ thống quản lý tài sản cố định, vòng đời tài sản, hệ thống quản lý thiết bị, kiểm kê tài sản, quản lý nhà cung cấp, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Được xây dựng trên nền tảng no-code NocoBase. Quản lý toàn bộ vòng đời <strong>mua sắm → phân bổ → bảo trì → thanh lý</strong>, bao quát tài sản IT và tài sản văn phòng, kèm sổ theo dõi nhà cung cấp và phiếu bảo trì.
             </p>
+            <V2Notice className="mt-3">
+              Trang này nói về giải pháp quản lý tài sản CNTT xây dựng trên NocoBase 2. Với NocoBase 3, xem <a href="https://www.nocobase.com/vi-VN/solution-itam/">NocoITAM</a>, quản lý tài sản CNTT mã nguồn mở với 3 agent CNTT.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Toàn bộ vòng đời</span></div></div>

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseJA from "../../../../layouts/BaseJA.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseJA
-  title="ヘルプデスク(チケット)— オープンソースのカスタマーサポート管理 | NocoBase"
+  title="NocoBase 2：ヘルプデスク(チケット)— オープンソースのカスタマーサポート管理 | NocoBase"
   description="NocoBase ノーコードプラットフォームをベースにしたオープンソースのヘルプデスク。顧客からの問い合わせ受付、スマートな振り分け、SLA 計測、優先度、AI 自動分類、満足度評価、サポート作業画面を標準装備。中小規模のカスタマーサポートチームやアフターサポート部門に適しています。"
   keywords="ヘルプデスク, カスタマーサポート, オープンソース ヘルプデスク, help desk, ticketing, チケット管理, SLA 管理, アフターサポート, カスタマーサービス, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBase ノーコードプラットフォーム上に構築。<strong>顧客の問い合わせ → スマート振り分け → 対応 → 満足度評価</strong> までの一連の流れを網羅し、SLA 計測、優先度管理、AI 自動分類、サポート作業画面を標準搭載しています。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 のソリューションの説明です。NocoBase 3 については<a href="https://www.nocobase.com/ja-JP/solutions/">オープンソースアプリ</a>をご覧ください。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">SLA 自動計測</span></div></div>
