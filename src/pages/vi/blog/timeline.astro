@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import FormattedDate from "../../../components/FormattedDate.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import Layout from "../../../layouts/Layout.astro";
@@ -59,9 +60,9 @@ const tabs = [
 ];
 ---
 
-<Layout title="Ghi chu phat hanh" description={description}>
+<Layout title="Ghi chú phát hành NocoBase 2" description={`Ghi chú phát hành NocoBase 2. ${description}`}>
   <PageHeader
-    title="Ghi chu phat hanh"
+    title="Ghi chú phát hành NocoBase 2"
     description={description}
     breadcrumb={tabs}
   />
@@ -70,6 +71,9 @@ const tabs = [
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-12">
+          <V2Notice className="mb-4">
+            Ghi chú phát hành này dành cho NocoBase 2. Với các bản phát hành NocoBase 3, xem <a href="https://www.nocobase.com/changelog/">changelog</a> (bằng tiếng Anh).
+          </V2Notice>
           <div class="filter-buttons text-center mb-4">
             {filterTypes.map(filter => (
               <div class="form-check form-check-inline">

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import FormattedDate from "../../../components/FormattedDate.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import Layout from "../../../layouts/Layout.astro";
@@ -59,9 +60,9 @@ const tabs = [
 ];
 ---
 
-<Layout title="Notas de versao" description={description}>
+<Layout title="Notas de versão do NocoBase 2" description={`Notas de versão do NocoBase 2. ${description}`}>
   <PageHeader
-    title="Notas de versao"
+    title="Notas de versão do NocoBase 2"
     description={description}
     breadcrumb={tabs}
   />
@@ -70,6 +71,9 @@ const tabs = [
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-12">
+          <V2Notice className="mb-4">
+            Estas notas de versão são do NocoBase 2. Para as versões do NocoBase 3, veja o <a href="https://www.nocobase.com/changelog/">changelog</a> (em inglês).
+          </V2Notice>
           <div class="filter-buttons text-center mb-4">
             {filterTypes.map(filter => (
               <div class="form-check form-check-inline">

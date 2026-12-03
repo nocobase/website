@@ -1,11 +1,12 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage, processor } from "../../utils";
 
 const page = await getPage("agreement", "en");
 
-const title = "許可協議";
+const title = `NocoBase 2 許可協議`;
 const description = "查看 NocoBase 許可協議。協議正文保留英文原文。";
 const keywords = "NocoBase, 許可協議, License Agreement";
 ---
@@ -13,6 +14,13 @@ const keywords = "NocoBase, 許可協議, License Agreement";
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description}>
   </PageHeader>
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        本頁是 NocoBase 2 及更早版本的許可協議。NocoBase 3 請見 <a href="https://www.nocobase.com/license/">NocoBase 3 許可協議</a>（英文）。
+      </V2Notice>
+    </div>
+  </section>
 
   <!-- Start Agreement -->
   <section class="section">

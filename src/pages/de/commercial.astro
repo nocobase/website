@@ -1,14 +1,22 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 
-const title = "Preise";
-const description = "Wir erweitern die Kernfunktionen von NocoBase kontinuierlich und halten es zugleich open source. Gleichzeitig entwickeln wir weitere open-source und kostenlose Plugins. Die meisten kleinen Unternehmen und Teams koennen ihre Anforderungen bereits mit der kostenlosen Community Edition abdecken. Wenn Ihr Unternehmen hoehere Anforderungen an erweiterte Funktionen, Sicherheit, technische Architektur und technischen Support hat, koennen Sie sich fuer die Commercial Edition entscheiden.";
+const title = `NocoBase 2 Preise`;
+const description = `Preise für NocoBase 2. Wir erweitern die Kernfunktionen von NocoBase kontinuierlich und halten es zugleich open source. Gleichzeitig entwickeln wir weitere open-source und kostenlose Plugins. Die meisten kleinen Unternehmen und Teams koennen ihre Anforderungen bereits mit der kostenlosen Community Edition abdecken. Wenn Ihr Unternehmen hoehere Anforderungen an erweiterte Funktionen, Sicherheit, technische Architektur und technischen Support hat, koennen Sie sich fuer die Commercial Edition entscheiden.`;
 const keywords = "NocoBase, Preise, Lizenzen, Community-Edition, Standard-Edition, Professional-Edition, Enterprise-Edition";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Diese Seite zeigt die Preise für NocoBase 2. Für NocoBase 3 (Community kostenlos, Professional 8.000 USD einmalig, Enterprise auf Anfrage) siehe <a href="https://www.nocobase.com/de-DE/pricing/">NocoBase 3 Preise</a>.
+      </V2Notice>
+    </div>
+  </section>
   <!-- Which Edition Start -->
   <section class="section pb-0" id="experience">
     <div class="container">

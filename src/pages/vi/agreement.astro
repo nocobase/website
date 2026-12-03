@@ -1,17 +1,25 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage } from "../../utils";
 
 const page = await getPage("agreement", "en");
 
-const title = "Thoa thuan cap phep";
+const title = `NocoBase 2 Thoa thuan cap phep`;
 const description = "Xem thoa thuan cap phep cua NocoBase. Noi dung phap ly duoc giu nguyen bang tieng Anh.";
 const keywords = "NocoBase, thoa thuan cap phep, giay phep, dieu khoan phap ly";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Đây là thỏa thuận cấp phép cho NocoBase 2 và các phiên bản trước. Với NocoBase 3, xem <a href="https://www.nocobase.com/license/">thỏa thuận cấp phép NocoBase 3</a> (bằng tiếng Anh).
+      </V2Notice>
+    </div>
+  </section>
 
   <section class="section">
     <div class="container">

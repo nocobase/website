@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import BaseCN from "../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -49,7 +50,7 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <BaseCN
-  title="无代码、灵活且强大的 CRM 基座"
+  title="NocoBase 2 CRM 方案：无代码、灵活且强大的 CRM 基座"
   description="开箱即用。提供极致的定制能力，且完全保障数据主权。你可以在此基础上任意扩展字段、区块、功能及页面，使其完全符合你的业务需求。"
   keywords="NocoBase CRM, 客户关系管理, 无代码CRM, 开源CRM, 自定义CRM"
 >
@@ -67,11 +68,9 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
             <h1 class="fw-bold mt-2 mb-3">无代码、灵活且强大的<br/>CRM 基座</h1>
 
             <p class="para-desc text-muted">开箱即用。提供极致的定制能力，且完全保障数据主权。你可以在此基础上任意扩展字段、区块、功能及页面，使其完全符合你的业务需求。</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> 基于 NocoBase 1.x 搭建（2.0 准备中）
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              本页介绍的是 NocoBase 2 及更早版本的 CRM 方案。NocoBase 3 请看 <a href="https://www.nocobase.com/zh-CN/solution-crm/">NocoCRM</a>：开源即用，配备 6 个销售 Agent。
+            </V2Notice>
             
             <!-- 标签 -->
             <div class="row mt-4">

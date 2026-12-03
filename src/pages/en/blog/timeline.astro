@@ -1,8 +1,8 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import FormattedDate from "../../../components/FormattedDate.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import Layout from "../../../layouts/Layout.astro";
-import V2Notice from "../../../components/V2Notice.astro";
 import { listReleaseNotes, url, processor } from "../../../utils";
 
 const description = "Learn about the latest features, improvements, and bug fixes.";
@@ -66,18 +66,14 @@ const tabs = [
     description={description}
     breadcrumb={tabs}
   />
-  <section class="pt-4">
-    <div class="container">
-      <V2Notice>
-        These release notes cover NocoBase 2. For NocoBase 3 releases, see the <a href="https://www.nocobase.com/changelog/">changelog</a>.
-      </V2Notice>
-    </div>
-  </section>
 
   <section class="section">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-12">
+          <V2Notice className="mb-4">
+            These release notes cover NocoBase 2. For NocoBase 3 releases, see the <a href="https://www.nocobase.com/changelog/">changelog</a>.
+          </V2Notice>
           <div class="filter-buttons text-center mb-4">
             {filterTypes.map(filter => (
               <div class="form-check form-check-inline">

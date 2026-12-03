@@ -1,14 +1,22 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 
-const title = "Harga";
-const description = "Kami terus meningkatkan kemampuan inti NocoBase dan tetap menjaganya sebagai open source, sambil terus mengembangkan lebih banyak plugin open source dan gratis. Sebagian besar bisnis kecil dan tim dapat memenuhi kebutuhannya dengan Community Edition gratis. Ketika bisnis Anda memiliki kebutuhan yang lebih tinggi untuk fitur lanjutan, keamanan, arsitektur teknis, dan dukungan teknis, Anda dapat memilih Commercial Edition.";
+const title = `NocoBase 2 Harga`;
+const description = `Harga NocoBase 2. Kami terus meningkatkan kemampuan inti NocoBase dan tetap menjaganya sebagai open source, sambil terus mengembangkan lebih banyak plugin open source dan gratis. Sebagian besar bisnis kecil dan tim dapat memenuhi kebutuhannya dengan Community Edition gratis. Ketika bisnis Anda memiliki kebutuhan yang lebih tinggi untuk fitur lanjutan, keamanan, arsitektur teknis, dan dukungan teknis, Anda dapat memilih Commercial Edition.`;
 const keywords = "NocoBase, harga, lisensi, edisi community, edisi standard, edisi professional, edisi enterprise";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Halaman ini menampilkan harga NocoBase 2. Untuk NocoBase 3 (Community gratis, Professional US$8.000 sekali bayar, Enterprise sesuai penawaran), lihat <a href="https://www.nocobase.com/id-ID/pricing/">harga NocoBase 3</a>.
+      </V2Notice>
+    </div>
+  </section>
   <!-- Which Edition Start -->
   <section class="section pb-0" id="experience">
     <div class="container">

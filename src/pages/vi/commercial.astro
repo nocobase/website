@@ -1,14 +1,22 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 
-const title = "Bang gia";
-const description = "Chung toi lien tuc nang cao cac nang luc cot loi cua NocoBase va van giu nen tang nay o dang open source, dong thoi tiep tuc phat trien them nhieu plugin open source va mien phi. Phan lon doanh nghiep nho va cac doi ngu co the dap ung nhu cau bang Community Edition mien phi. Khi doanh nghiep cua ban co yeu cau cao hon ve tinh nang nang cao, bao mat, kien truc ky thuat va ho tro ky thuat, ban co the chon Commercial Edition.";
+const title = `NocoBase 2 Bang gia`;
+const description = `Bảng giá NocoBase 2. Chung toi lien tuc nang cao cac nang luc cot loi cua NocoBase va van giu nen tang nay o dang open source, dong thoi tiep tuc phat trien them nhieu plugin open source va mien phi. Phan lon doanh nghiep nho va cac doi ngu co the dap ung nhu cau bang Community Edition mien phi. Khi doanh nghiep cua ban co yeu cau cao hon ve tinh nang nang cao, bao mat, kien truc ky thuat va ho tro ky thuat, ban co the chon Commercial Edition.`;
 const keywords = "NocoBase, bang gia, giay phep, phien ban community, phien ban standard, phien ban professional, phien ban enterprise";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Trang này hiển thị bảng giá của NocoBase 2. Với NocoBase 3 (Community miễn phí, Professional 8.000 USD trả một lần, Enterprise báo giá riêng), xem <a href="https://www.nocobase.com/vi-VN/pricing/">bảng giá NocoBase 3</a>.
+      </V2Notice>
+    </div>
+  </section>
   <!-- Which Edition Start -->
   <section class="section pb-0" id="experience">
     <div class="container">

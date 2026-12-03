@@ -1,17 +1,25 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage } from "../../utils";
 
 const page = await getPage("agreement", "en");
 
-const title = "Perjanjian lisensi";
+const title = `NocoBase 2 Perjanjian lisensi`;
 const description = "Lihat perjanjian lisensi NocoBase. Isi hukum tetap dalam bahasa Inggris.";
 const keywords = "NocoBase, perjanjian lisensi, lisensi, ketentuan hukum";
 ---
 
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description} />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Ini adalah perjanjian lisensi untuk NocoBase 2 dan versi sebelumnya. Untuk NocoBase 3, lihat <a href="https://www.nocobase.com/license/">perjanjian lisensi NocoBase 3</a> (dalam bahasa Inggris).
+      </V2Notice>
+    </div>
+  </section>
 
   <section class="section">
     <div class="container">

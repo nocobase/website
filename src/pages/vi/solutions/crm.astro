@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -51,7 +52,7 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Nen tang CRM No-Code Linh Hoat va Manh Me"
+  title="Giải pháp CRM NocoBase 2: Nen tang CRM No-Code Linh Hoat va Manh Me"
   description="San sang de su dung ngay, dong thoi cung cap kha nang tuy bien sau va quyen kiem soat du lieu tron ven. Mo rong field, block, function va page de CRM phu hop voi nghiep vu cua ban."
   keywords="NocoBase CRM, CRM no-code, CRM ma nguon mo, CRM tuy chinh, quan ly quan he khach hang"
 >
@@ -68,11 +69,9 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Nen tang CRM<br/>No-Code Linh Hoat va Manh Me</h1>
             <p class="para-desc text-muted">San sang de dua vao su dung ngay, dong thoi cho phep tuy bien manh me theo nhu cau rieng. Mo rong field, block va page de xay dung giai phap phu hop nhat cho doanh nghiep, trong khi ban van giu quyen kiem soat du lieu tron ven.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Xay dung tren NocoBase 1.x (2.0 dang duoc phat trien)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Trang này nói về giải pháp CRM cho NocoBase 2 và các phiên bản trước. Với NocoBase 3, xem <a href="https://www.nocobase.com/vi-VN/solution-crm/">NocoCRM</a>, CRM bán hàng mã nguồn mở với 6 agent bán hàng.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">

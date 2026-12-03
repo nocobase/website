@@ -1,11 +1,12 @@
 ---
+import V2Notice from "../../components/V2Notice.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getPage, processor } from "../../utils";
 
 const page = await getPage("agreement", "en");
 
-const title = page.title;
+const title = `NocoBase 2 ${(page.title).replace(/^NocoBase\s*/, '')}`;
 const description = page.description;
 const keywords = page.keywords;
 ---
@@ -13,6 +14,13 @@ const keywords = page.keywords;
 <Layout title={title} description={description} keywords={keywords}>
   <PageHeader title={title} description={description}>
   </PageHeader>
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        Ceci est le contrat de licence de NocoBase 2 et des versions antérieures. Pour NocoBase 3, consultez le <a href="https://www.nocobase.com/license/">contrat de licence de NocoBase 3</a> (en anglais).
+      </V2Notice>
+    </div>
+  </section>
 
   <!-- Start Agreement -->
   <section class="section">
