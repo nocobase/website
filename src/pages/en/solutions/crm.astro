@@ -10,6 +10,7 @@ import leadConversionDemoGuides from "../../../data/crm-lead-conversion-demo-en.
 import opportunityDemoGuides from "../../../data/crm-opportunity-demo-en.json";
 import extensionDemoGuides from "../../../data/crm-extension-demo-en.json";
 import JsonLd from "../../../components/JsonLd.astro";
+import V2Notice from "../../../components/V2Notice.astro";
 import { generateSolutionSchema } from "../../../seo/schema";
 
 // Get plugin data
@@ -51,13 +52,16 @@ console.log('Found plugins:', crmPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="No-code, Flexible & Powerful CRM Platform"
+  title="NocoBase 2 CRM Solution: No-code, Flexible & Powerful CRM Platform"
   description="Ready to use out of the box. Provides ultimate customization capabilities while ensuring complete data sovereignty. You can extend fields, blocks, functions, and pages on this foundation to make it fully meet your business needs."
   keywords="NocoBase CRM, Customer Relationship Management, No-code CRM, Open Source CRM, Custom CRM"
 >
   <!-- Hero/Banner Start -->
   <section class="bg-half-170 bg-light d-table w-100">
     <div class="container">
+      <V2Notice className="mb-4">
+        This page is about the CRM solution for NocoBase 2 and earlier. For NocoBase 3, see <a href="https://www.nocobase.com/solution-crm/">NocoCRM</a>, an open-source sales CRM with 6 sales agents.
+      </V2Notice>
       <div class="row align-items-center">
         <div class="col-lg-6 col-md-7 order-1 order-md-1">
           <div class="title-heading">

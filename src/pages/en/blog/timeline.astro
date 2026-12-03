@@ -2,6 +2,7 @@
 import FormattedDate from "../../../components/FormattedDate.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import Layout from "../../../layouts/Layout.astro";
+import V2Notice from "../../../components/V2Notice.astro";
 import { listReleaseNotes, url, processor } from "../../../utils";
 
 const description = "Learn about the latest features, improvements, and bug fixes.";
@@ -59,12 +60,19 @@ const tabs = [
 ];
 ---
 
-<Layout title="Release Notes" description={description}>
+<Layout title="NocoBase 2 Release Notes" description={`NocoBase 2 release notes. ${description}`}>
   <PageHeader
-    title="Release Notes"
+    title="NocoBase 2 Release Notes"
     description={description}
     breadcrumb={tabs}
   />
+  <section class="pt-4">
+    <div class="container">
+      <V2Notice>
+        These release notes cover NocoBase 2. For NocoBase 3 releases, see the <a href="https://www.nocobase.com/changelog/">changelog</a>.
+      </V2Notice>
+    </div>
+  </section>
 
   <section class="section">
     <div class="container">
