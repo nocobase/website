@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseES from "../../../../layouts/BaseES.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseES
-  title="Sistema de Recursos Humanos — gestión de RRHH open source | NocoBase"
+  title="NocoBase 2: Sistema de Recursos Humanos — gestión de RRHH open source | NocoBase"
   description="Sistema RRHH open source basado en la plataforma no-code de NocoBase: ficha del empleado, incorporación, baja, vacaciones, seguimiento del periodo de prueba, puestos y estructura departamental. Ligero, autoalojable, adecuado para equipos de RRHH en pymes."
   keywords="sistema RRHH, software RRHH, sistema de recursos humanos, sistema RRHH open source, gestión de empleados, gestión de incorporaciones, gestión de bajas, aprobación de vacaciones, gestión del periodo de prueba, organigrama, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construido sobre la plataforma no-code de NocoBase. Ficha del empleado y seguimiento integral de <strong>incorporación, baja, vacaciones y periodo de prueba</strong>, junto con la estructura de puestos y departamentos.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Listas de incorporación / baja</span></div></div>

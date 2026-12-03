@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseFR from "../../../../layouts/BaseFR.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseFR
-  title="RH / Ressources Humaines — logiciel RH open source | NocoBase"
+  title="NocoBase 2 : RH / Ressources Humaines — logiciel RH open source | NocoBase"
   description="Système RH open source basé sur la plateforme no-code NocoBase : registre des collaborateurs, suivi des arrivées, départs, congés et périodes d'essai, gestion des postes et de la structure organisationnelle. Léger et auto-hébergeable, adapté aux équipes RH des PME."
   keywords="logiciel RH, ressources humaines, système RH, RH open source, gestion des collaborateurs, gestion des arrivées, gestion des départs, approbation des congés, gestion des périodes d'essai, organigramme, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construit sur la plateforme no-code NocoBase. Registre des collaborateurs, suivi complet <strong>arrivées, départs, congés et périodes d'essai</strong>, avec gestion des postes et de la structure organisationnelle.
             </p>
+            <V2Notice className="mt-3">
+              Cette page concerne NocoBase 2. Pour NocoBase 3, consultez les <a href="https://www.nocobase.com/fr-FR/solutions/">applications open source</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Checklists arrivée / départ</span></div></div>

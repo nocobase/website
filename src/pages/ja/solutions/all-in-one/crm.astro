@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseJA from "../../../../layouts/BaseJA.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseJA
-  title="CRM(顧客管理)— オープンソース・セルフホスト可能 | NocoBase"
+  title="NocoBase 2：CRM(顧客管理)— オープンソース・セルフホスト可能 | NocoBase"
   description="NocoBase ノーコードプラットフォームをベースにしたオープンソース CRM。リード管理、顧客フォロー、転換、マージ・重複排除、顧客 360 ビューを標準装備。すぐに使え、セルフホストにも対応します。"
   keywords="CRM, オープンソース CRM, 顧客管理システム, 顧客関係管理, リード管理, 顧客フォロー, 顧客 360, ノーコード CRM, セルフホスト CRM, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBase ノーコードプラットフォーム上に構築。リード、フォローアップ、転換、マージ・重複排除までの一連の流れをカバーし、顧客 360 ビューで受注・チケット・プロジェクト・資産の履歴を集約します。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 で構築した CRM ソリューションの説明です。NocoBase 3 については <a href="https://www.nocobase.com/ja-JP/solution-crm/">NocoCRM</a>（オープンソース、営業エージェント 6 種搭載）をご覧ください。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">リードステージ管理</span></div></div>

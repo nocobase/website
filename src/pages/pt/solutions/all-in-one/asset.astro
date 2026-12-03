@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BasePT from "../../../../layouts/BasePT.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BasePT
-  title="Gestão de Ativos — sistema open source para ativos de TI e de escritório | NocoBase"
+  title="NocoBase 2: Gestão de Ativos — sistema open source para ativos de TI e de escritório | NocoBase"
   description="Sistema open source de gestão de ativos baseado na plataforma no-code NocoBase: ciclo de vida completo — aquisição, alocação, manutenção e baixa — para ativos de TI e de escritório, com cadastro de fornecedores, ordens de manutenção e análise de compras."
   keywords="gestão de ativos, gestão de ativos de TI, sistema de gestão de ativos, gestão de ativos open source, gestão de ativos de escritório, sistema patrimonial, ciclo de vida do ativo, sistema de gestão de equipamentos, inventário de ativos, gestão de fornecedores, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construído sobre a plataforma no-code NocoBase. Ciclo de vida completo: <strong>aquisição → alocação → manutenção → baixa</strong>, abrangendo ativos de TI e de escritório, com cadastro de fornecedores e ordens de manutenção.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata de uma solução de gestão de ativos de TI criada com o NocoBase 2. Para o NocoBase 3, veja o <a href="https://www.nocobase.com/pt-BR/solution-itam/">NocoITAM</a>, gestão de ativos de TI open source com 3 agentes de TI.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Ciclo de vida completo</span></div></div>

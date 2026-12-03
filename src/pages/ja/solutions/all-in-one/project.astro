@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseJA from "../../../../layouts/BaseJA.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseJA
-  title="プロジェクト管理 — 軽量なオープンソースのプロジェクト連携 | NocoBase"
+  title="NocoBase 2：プロジェクト管理 — 軽量なオープンソースのプロジェクト連携 | NocoBase"
   description="NocoBase ノーコードプラットフォームをベースにしたオープンソースのプロジェクト管理。プロジェクトとタスクの 2 階層管理、担当者、進捗、マイルストーン、遅延アラート、作業量分布に対応。軽量でセルフホストでき、中小規模チームや部門横断のプロジェクト連携に適しています。"
   keywords="プロジェクト管理, プロジェクト管理システム, タスク管理, オープンソース プロジェクト管理, 軽量プロジェクト管理, タスク管理システム, プロジェクト連携, プロジェクト追跡, マイルストーン管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBase ノーコードプラットフォーム上に構築。<strong>プロジェクト + タスク</strong> の 2 階層管理で、担当者、進捗、マイルストーン、遅延アラート、作業量分布までカバーします。軽量でセルフホスト可能です。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 のソリューションの説明です。NocoBase 3 については<a href="https://www.nocobase.com/ja-JP/solutions/">オープンソースアプリ</a>をご覧ください。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">プロジェクト+タスク 2 階層</span></div></div>

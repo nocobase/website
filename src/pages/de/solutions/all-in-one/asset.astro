@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseDE from "../../../../layouts/BaseDE.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseDE
-  title="Anlagenverwaltung – Open-Source IT-Asset-Management und Büroanlagen | NocoBase"
+  title="NocoBase 2: Anlagenverwaltung – Open-Source IT-Asset-Management und Büroanlagen | NocoBase"
   description="Open-Source Anlagenverwaltung auf Basis der No-Code-Plattform NocoBase: Lebenszyklus von Beschaffung, Zuweisung, Wartung und Aussonderung für IT-Anlagen und Büroanlagen; mit Lieferantenverzeichnis, Wartungstickets und Beschaffungsanalyse."
   keywords="Anlagenverwaltung, IT-Asset-Management, Asset-Management, Open-Source Anlagenverwaltung, Büroanlagen, Anlagen-Lebenszyklus, Equipment-Management, Inventur, Lieferantenmanagement, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Auf der No-Code-Plattform NocoBase aufgebaut. Lebenszyklusverwaltung mit <strong>Beschaffung → Zuweisung → Wartung → Aussonderung</strong>, für IT-Anlagen und Büroanlagen – ergänzt durch Lieferantenverzeichnis und Wartungstickets.
             </p>
+            <V2Notice className="mt-3">
+              Diese Seite beschreibt eine IT-Asset-Management-Lösung auf Basis von NocoBase 2. Für NocoBase 3 siehe <a href="https://www.nocobase.com/de-DE/solution-itam/">NocoITAM</a>, Open-Source-IT-Asset-Management mit 3 IT-Agenten.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Voller Lebenszyklus</span></div></div>

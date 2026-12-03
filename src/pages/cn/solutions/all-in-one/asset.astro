@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseCN from "../../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseCN
-  title="固定资产管理系统 — 开源 IT 资产与办公资产管理 | NocoBase"
+  title="NocoBase 2：固定资产管理系统 — 开源 IT 资产与办公资产管理 | NocoBase"
   description="基于 NocoBase 无代码平台的开源固定资产管理系统：采购、分配、维护、报废全生命周期管理，涵盖 IT 资产、办公资产，内置供应商台账、维护工单、采购分析。"
   keywords="固定资产管理, IT 资产管理, 资产管理系统, 开源资产管理, 办公资产管理, 固定资产管理系统, 资产生命周期, 设备管理系统, 资产盘点, 供应商管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基于 NocoBase 无代码平台构建。<strong>采购 → 分配 → 维护 → 报废</strong> 的全生命周期管理，覆盖 IT 资产与办公资产，配套供应商台账与维护工单。
             </p>
+            <V2Notice className="mt-3">
+              本页介绍的是基于 NocoBase 2 的 IT 资产管理方案。NocoBase 3 请看 <a href="https://www.nocobase.com/zh-CN/solution-itam/">NocoITAM</a>：开源即用，配备 3 个资产 Agent。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">全生命周期</span></div></div>

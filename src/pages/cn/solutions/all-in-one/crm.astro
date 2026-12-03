@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseCN from "../../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseCN
-  title="CRM 客户管理系统 — 开源、可自部署 | NocoBase"
+  title="NocoBase 2：CRM 客户管理系统 — 开源、可自部署 | NocoBase"
   description="基于 NocoBase 无代码平台的开源 CRM 系统：线索管理、客户跟进、转化、合并去重、客户 360 视图。开箱即用，支持自部署。"
   keywords="CRM 系统, 开源 CRM, 客户管理系统, 客户关系管理, 线索管理, 客户跟进, 客户 360, 无代码 CRM, 自部署 CRM, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基于 NocoBase 无代码平台构建。覆盖线索、跟进、转化、合并去重的完整流程，客户 360 视图聚合订单、工单、项目、资产历史记录。
             </p>
+            <V2Notice className="mt-3">
+              本页介绍的是基于 NocoBase 2 的 CRM 方案。NocoBase 3 请看 <a href="https://www.nocobase.com/zh-CN/solution-crm/">NocoCRM</a>：开源即用，配备 6 个销售 Agent。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">线索阶段管理</span></div></div>

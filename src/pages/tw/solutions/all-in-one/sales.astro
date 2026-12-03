@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseTW from "../../../../layouts/BaseTW.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseTW
-  title="訂單管理系統 — 開源銷售訂單與應收管理 | NocoBase"
+  title="NocoBase 2：訂單管理系統 — 開源銷售訂單與應收管理 | NocoBase"
   description="基於 NocoBase 無程式碼平台的開源訂單管理系統：報價單、銷售訂單、發票、收款的完整鏈路，內建簽核流程、多幣別、應收帳款 KPI 與逾期分析。"
   keywords="訂單管理系統, 銷售訂單管理, 報價單, 發票管理, 應收帳款管理, 收款管理, 銷售流程, 銷售簽核, 開源訂單管理, 多幣別報價, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基於 NocoBase 無程式碼平台構建。<strong>報價 → 訂單 → 發票 → 收款</strong> 的完整鏈路，內建銷售簽核工作流、多幣別報價、應收帳款 KPI 與逾期分析。
             </p>
+            <V2Notice className="mt-3">
+              本頁介紹的是 NocoBase 2 的方案。NocoBase 3 請見<a href="https://www.nocobase.com/zh-TW/solutions/">開源應用</a>。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">多幣別報價</span></div></div>

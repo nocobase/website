@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -40,7 +41,7 @@ console.log('Found plugins:', ticketingPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Efficient and Convenient Ticketing Management System"
+  title="NocoBase 2: Efficient and Convenient Ticketing Management System"
   description="NocoBase ticketing management system serves as an important complement to CRM, providing complete ticket lifecycle management, from customer contact creation to ticket assignment and processing, achieving full-process digital management."
   keywords="NocoBase Ticketing System, Ticket Management, Customer Service System, After-sales Service, Ticket Assignment"
 >
@@ -57,11 +58,9 @@ console.log('Found plugins:', ticketingPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Efficient and Convenient<br/>Ticketing Management System</h1>
             <p class="para-desc text-muted">NocoBase ticketing management system serves as an important complement to CRM, providing complete ticket lifecycle management. From customer contact creation to ticket entry, assignment, processing and tracking, achieving full-process digital management of after-sales service.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Built with NocoBase 1.x (2.0 in development)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Esta página trata do NocoBase 2. Para o NocoBase 3, veja os <a href="https://www.nocobase.com/pt-BR/solutions/">apps open source</a>.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">

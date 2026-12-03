@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import BaseTW from "../../../layouts/BaseTW.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -37,7 +38,7 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <BaseTW
-  title="全面的研發項目管理解決方案"
+  title="NocoBase 2：全面的研發項目管理解決方案"
   description="NocoBase 研發項目管理系統提供完整的研發項目生命週期管理能力。從需求規劃、任務分配、進度跟蹤到質量管理，實現研發全流程數字化管理和團隊協作。"
   keywords="NocoBase 研發項目管理, 任務管理, 團隊協作, 敏捷開發, 質量管理"
 >
@@ -54,11 +55,9 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">全面的<br/>研發項目管理解決方案</h1>
             <p class="para-desc text-muted">基於 NocoBase 構建的強大且靈活的研發專案管理平台。支援敏捷、瀑布與混合等多種開發方法，在同一平台上統一管理需求、任務、團隊、迭代與品質。</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> 基於 NocoBase 1.x 搭建（2.0 準備中）
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              本頁介紹的是 NocoBase 2 的方案。NocoBase 3 請見<a href="https://www.nocobase.com/zh-TW/solutions/">開源應用</a>。
+            </V2Notice>
 
             <!-- 標籤 -->
             <div class="row mt-4">

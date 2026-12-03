@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseTW from "../../../../layouts/BaseTW.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseTW
-  title="專案管理系統 — 開源輕量專案協作 | NocoBase"
+  title="NocoBase 2：專案管理系統 — 開源輕量專案協作 | NocoBase"
   description="基於 NocoBase 無程式碼平台的開源專案管理系統：專案 + 任務兩級管理、負責人、進度、里程碑、延期預警、工作量分布。輕量、可自架，適合中小團隊與跨部門專案協作。"
   keywords="專案管理系統, 專案管理軟體, 任務管理系統, 開源專案管理, 輕量專案管理, 任務管理, 專案協作, 專案追蹤, 里程碑管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基於 NocoBase 無程式碼平台構建。<strong>專案 + 任務</strong> 兩級管理，涵蓋負責人、進度、里程碑、延期預警與工作量分布，輕量、可自架部署。
             </p>
+            <V2Notice className="mt-3">
+              本頁介紹的是 NocoBase 2 的方案。NocoBase 3 請見<a href="https://www.nocobase.com/zh-TW/solutions/">開源應用</a>。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">專案 + 任務兩級</span></div></div>

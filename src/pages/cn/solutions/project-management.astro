@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import BaseCN from "../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -37,7 +38,7 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <BaseCN
-  title="全面的研发项目管理解决方案"
+  title="NocoBase 2：全面的研发项目管理解决方案"
   description="NocoBase 研发项目管理系统提供完整的研发项目生命周期管理能力。从需求规划、任务分配、进度跟踪到质量管理，实现研发全流程数字化管理和团队协作。"
   keywords="NocoBase 研发项目管理, 任务管理, 团队协作, 敏捷开发, 质量管理"
 >
@@ -54,11 +55,9 @@ console.log('Found plugins:', projectPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">全面的<br/>研发项目管理解决方案</h1>
             <p class="para-desc text-muted">基于 NocoBase 构建的强大、灵活的研发项目管理平台。支持敏捷、瀑布和混合等多种开发方法。在一个平台上管理需求、任务、团队、迭代和质量。</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> 基于 NocoBase 1.x 搭建（2.0 准备中）
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              本页介绍的是 NocoBase 2 的方案。NocoBase 3 请看<a href="https://www.nocobase.com/zh-CN/solutions/">开源应用</a>。
+            </V2Notice>
 
             <!-- 标签 -->
             <div class="row mt-4">

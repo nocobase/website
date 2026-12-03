@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import AIAvatar from "../../../components/AIAvatar.astro";
@@ -7,7 +8,7 @@ import { generateSolutionSchema } from "../../../seo/schema";
 ---
 
 <Layout
-  title="CRM 2.0 営業管理システム - NocoBase"
+  title="NocoBase 2：CRM 2.0 営業管理システム - NocoBase"
   description="NocoBaseノーコードプラットフォームで構築したCRM 2.0営業管理システム。モジュール設計で完全な販売サイクルを管理。AIによるリードスコアリング、商談勝率予測などをサポート。"
   keywords="NocoBase CRM, AI CRM, 営業管理, 商談管理, 顧客関係管理, リード管理, ノーコードCRM"
 >
@@ -26,6 +27,9 @@ import { generateSolutionSchema } from "../../../seo/schema";
             <p class="para-desc text-muted">
               NocoBaseノーコードプラットフォームで構築。モジュール設計で完全な販売サイクルを管理。ワークフロー自動化で定型業務を処理し、AIがリードスコアリング、商談分析などをアシスト。
             </p>
+            <V2Notice className="mt-3">
+              このページは NocoBase 2 で構築した CRM ソリューションの説明です。NocoBase 3 については <a href="https://www.nocobase.com/ja-JP/solution-crm/">NocoCRM</a>（オープンソース、営業エージェント 6 種搭載）をご覧ください。
+            </V2Notice>
 
             <!-- Core Values -->
             <div class="row mt-4 g-3">

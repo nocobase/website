@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseCN from "../../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseCN
-  title="项目管理系统 — 开源轻量项目协作 | NocoBase"
+  title="NocoBase 2：项目管理系统 — 开源轻量项目协作 | NocoBase"
   description="基于 NocoBase 无代码平台的开源项目管理系统：项目+任务两级管理、负责人、进度、里程碑、延期预警、工作量分布。轻量、可自部署，适合中小团队与跨部门项目协作。"
   keywords="项目管理系统, 项目管理软件, 任务管理系统, 开源项目管理, 轻量项目管理, 任务管理, 项目协作, 项目跟踪, 里程碑管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基于 NocoBase 无代码平台构建。<strong>项目 + 任务</strong> 两级管理，涵盖负责人、进度、里程碑、延期预警与工作量分布，轻量、可自部署。
             </p>
+            <V2Notice className="mt-3">
+              本页介绍的是 NocoBase 2 的方案。NocoBase 3 请看<a href="https://www.nocobase.com/zh-CN/solutions/">开源应用</a>。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">项目+任务两级</span></div></div>

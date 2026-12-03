@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseES from "../../../../layouts/BaseES.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseES
-  title="Sistema CRM — open source y autoalojable | NocoBase"
+  title="NocoBase 2: Sistema CRM — open source y autoalojable | NocoBase"
   description="Sistema CRM open source basado en la plataforma no-code de NocoBase: gestión de leads, seguimiento de clientes, conversión, fusión / deduplicación y vista 360 del cliente. Listo para usar y autoalojable."
   keywords="sistema CRM, CRM open source, sistema de gestión de clientes, CRM, gestión de leads, seguimiento de clientes, cliente 360, CRM no-code, CRM autoalojable, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Construido sobre la plataforma no-code de NocoBase. Cubre el flujo completo de leads, seguimiento, conversión y deduplicación; la vista 360 del cliente agrega el histórico de pedidos, tickets, proyectos y activos.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre una solución CRM creada con NocoBase 2. Para NocoBase 3, consulta <a href="https://www.nocobase.com/es-ES/solution-crm/">NocoCRM</a>, un CRM de ventas de código abierto con 6 agentes de ventas.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Gestión por etapas de leads</span></div></div>

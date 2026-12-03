@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import AIAvatar from "../../../components/AIAvatar.astro";
@@ -7,7 +8,7 @@ import { generateSolutionSchema } from "../../../seo/schema";
 ---
 
 <Layout
-  title="CRM 2.0 - Sistema de gestión comercial"
+  title="NocoBase 2: CRM 2.0 - Sistema de gestión comercial"
   description="Sistema CRM 2.0 construido sobre la plataforma no-code de NocoBase. Diseño modular con ciclo comercial completo y funciones como puntuación de leads asistida por IA y predicción de cierre de oportunidades."
   keywords="NocoBase CRM, CRM con IA, gestión comercial, oportunidades, clientes, leads, CRM no-code"
 >
@@ -26,6 +27,9 @@ import { generateSolutionSchema } from "../../../seo/schema";
             <p class="para-desc text-muted">
               Construido sobre la plataforma no-code de NocoBase. Diseño modular con un ciclo comercial completo. La automatización gestiona tareas rutinarias y la IA ayuda con la puntuación de leads, el análisis de oportunidades y mucho más.
             </p>
+            <V2Notice className="mt-3">
+              Esta página trata sobre una solución CRM creada con NocoBase 2. Para NocoBase 3, consulta <a href="https://www.nocobase.com/es-ES/solution-crm/">NocoCRM</a>, un CRM de ventas de código abierto con 6 agentes de ventas.
+            </V2Notice>
 
             <!-- Core Values -->
             <div class="row mt-4 g-3">

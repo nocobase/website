@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseDE from "../../../../layouts/BaseDE.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseDE
-  title="CRM (Kundenverwaltung) – Open Source und selbst hostbar | NocoBase"
+  title="NocoBase 2: CRM (Kundenverwaltung) – Open Source und selbst hostbar | NocoBase"
   description="Open-Source CRM auf Basis der No-Code-Plattform NocoBase: Lead-Verwaltung, Kundenbetreuung, Konvertierung, Dublettenbereinigung, 360-Grad-Kundenansicht. Sofort einsatzbereit, selbst hostbar."
   keywords="CRM, Open-Source CRM, Kundenverwaltung, Kundenbeziehungsmanagement, Lead-Verwaltung, Kundennachverfolgung, 360-Grad-Kundenansicht, No-Code CRM, selbst gehostetes CRM, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Auf der No-Code-Plattform NocoBase aufgebaut. Deckt den vollständigen Prozess von Lead über Nachverfolgung und Konvertierung bis Dublettenbereinigung ab; die 360-Grad-Kundenansicht bündelt Aufträge, Tickets, Projekte und Anlagen.
             </p>
+            <V2Notice className="mt-3">
+              Diese Seite beschreibt eine CRM-Lösung auf Basis von NocoBase 2. Für NocoBase 3 siehe <a href="https://www.nocobase.com/de-DE/solution-crm/">NocoCRM</a>, ein Open-Source-Vertriebs-CRM mit 6 Vertriebs-Agenten.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Lead-Phasenverwaltung</span></div></div>

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseVI from "../../../../layouts/BaseVI.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseVI
-  title="Hệ thống quản lý nhân sự — Quản lý nguồn nhân lực mã nguồn mở | NocoBase"
+  title="NocoBase 2: Hệ thống quản lý nhân sự — Quản lý nguồn nhân lực mã nguồn mở | NocoBase"
   description="Hệ thống quản lý nhân sự mã nguồn mở dựa trên nền tảng no-code NocoBase: hồ sơ nhân viên, vào việc, nghỉ việc, xin nghỉ, theo dõi thử việc, cấu trúc tổ chức theo vị trí và phòng ban. Nhẹ, có thể tự triển khai, phù hợp cho nhóm HR của doanh nghiệp vừa và nhỏ."
   keywords="hệ thống quản lý nhân sự, hệ thống quản lý nguồn nhân lực, hệ thống HR mã nguồn mở, hệ thống quản lý nhân viên, quản lý vào việc, quản lý nghỉ việc, phê duyệt xin nghỉ, quản lý thử việc, quản lý cơ cấu tổ chức, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Được xây dựng trên nền tảng no-code NocoBase. Hồ sơ nhân viên, theo dõi toàn quy trình <strong>vào việc, nghỉ việc, xin nghỉ, thử việc</strong>, kết hợp với cấu trúc tổ chức theo vị trí và phòng ban.
             </p>
+            <V2Notice className="mt-3">
+              Trang này nói về NocoBase 2. Với NocoBase 3, xem <a href="https://www.nocobase.com/vi-VN/solutions/">ứng dụng mã nguồn mở</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Checklist vào việc / nghỉ việc</span></div></div>

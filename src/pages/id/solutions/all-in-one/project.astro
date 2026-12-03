@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseID from "../../../../layouts/BaseID.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseID
-  title="Sistem Manajemen Proyek — Kolaborasi Proyek Ringan Open Source | NocoBase"
+  title="NocoBase 2: Sistem Manajemen Proyek — Kolaborasi Proyek Ringan Open Source | NocoBase"
   description="Sistem manajemen proyek open source di atas platform tanpa kode NocoBase: pengelolaan dua tingkat proyek + tugas, penanggung jawab, progres, tonggak pencapaian, peringatan keterlambatan, distribusi beban kerja. Ringan, dapat di-deploy sendiri, cocok untuk tim kecil-menengah dan kolaborasi proyek lintas departemen."
   keywords="sistem manajemen proyek, perangkat lunak manajemen proyek, sistem manajemen tugas, manajemen proyek open source, manajemen proyek ringan, manajemen tugas, kolaborasi proyek, pelacakan proyek, manajemen tonggak pencapaian, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Dibangun di atas platform tanpa kode NocoBase. Pengelolaan dua tingkat <strong>proyek + tugas</strong>, mencakup penanggung jawab, progres, tonggak pencapaian, peringatan keterlambatan, dan distribusi beban kerja; ringan dan dapat di-deploy sendiri.
             </p>
+            <V2Notice className="mt-3">
+              Halaman ini membahas NocoBase 2. Untuk NocoBase 3, lihat <a href="https://www.nocobase.com/id-ID/solutions/">aplikasi open source</a>.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Dua tingkat proyek + tugas</span></div></div>

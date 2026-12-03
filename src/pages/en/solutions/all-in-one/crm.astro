@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseEN from "../../../../layouts/BaseEN.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseEN
-  title="CRM Customer Management — Open Source, Self-Hosted | NocoBase"
+  title="NocoBase 2: CRM Customer Management — Open Source, Self-Hosted | NocoBase"
   description="Open-source CRM built on the NocoBase no-code platform: lead management, follow-up, conversion, merge/dedupe, and customer 360 view. Ready out of the box, self-hostable."
   keywords="CRM software, open source CRM, customer management system, customer relationship management, lead management, customer follow-up, customer 360, no-code CRM, self-hosted CRM, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               Built on the NocoBase no-code platform. Covers the full pipeline — lead, follow-up, conversion, merge/dedupe — with a customer 360 view that aggregates orders, tickets, projects, and asset history.
             </p>
+            <V2Notice className="mt-3">
+              This page is about a CRM solution built on NocoBase 2. For NocoBase 3, see <a href="https://www.nocobase.com/solution-crm/">NocoCRM</a>, an open-source sales CRM with 6 sales agents.
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">Lead stage management</span></div></div>

@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../../components/V2Notice.astro";
 import BaseCN from "../../../../layouts/BaseCN.astro";
 import ShapeFooter from "../../../../components/ShapeFooter.astro";
 import JsonLd from "../../../../components/JsonLd.astro";
@@ -6,7 +7,7 @@ import { generateSolutionSchema } from "../../../../seo/schema";
 ---
 
 <BaseCN
-  title="HR 人事管理系统 — 开源人力资源管理 | NocoBase"
+  title="NocoBase 2：HR 人事管理系统 — 开源人力资源管理 | NocoBase"
   description="基于 NocoBase 无代码平台的开源 HR 人事管理系统：员工台账、入职、离职、请假、试用期跟踪、岗位与部门组织结构。轻量、可自部署，适合中小企业 HR 团队。"
   keywords="HR 人事管理系统, 人力资源管理系统, 开源 HR 系统, 员工管理系统, 入职管理, 离职管理, 请假审批, 试用期管理, 组织架构管理, NocoBase"
 >
@@ -27,6 +28,9 @@ import { generateSolutionSchema } from "../../../../seo/schema";
             <p class="para-desc text-muted">
               基于 NocoBase 无代码平台构建。员工台账，<strong>入职、离职、请假、试用期</strong> 全流程跟踪，配合岗位与部门组织结构。
             </p>
+            <V2Notice className="mt-3">
+              本页介绍的是 NocoBase 2 的方案。NocoBase 3 请看<a href="https://www.nocobase.com/zh-CN/solutions/">开源应用</a>。
+            </V2Notice>
 
             <div class="row mt-4 g-3">
               <div class="col-auto"><div class="d-flex align-items-center"><i class="uil uil-check-circle text-success me-2"></i><span class="small">入职 / 离职清单</span></div></div>

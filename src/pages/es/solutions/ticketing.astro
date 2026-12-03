@@ -1,4 +1,5 @@
 ---
+import V2Notice from "../../../components/V2Notice.astro";
 import Layout from "../../../layouts/Layout.astro";
 import ShapeFooter from "../../../components/ShapeFooter.astro";
 import InteractiveDemo from "../../../components/InteractiveDemo.astro";
@@ -40,7 +41,7 @@ console.log('Found plugins:', ticketingPlugins.map(p => p?.name || p?.name_cn));
 ---
 
 <Layout
-  title="Sistema de gestión de tickets eficiente y práctico"
+  title="NocoBase 2: Sistema de gestión de tickets eficiente y práctico"
   description="El sistema de gestión de tickets de NocoBase complementa al CRM y cubre todo el ciclo de vida del ticket, desde el contacto inicial hasta la asignación, resolución y seguimiento."
   keywords="NocoBase ticketing, gestión de tickets, atención al cliente, postventa, asignación de tickets"
 >
@@ -57,11 +58,9 @@ console.log('Found plugins:', ticketingPlugins.map(p => p?.name || p?.name_cn));
             </div>
             <h1 class="fw-bold mt-2 mb-3">Sistema de gestión de tickets<br/>eficiente y práctico</h1>
             <p class="para-desc text-muted">El sistema de tickets de NocoBase actúa como un complemento clave del CRM y proporciona una gestión completa del ciclo de vida del ticket. Desde la creación del contacto hasta el registro, la asignación, la resolución y el seguimiento, permite una gestión digital integral del servicio postventa.</p>
-            <div class="mt-3 p-2" style="background-color: #f8f9fa; border-left: 3px solid #2f55d4; border-radius: 4px;">
-              <small class="text-muted">
-                <i class="uil uil-info-circle"></i> Construido con NocoBase 1.x (2.0 en desarrollo)
-              </small>
-            </div>
+            <V2Notice className="mt-3">
+              Esta página trata sobre NocoBase 2. Para NocoBase 3, consulta las <a href="https://www.nocobase.com/es-ES/solutions/">apps de código abierto</a>.
+            </V2Notice>
 
             <!-- Tags -->
             <div class="row mt-4">
