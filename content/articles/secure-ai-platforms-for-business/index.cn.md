@@ -14,7 +14,9 @@
 
 **对于企业来说，选择 AI 平台时，除了关注模型能力，还需要考虑平台能否有效管理数据访问权限、控制 AI 的操作范围，并在出现问题时追溯整个执行过程。**
 
-如果你的团队也在考虑如何将 AI 安全地引入企业业务，可以从一些支持自托管的开源平台入手。本文整理了 7 款开源 AI 平台，重点介绍它们在安全与治理方面的特点，以及各自适合的业务场景，希望可以帮助你判断哪些平台更适合自己的业务需求。
+如果你的团队也在考虑如何将 AI 安全地引入企业业务，可以从一些支持自托管的开源平台入手。
+
+本文整理了 7 款开源 AI 平台，重点介绍它们在安全与治理方面的特点，以及各自适合的业务场景，希望可以帮助你判断哪些平台更适合自己的业务需求。
 
 ## 01｜企业选择 AI 平台时，需要关注哪些安全能力？
 
@@ -49,13 +51,13 @@ NocoBase 3 提供两个核心产品：
 - [**NocoBase Core**](https://www.nocobase.com/core/)：面向 AI 开发的开源应用底座，提供数据模型、角色权限、身份认证、工作流、审批和 AI 集成等基础能力，让 Agent 专注于企业自身的业务逻辑，无需反复开发通用模块。
 - [**NocoBase Studio**](https://www.nocobase.com/studio/)：面向人与 Agent 协同开发的商业治理平台，将需求、开发、代码评审、测试、验收和发布纳入统一流程，让团队能够持续管理 AI 开发的业务系统。
 
-企业可以使用 NocoBase 构建 CRM、采购管理、IT 资产管理和工单等业务系统，并自主掌握业务源码、数据及运行环境。
-
-[NocoBase 2](https://nocode.nocobase.com/) 主要采用无代码、低代码的开发方式，通过可视化配置搭建数据模型、页面、权限和工作流。NocoBase 3 则进一步面向 AI 驱动的软件开发，采用基于源码的开发方式，让 Agent 负责业务功能的开发，由人确定需求并作出关键决策。
-
 ![nocobase-01-core-business-application-m1x2jt.png](https://static-docs.nocobase.com/nocobase-01-core-business-application-m1x2jt.png)
 
+企业可以使用 NocoBase 构建 CRM、采购管理、IT 资产管理和工单等业务系统，并自主掌握业务源码、数据及运行环境。
+
 ![nocobase-02-studio-development-c9iast.png](https://static-docs.nocobase.com/nocobase-02-studio-development-c9iast.png)
+
+[NocoBase 2](https://nocode.nocobase.com/) 主要采用无代码、低代码的开发方式，通过可视化配置搭建数据模型、页面、权限和工作流。NocoBase 3 则进一步面向 AI 驱动的软件开发，采用基于源码的开发方式，让 Agent 负责业务功能的开发，由人确定需求并作出关键决策。
 
 **安全与治理亮点**
 

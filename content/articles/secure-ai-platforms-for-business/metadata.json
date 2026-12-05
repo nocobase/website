@@ -1,7 +1,7 @@
 {
   "id": 1319,
   "title": "7 Open-Source and Self-Hosted AI Platforms for Secure Business AI",
-  "title_cn": "企业安全 AI：8 款开源与自托管 AI 平台推荐",
+  "title_cn": "企业如何安全地使用 AI？7 款开源与自托管平台推荐",
   "title_ja": "企業で AI を安全に活用するには？オープンソース・セルフホスト AI プラットフォーム 7 選",
   "description": "Compare 7 open-source and self-hosted AI platforms for enterprise security, access control, agent governance, auditing, and deployment.\n",
   "description_cn": "对比 7 款开源与自托管 AI 平台的数据隐私、访问权限、Agent 执行控制、审计和应用变更治理能力。\n",
@@ -51,5 +51,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-05T15:29:48.568Z"
+  "updatedAt": "2026-12-05T16:51:32.091Z"
 }
