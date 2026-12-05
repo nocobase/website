@@ -45,11 +45,11 @@
   "hideOnListPage": false,
   "hideOnBlog": true,
   "hideDetailPage": false,
-  "about": null,
-  "mentions": null,
+  "about": "Enterprise AI Security\nAI Agent Governance\nOpen-Source Enterprise AI Platforms\nRole-Based Access Control (RBAC)\nAI Audit Logging",
+  "mentions": "Reddit\nGitHub\nGoogle Drive\nConfluence\nSlack\nSalesforce\nDocker",
   "author": "Yuan Tianqi",
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-05T17:43:29.031Z"
+  "updatedAt": "2026-12-05T18:23:42.227Z"
 }
