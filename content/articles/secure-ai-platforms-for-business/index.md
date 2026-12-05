@@ -234,3 +234,15 @@ Enterprises use AI in different ways and therefore have different security requi
 As AI becomes more involved in enterprise operations, organizations need to manage not only data and models, but also business permissions, execution processes, and changes to the systems themselves. When choosing an AI platform, consider both current requirements and whether it can support future business expansion, ongoing development, and security management.
 
 If you found this article helpful, feel free to share it with colleagues or friends who are exploring enterprise AI applications and security governance.
+
+
+**Further Reading**
+
+- [24 Open Source AI Platforms for Individuals and Teams](https://www.nocobase.com/blog/open-source-ai-platforms-individuals-teams/)
+- [10 Open-Source Enterprise AI Platforms You Can Self-Host](https://www.nocobase.com/blog/open-source-enterprise-ai-platforms-github/)
+- [From AI Coding to Application Governance: Managing Internal Apps at Scale](https://www.nocobase.com/blog/from-ai-coding-to-application-governance/)
+- [How to Start Using AI Without Replacing Existing Business Systems](https://www.nocobase.com/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+- [How to Build a Real-World Business System with AI and NocoBase: A Car Rental Management Example](https://www.nocobase.com/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+- [10 Open-Source AI Agent Platforms for Business: From Automation to Internal Apps](https://www.nocobase.com/blog/open-source-ai-agent-platforms-for-business/)
+- [How to Build a Production-Ready Ticketing System with AI](https://www.nocobase.com/blog/build-production-ready-ticketing-system-with-ai/)
+- [How to Build a Production-Ready IT Operations System with AI and NocoBase](https://www.nocobase.com/blog/build-it-operations-system-with-ai-nocobase/)

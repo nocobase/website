@@ -236,3 +236,15 @@ LiteLLM 是一个用于统一管理大语言模型访问的开源 AI Gateway。�
 随着 AI 参与企业业务的程度加深，企业需要管理的也不仅是数据和模型，还包括业务权限、执行过程以及系统本身的变更。因此，在选择 AI 平台时，除了考虑当前的使用需求，也可以进一步评估平台是否支持未来的业务扩展、持续开发与安全管理。
 
 如果这篇文章对你有帮助，也欢迎分享给正在探索企业 AI 应用和安全治理的同事或朋友。
+
+
+**相关阅读**
+
+- [24 个开源 AI 平台盘点：个人开发、团队协作与企业部署](https://www.nocobase.com/zh-CN/blog/open-source-ai-platforms-individuals-teams/)
+- [企业 AI 转型：10 个支持自托管的开源项目推荐](https://www.nocobase.com/zh-CN/blog/open-source-enterprise-ai-platforms-github/)
+- [从 AI Coding 到应用治理：企业如何管理不断增长的内部应用？](https://www.nocobase.com/zh-CN/blog/from-ai-coding-to-application-governance/)
+- [企业如何在现有系统中引入 AI？](https://www.nocobase.com/zh-CN/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+- [如何用 AI 和 NocoBase 构建真实的业务系统：以汽车租赁管理系统为例](https://www.nocobase.com/zh-CN/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+- [10 个适合企业使用的开源 AI Agent 平台：从自动化到内部应用](https://www.nocobase.com/zh-CN/blog/open-source-ai-agent-platforms-for-business/)
+- [如何用 AI 搭建一套可投入生产的工单系统](https://www.nocobase.com/zh-CN/blog/build-production-ready-ticketing-system-with-ai/)
+- [如何用 AI 和 NocoBase 在 2 小时内搭建一套企业 IT 运维系统](https://www.nocobase.com/zh-CN/blog/build-it-operations-system-with-ai-nocobase/)

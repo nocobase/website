@@ -234,3 +234,15 @@ AI の利用方法は企業によって異なり、それに応じて必要な�
 AI が企業の業務に深く関わるようになるにつれ、管理すべき対象はデータやモデルだけでなく、業務権限、実行プロセス、システム自体の変更にも広がります。AI プラットフォームを選ぶ際には、現在の利用要件に加えて、今後の業務拡大、継続的な開発、セキュリティ管理にも対応できるかを評価しておくとよいでしょう。
 
 この記事が参考になりましたら、企業での AI 活用やセキュリティガバナンスを検討している同僚や友人にもぜひ共有してください。
+
+
+**関連記事**
+
+- [24 のオープンソース AI プラットフォーム：個人・チーム・企業向け](https://www.nocobase.com/ja-JP/blog/open-source-ai-platforms-individuals-teams/)
+- [企業の AI 導入に使えるセルフホスト対応オープンソースプロジェクト 10 選](https://www.nocobase.com/ja-JP/blog/open-source-enterprise-ai-platforms-github/)
+- [AI Coding からアプリケーションガバナンスへ：増え続ける社内アプリをどう管理するか](https://www.nocobase.com/ja-JP/blog/from-ai-coding-to-application-governance/)
+- [NocoBase を活用して既存の企業システムに AI を導入する方法](https://www.nocobase.com/ja-JP/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+- [AI と NocoBase で実際の業務システムを構築する方法：レンタカー管理システムの事例](https://www.nocobase.com/ja-JP/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+- [企業向けオープンソース AI Agent プラットフォーム 10 選：自動化から社内アプリまで](https://www.nocobase.com/ja-JP/blog/open-source-ai-agent-platforms-for-business/)
+- [AI と NocoBase で本番運用できるチケット管理システムを構築する方法](https://www.nocobase.com/ja-JP/blog/build-production-ready-ticketing-system-with-ai/)
+- [AI と NocoBase で 2 時間以内に企業 IT 運用システムを構築する方法](https://www.nocobase.com/ja-JP/blog/build-it-operations-system-with-ai-nocobase/)
