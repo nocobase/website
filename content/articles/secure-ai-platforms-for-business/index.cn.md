@@ -2,7 +2,7 @@
 
 他们最初只是使用简单的 AI 聊天机器人，后来逐渐让 AI 读取内部客户数据、创建和更新 IT 工单，调用企业内部服务。公司原本已经有安全策略、身份管理和日志系统，但随着 AI 参与的业务越来越多，这些机制也开始暴露出一些问题。
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2Q5ZWVlZGQ2NTBlMzlhOGQwNGM1ZTQxNDE1MGUyOWFfYWZiYzE1NTY0NmQ4YTBjZDMyMDJhZGUxMGNmNDlmMDZfSUQ6NzcxNTEwNjY1MDc1MDc0OTcxOV8xNzk2NDAxOTExOjE3OTY0ODgzMTFfVjM)
+![1280X1280-a2mnw0.PNG](https://static-docs.nocobase.com/1280X1280-a2mnw0.PNG)
 
 多个 Agent 共用访问凭证，执行记录又分散在不同系统中。一旦出现问题，团队往往需要花不少时间才能弄清楚 AI 以什么身份访问了哪些数据，又执行了哪些操作。
 
@@ -46,18 +46,20 @@
 
 NocoBase 是一个让企业使用 AI 构建、运行和持续改进业务系统的开源平台。
 
+目前，NocoBase 2 和 NocoBase 3 采用不同的开发方式。[NocoBase 2](https://nocode.nocobase.com/) 主要采用无代码、低代码的开发方式，通过可视化配置搭建数据模型、页面、权限和工作流，目前仍在持续更新、迭代和维护。**NocoBase 3** 则进一步面向 AI 驱动的软件开发，采用基于源码的开发方式，让 Agent 负责业务功能的开发，由人确定需求并作出关键决策。
+
 NocoBase 3 提供两个核心产品：
 
-- [**NocoBase Core**](https://www.nocobase.com/core/)：面向 AI 开发的开源应用底座，提供数据模型、角色权限、身份认证、工作流、审批和 AI 集成等基础能力，让 Agent 专注于企业自身的业务逻辑，无需反复开发通用模块。
-- [**NocoBase Studio**](https://www.nocobase.com/studio/)：面向人与 Agent 协同开发的商业治理平台，将需求、开发、代码评审、测试、验收和发布纳入统一流程，让团队能够持续管理 AI 开发的业务系统。
+* [**NocoBase Core**](https://www.nocobase.com/core/)：面向 AI 开发的开源应用底座，提供数据模型、角色权限、身份认证、工作流、审批和 AI 集成等基础能力，让 Agent 专注于企业自身的业务逻辑，无需反复开发通用模块。
 
 ![nocobase-01-core-business-application-m1x2jt.png](https://static-docs.nocobase.com/nocobase-01-core-business-application-m1x2jt.png)
 
-企业可以使用 NocoBase 构建 CRM、采购管理、IT 资产管理和工单等业务系统，并自主掌握业务源码、数据及运行环境。
+* [**NocoBase Studio**](https://www.nocobase.com/studio/)：面向人与 Agent 协同开发的商业治理平台，将需求、开发、代码评审、测试、验收和发布纳入统一流程，让团队能够持续管理 AI 开发的业务系统。
 
 ![nocobase-02-studio-development-c9iast.png](https://static-docs.nocobase.com/nocobase-02-studio-development-c9iast.png)
 
-[NocoBase 2](https://nocode.nocobase.com/) 主要采用无代码、低代码的开发方式，通过可视化配置搭建数据模型、页面、权限和工作流。NocoBase 3 则进一步面向 AI 驱动的软件开发，采用基于源码的开发方式，让 Agent 负责业务功能的开发，由人确定需求并作出关键决策。
+企业可以使用 NocoBase 构建 CRM、采购管理、IT 资产管理和工单等业务系统，并自主掌握业务源码、数据及运行环境。
+
 
 **安全与治理亮点**
 
@@ -236,7 +238,6 @@ LiteLLM 是一个用于统一管理大语言模型访问的开源 AI Gateway。�
 随着 AI 参与企业业务的程度加深，企业需要管理的也不仅是数据和模型，还包括业务权限、执行过程以及系统本身的变更。因此，在选择 AI 平台时，除了考虑当前的使用需求，也可以进一步评估平台是否支持未来的业务扩展、持续开发与安全管理。
 
 如果这篇文章对你有帮助，也欢迎分享给正在探索企业 AI 应用和安全治理的同事或朋友。
-
 
 **相关阅读**
 

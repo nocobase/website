@@ -2,7 +2,7 @@ In Reddit's [r/mlops](https://www.reddit.com/r/mlops/comments/1v4e9nm/why_is_ai_
 
 They started with simple AI chatbots and gradually began using AI to read internal customer data, create and update IT tickets, and call internal services. The company already had security policies, identity management, and logging systems in place, but as AI became involved in more business activities, gaps in these mechanisms began to emerge.
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2Q5ZWVlZGQ2NTBlMzlhOGQwNGM1ZTQxNDE1MGUyOWFfYWZiYzE1NTY0NmQ4YTBjZDMyMDJhZGUxMGNmNDlmMDZfSUQ6NzcxNTEwNjY1MDc1MDc0OTcxOV8xNzk2NDAxOTExOjE3OTY0ODgzMTFfVjM)
+![1280X1280-a2mnw0.PNG](https://static-docs.nocobase.com/1280X1280-a2mnw0.PNG)
 
 Multiple agents shared access credentials, while their execution records were scattered across different systems. When something went wrong, the team often had to spend considerable time determining which identity AI had used, what data it had accessed, and what actions it had performed.
 
@@ -36,40 +36,41 @@ Self-hosting gives enterprises greater control over their deployment environment
 ### 1. NocoBase
 
 - **GitHub:** [https://github.com/nocobase/nocobase](https://github.com/nocobase/nocobase)
-- **Website:** [https://www.nocobase.com/](https://www.nocobase.com/)
+- **Official Website:** [https://www.nocobase.com/](https://www.nocobase.com/)
 - **GitHub Stars:** 25.1k
-- **Documentation:** [https://docs.nocobase.com/core/](https://docs.nocobase.com/core/)
+- **Related Documentation:** [https://docs.nocobase.com/core/](https://docs.nocobase.com/core/)
 
 **Product Overview**
 
-NocoBase is an open-source platform that enables enterprises to use AI to build, run, and continuously improve business systems.
+NocoBase is an open-source platform that enables enterprises to use AI to build, run, and continuously improve their business systems.
+
+NocoBase 2 and NocoBase 3 currently follow different development approaches. [NocoBase 2](https://nocode.nocobase.com/) primarily takes a no-code and low-code approach, allowing users to build data models, pages, permissions, and workflows through visual configuration. It continues to receive updates, improvements, and ongoing maintenance. **NocoBase 3** takes a further step toward AI-driven software development with a source code-based approach, where Agents develop business functionality while humans define requirements and make key decisions.
 
 NocoBase 3 offers two core products:
 
-- [**NocoBase Core**](https://www.nocobase.com/core/): An open-source application foundation for AI-driven development. It provides essential capabilities such as data models, role permissions, authentication, workflows, approvals, and AI integration, allowing agents to focus on enterprise-specific business logic instead of repeatedly building common modules.
-- [**NocoBase Studio**](https://www.nocobase.com/studio/): A commercial governance platform for collaborative development between humans and agents. It brings requirements, development, code review, testing, acceptance, and release into a unified process, allowing teams to continuously manage business systems developed with AI.
-
-Enterprises can use NocoBase to build business systems such as CRM, procurement management, IT asset management, and ticketing, while retaining control over their business application source code, data, and runtime environment.
-
-[NocoBase 2](https://nocode.nocobase.com/) primarily takes a no-code/low-code development approach, using visual configuration to build data models, pages, permissions, and workflows. NocoBase 3 goes further toward AI-driven software development with a source-code-based approach, in which agents develop business functionality while humans define requirements and make key decisions.
+- [**NocoBase Core**](https://www.nocobase.com/core/): An open-source application foundation designed for AI-driven development. It provides essential capabilities such as data modeling, role-based permissions, authentication, workflows, approvals, and AI integration, allowing Agents to focus on enterprise-specific business logic without repeatedly building common modules from scratch.
 
 ![nocobase-01-core-business-application-m1x2jt.png](https://static-docs.nocobase.com/nocobase-01-core-business-application-m1x2jt.png)
 
+- [**NocoBase Studio**](https://www.nocobase.com/studio/): A commercial governance platform for collaborative development between humans and Agents. It brings requirements, development, code review, testing, acceptance, and release into a unified process, enabling teams to continuously manage AI-developed business systems.
+
 ![nocobase-02-studio-development-c9iast.png](https://static-docs.nocobase.com/nocobase-02-studio-development-c9iast.png)
+
+Enterprises can use NocoBase to build business systems such as CRM, procurement management, IT asset management, and ticketing systems while retaining control over their application source code, data, and runtime environments.
 
 **Security and Governance Highlights**
 
-- **During development: Keep AI-generated code and system changes within a controlled development process.** NocoBase Core provides a consistent application architecture and continuously maintained foundational modules, reducing the security risks associated with having AI repeatedly implement complex functions such as permissions and approvals. With NocoBase Studio, teams can also manage agent development and incorporate code review, cross-model review, automated testing, human acceptance, and release approval into the development process, preventing unverified changes from going directly into production.
+- **Development stage: Keep AI-generated code and system changes within a controlled development process.** NocoBase Core provides a unified application architecture and actively maintained foundational modules, reducing the security risks associated with AI repeatedly implementing complex functionality such as permissions and approvals. With NocoBase Studio, teams can also manage the Agent development process by incorporating code review, cross-model review, automated testing, human acceptance, and release approval into the development workflow, preventing unverified changes from reaching production directly.
 
 ![nocobase-03-development-governance-0oiw3k.png](https://static-docs.nocobase.com/nocobase-03-development-governance-0oiw3k.png)
 
-- **At runtime: Let AI participate in work within clearly defined permissions and business rules.** Business systems built on NocoBase Core can manage AI actions through role permissions, data access scopes, tool authorization, approval workflows, and execution records. For example, an AI sales assistant can query customer information according to the associated user's permissions. An AI procurement assistant can help generate purchase orders, but key actions must still follow the enterprise's approval rules. Teams can also trace business operations through workflow, approval, and agent execution records.
+- **Runtime stage: Enable AI to participate in business operations within clearly defined permissions and business rules.** Business systems built on NocoBase Core can manage AI behavior through role-based permissions, data access scopes, tool authorization, approval workflows, and execution records. For example, an AI sales assistant can retrieve customer information according to the associated user's permissions, while an AI procurement assistant can help generate purchase orders, with critical actions still subject to the company's established approval rules. Teams can also trace relevant business operations through workflow, approval, and Agent execution records.
 
 ![nocobase-04-core-role-permissions-qrjaht.png](https://static-docs.nocobase.com/nocobase-04-core-role-permissions-qrjaht.png)
 
 **Best For**
 
-Enterprises that want to use AI to build and continuously improve business systems while managing code changes, data access, business permissions, and AI execution in a unified way throughout development, deployment, and daily operations.
+Enterprises looking to use AI to build and continuously improve business systems while managing code changes, data access, business permissions, and AI execution through a unified approach across development, deployment, and day-to-day operations.
 
 ### 2. Sim
 
@@ -234,7 +235,6 @@ Enterprises use AI in different ways and therefore have different security requi
 As AI becomes more involved in enterprise operations, organizations need to manage not only data and models, but also business permissions, execution processes, and changes to the systems themselves. When choosing an AI platform, consider both current requirements and whether it can support future business expansion, ongoing development, and security management.
 
 If you found this article helpful, feel free to share it with colleagues or friends who are exploring enterprise AI applications and security governance.
-
 
 **Further Reading**
 
