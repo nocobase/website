@@ -1,5 +1,3 @@
-![01-e6uj23.png](https://static-docs.nocobase.com/01-e6uj23.png)
-
 Clarify 和 NocoCRM 两款 CRM 在核心理念上高度一致：**AI 融入销售流程的核心功能，承担销售的日常工作，而不只是提供一个 AI 聊天窗口**。
 
 ## Clarify
@@ -22,6 +20,8 @@ Clarify 和 NocoCRM 两款 CRM 在核心理念上高度一致：**AI 融入销�
 
 Clarify 更侧重于客户挖掘、销售触达和 CRM 数据的自动维护，NocoCRM 则更侧重于线索转化、商机推进和销售团队协作。本文将从功能、AI 能力、集成与 API、数据安全、定制化和价格等维度，对比两款 AI CRM 的差异。
 
+![190a884d-bcd0-497a-b43e-fd7ce3ec5dd7-vmkjqz.png](https://static-docs.nocobase.com/190a884d-bcd0-497a-b43e-fd7ce3ec5dd7-vmkjqz.png)
+
 ---
 
 💬 嗨！你正在阅读 NocoBase 博客。NocoBase 是一个面向企业应用开发的开源平台，让 AI 参与业务系统的构建和持续改进。欢迎在 [GitHub](https://github.com/nocobase/nocobase) 上了解我们。
@@ -38,7 +38,7 @@ Clarify 和 NocoCRM 都是在同一个产品中覆盖销售工作的完整链条
 
 **NocoCRM** 则侧重于销售流程和团队管理。它覆盖线索跟进、转化、商机推进、审批和业绩分析，沟通渠道接入邮件和 WhatsApp 等，并用角色和权限管理团队里谁能看、谁能改。目前没有内置会议录制和独立的潜在客户搜索工具，但可以在跟进已有线索时联网补全公司信息。
 
-![04-z0t9um.png](https://static-docs.nocobase.com/04-z0t9um.png)
+![img_v3_02186_d57c3c03-fa98-4364-ad8d-69a3d9fb565g-myvs5x.jpg](https://static-docs.nocobase.com/img_v3_02186_d57c3c03-fa98-4364-ad8d-69a3d9fb565g-myvs5x.jpg)
 
 例如，传统销售团队可能需要：
 
@@ -169,8 +169,6 @@ Clarify 提供丰富的预置集成，企业也可以通过 API 和 MCP 扩展�
 **NocoCRM** 更适合希望自主掌握数据、按照自身业务需求定制 CRM 的团队。例如，企业已经有一套成熟的线索分级标准、商机跟进流程和折扣审批规则，或者需要将 CRM 与现有的 ERP、订单管理系统打通。基于 NocoBase 3，团队可以直接使用现成的 CRM 功能，也可以根据业务需要修改和扩展系统。相应地，企业需要考虑自行部署、运维和二次开发的成本。
 
 想了解 NocoCRM 的更多功能和实际使用方式，欢迎访问 [NocoCRM 官网](https://www.nocobase.com/solution-crm/)或阅读[使用文档](https://docs.nocobase.com/zh-CN/apps/crm/)。
-
-
 
 **相关阅读**
 

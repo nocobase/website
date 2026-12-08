@@ -1,5 +1,3 @@
-![02-g474z3.png](https://static-docs.nocobase.com/02-g474z3.png)
-
 Clarify and NocoCRM share a core philosophy: **AI should be embedded in the essential functions of the sales process and handle everyday sales work, rather than merely providing a chat window.**
 
 ## Clarify
@@ -22,6 +20,8 @@ Clarify and NocoCRM share a core philosophy: **AI should be embedded in the esse
 
 Clarify focuses more on prospecting, outreach, and automated CRM data maintenance, while NocoCRM emphasizes lead conversion, deal progression, and sales team collaboration. This article compares their features, AI capabilities, integrations and APIs, data security, customization, and pricing.
 
+![0fd4ce53-6f33-4673-ba97-605628eaa386-3eepwi.png](https://static-docs.nocobase.com/0fd4ce53-6f33-4673-ba97-605628eaa386-3eepwi.png)
+
 ---
 
 💬 Hi there! You are reading the NocoBase blog. NocoBase is an open-source platform for enterprise application development that lets AI take part in building and continuously improving business systems. Come and find us on [GitHub](https://github.com/nocobase/nocobase).
@@ -38,7 +38,7 @@ Both Clarify and NocoCRM cover the full sales process in a single product, inclu
 
 **NocoCRM** emphasizes sales processes and team management. It covers lead follow-up, conversion, deal progression, approvals, and performance analysis, connects channels such as email and WhatsApp, and uses roles and permissions to determine who can view or edit information. It currently lacks built-in meeting recording and a dedicated prospecting tool, but can research and enrich company information online when following up on existing leads.
 
-![04-z0t9um.png](https://static-docs.nocobase.com/04-z0t9um.png)
+![image-7bkzsz.png](https://static-docs.nocobase.com/image-7bkzsz.png)
 
 For example, a traditional sales team may need:
 
@@ -169,7 +169,6 @@ Further reading: [Differences Between NocoBase 2 and NocoBase 3](https://docs.no
 **NocoCRM** is better suited to teams that want control over their data and the ability to customize their CRM around their own business needs. For example, a company may already have established lead qualification criteria, deal follow-up processes, and discount approval rules, or need to connect its CRM with an existing ERP or order management system. With NocoBase 3, teams can use ready-made CRM features and modify or extend the system as needed. They should also account for self-hosting, operations, maintenance, and further development costs.
 
 To learn more about NocoCRM's features and how to use it, visit the [NocoCRM website](https://www.nocobase.com/solution-crm/) or read the [documentation](https://docs.nocobase.com/zh-CN/apps/crm/).
-
 
 **Further Reading**
 
