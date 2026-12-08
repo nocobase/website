@@ -20,7 +20,7 @@ Clarify 和 NocoCRM 两款 CRM 在核心理念上高度一致：**AI 融入销�
 
 Clarify 更侧重于客户挖掘、销售触达和 CRM 数据的自动维护，NocoCRM 则更侧重于线索转化、商机推进和销售团队协作。本文将从功能、AI 能力、集成与 API、数据安全、定制化和价格等维度，对比两款 AI CRM 的差异。
 
-![190a884d-bcd0-497a-b43e-fd7ce3ec5dd7-vmkjqz.png](https://static-docs.nocobase.com/190a884d-bcd0-497a-b43e-fd7ce3ec5dd7-vmkjqz.png)
+![cn1-wj8r40.png](https://static-docs.nocobase.com/cn1-wj8r40.png)
 
 ---
 
