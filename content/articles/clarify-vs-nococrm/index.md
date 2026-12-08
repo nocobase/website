@@ -20,7 +20,7 @@ Clarify and NocoCRM share a core philosophy: **AI should be embedded in the esse
 
 Clarify focuses more on prospecting, outreach, and automated CRM data maintenance, while NocoCRM emphasizes lead conversion, deal progression, and sales team collaboration. This article compares their features, AI capabilities, integrations and APIs, data security, customization, and pricing.
 
-![0fd4ce53-6f33-4673-ba97-605628eaa386-3eepwi.png](https://static-docs.nocobase.com/0fd4ce53-6f33-4673-ba97-605628eaa386-3eepwi.png)
+![img_v3_02186_32be2c41-7bcc-4af8-9569-ec322ec8950g-7kpw3i.png](https://static-docs.nocobase.com/img_v3_02186_32be2c41-7bcc-4af8-9569-ec322ec8950g-7kpw3i.png)
 
 ---
 

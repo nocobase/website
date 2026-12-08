@@ -42,18 +42,18 @@
   "sub_tags": [],
   "category": null,
   "cover": {
-    "createdAt": "2026-12-08T03:45:49.104Z",
-    "updatedAt": "2026-12-08T03:45:49.114Z",
-    "id": 2717,
-    "title": "0fd4ce53-6f33-4673-ba97-605628eaa386",
-    "filename": "0fd4ce53-6f33-4673-ba97-605628eaa386-jgcxdt.png",
+    "createdAt": "2026-12-08T04:13:39.026Z",
+    "updatedAt": "2026-12-08T04:13:39.033Z",
+    "id": 2719,
+    "title": "en1",
+    "filename": "en1-d9ghr0.png",
     "extname": ".png",
-    "size": 1478516,
+    "size": 294076,
     "mimetype": "image/png",
     "meta": {},
     "path": "",
-    "url": "https://static-docs.nocobase.com/0fd4ce53-6f33-4673-ba97-605628eaa386-jgcxdt.png",
-    "preview": "https://static-docs.nocobase.com/0fd4ce53-6f33-4673-ba97-605628eaa386-jgcxdt.png",
+    "url": "https://static-docs.nocobase.com/en1-d9ghr0.png",
+    "preview": "https://static-docs.nocobase.com/en1-d9ghr0.png",
     "storageId": 2,
     "createdById": 22,
     "updatedById": 22
@@ -67,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-08T03:46:32.710Z"
+  "updatedAt": "2026-12-08T04:14:07.854Z"
 }

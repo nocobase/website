@@ -20,7 +20,7 @@ Clarify と NocoCRM は、CRM の基本理念において共通しています�
 
 Clarify は見込み顧客の発掘、営業アプローチ、CRM データの自動更新を重視しています。一方、NocoCRM はリードの商談化、商談の進行、営業チームの連携を重視しています。本記事では、機能、AI の能力、連携と API、データセキュリティ、カスタマイズ、価格の観点から、両製品の違いを比較します。
 
-![0fd4ce53-6f33-4673-ba97-605628eaa386-gc86wl.png](https://static-docs.nocobase.com/0fd4ce53-6f33-4673-ba97-605628eaa386-gc86wl.png)
+![img_v3_02186_32be2c41-7bcc-4af8-9569-ec322ec8950g-w4abrl.png](https://static-docs.nocobase.com/img_v3_02186_32be2c41-7bcc-4af8-9569-ec322ec8950g-w4abrl.png)
 
 ---
 
