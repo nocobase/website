@@ -42,18 +42,18 @@
   "sub_tags": [],
   "category": null,
   "cover": {
-    "createdAt": "2026-12-08T04:13:39.026Z",
-    "updatedAt": "2026-12-08T04:13:39.033Z",
-    "id": 2719,
-    "title": "en1",
-    "filename": "en1-d9ghr0.png",
+    "createdAt": "2026-12-08T14:40:09.386Z",
+    "updatedAt": "2026-12-08T14:40:09.395Z",
+    "id": 2721,
+    "title": "20261208-223943",
+    "filename": "20261208-223943-i6hplp.png",
     "extname": ".png",
-    "size": 294076,
+    "size": 274460,
     "mimetype": "image/png",
     "meta": {},
     "path": "",
-    "url": "https://static-docs.nocobase.com/en1-d9ghr0.png",
-    "preview": "https://static-docs.nocobase.com/en1-d9ghr0.png",
+    "url": "https://static-docs.nocobase.com/20261208-223943-i6hplp.png",
+    "preview": "https://static-docs.nocobase.com/20261208-223943-i6hplp.png",
     "storageId": 2,
     "createdById": 22,
     "updatedById": 22
@@ -67,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-08T06:01:35.727Z"
+  "updatedAt": "2026-12-08T14:40:14.840Z"
 }
