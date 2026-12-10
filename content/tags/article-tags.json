@@ -331,7 +331,7 @@
   },
   {
     "createdAt": "2024-07-09T12:38:10.829Z",
-    "updatedAt": "2026-08-11T10:11:36.038Z",
+    "updatedAt": "2026-12-10T03:04:48.733Z",
     "createdById": 1,
     "description": "Explore AI, no-code, and open-source tools, platforms, guides, and practical insights for building modern business applications.",
     "description_cn": "探索 AI、无代码与开源工具、平台和实践指南，了解如何更高效地构建现代业务应用。",
@@ -346,9 +346,9 @@
     "keywords_ja": "AI, ノーコード, オープンソース, AIツール, ビジネスアプリケーション",
     "slug": "nocode-news",
     "sort": 19,
-    "title": "AI & No-Code",
-    "title_cn": "AI 与无代码",
-    "title_ja": "AI & ノーコード",
+    "title": "AI & Business Software",
+    "title_cn": "AI 与企业软件",
+    "title_ja": "AI & 業務ソフトウェア",
     "updatedById": 1
   },
   {
