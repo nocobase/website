@@ -84,6 +84,8 @@ Sungrow, a global renewable energy company, used AI and NocoBase to build a quot
 
 🎬 **Video:** [How Sungrow Built a Quoting System for Large Power Plants with AI and NocoBase](https://www.youtube.com/watch?v=KlzNABrO_XM)
 
+🔎 Learn more: [How a Renewable Energy Industry Leader Is Bringing AI into Its Business](https://www.nocobase.com/customers/sungrow/)
+
 NocoBase also offers a set of open-source business apps. Install one and use it right away, or customize it for your business with your coding tools.
 
 👉 [Browse all open-source apps](https://www.nocobase.com/solutions/)

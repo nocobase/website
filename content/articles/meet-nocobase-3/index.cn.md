@@ -84,6 +84,8 @@ NocoBase 是为企业应用设计的。用户和权限、登录认证、审批�
 
 🎬 视频：[在大型集团企业里，AI 怎么真正落地？](https://www.bilibili.com/video/BV13xkCzYEwj/?spm_id_from=888.80997.embed_other.whitelist&bvid=BV13xkCzYEwj)
 
+🔎 查看更多：[新能源行业龙头，如何把 AI 用进自己的业务？](https://www.nocobase.com/zh-CN/customers/sungrow/)
+
 NocoBase 还提供一系列开源业务应用，装上即可使用，也可以用编码工具按自己的业务继续定制。
 
 👉 [查看全部开源应用](https://www.nocobase.com/zh-CN/solutions/)

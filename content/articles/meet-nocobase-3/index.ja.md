@@ -86,6 +86,8 @@ NocoBase は、業務アプリケーションの開発を目的とした基盤�
 
 🎬 **動画**：[Sungrow が AI と NocoBase で大規模発電所向けの見積システムを構築した方法](https://www.youtube.com/watch?v=KlzNABrO_XM)
 
+🔎 詳細：[再生可能エネルギー業界の大手企業は、AI をどのように自社業務へ取り入れたのか？ ](https://www.nocobase.com/ja-JP/customers/sungrow/)
+
 NocoBase では、オープンソースの業務アプリケーションも提供しています。インストールしてそのまま利用することも、コーディングツールを使って自社の業務要件に合わせてカスタマイズすることもできます。
 
 👉 [オープンソースの業務アプリケーション一覧](https://www.nocobase.com/solutions/)
