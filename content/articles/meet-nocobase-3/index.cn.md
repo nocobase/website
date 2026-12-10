@@ -82,7 +82,7 @@ NocoBase 是为企业应用设计的。用户和权限、登录认证、审批�
 
 全球新能源企业阳光电源，用 AI 和 NocoBase 搭建了一套贴合自己流程的报价系统。大约两周，报价模块就投入使用；方案定下来以后，几分钟就能出一份报价。
 
-暂时无法在飞书文档外展示此内容
+🎬 视频：[在大型集团企业里，AI 怎么真正落地？](https://www.bilibili.com/video/BV13xkCzYEwj/?spm_id_from=888.80997.embed_other.whitelist&bvid=BV13xkCzYEwj)
 
 NocoBase 还提供一系列开源业务应用，装上即可使用，也可以用编码工具按自己的业务继续定制。
 
