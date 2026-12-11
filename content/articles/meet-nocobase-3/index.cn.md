@@ -32,6 +32,10 @@ NocoBase 3 是全新一代的 NocoBase，一个面向 AI 开发的开源应用�
 
 想进一步了解 NocoBase 和其他做法的区别，可以看这支视频，以及两篇文档：
 
+
+
+
+
 🎬 视频：[无代码、低代码、Vibe Coding 和 NocoBase 3 有什么区别？](https://www.bilibili.com/video/BV19qCqz9EtK/?spm_id_from=888.80997.embed_other.whitelist&bvid=BV19qCqz9EtK)
 
 * [NocoBase 和低代码平台有什么区别？](https://docs.nocobase.com/zh-CN/faq/low-code/)

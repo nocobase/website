@@ -8,7 +8,7 @@
   "description_ja": "NocoBase 3 は、AI による開発を前提としたオープンソースのアプリケーション基盤です。30 以上の標準機能と統一されたアーキテクチャを活用し、Claude Code や Codex などのコーディングエージェントで業務システムを構築できます。本記事では、NocoBase 3 の概要、主な機能、導入するメリットを紹介します。",
   "slug": "meet-nocobase-3",
   "publishedAt": "2026-12-09T16:00:00.000Z",
-  "status": "drafted",
+  "status": "published",
   "tags": [
     {
       "createdAt": "2024-06-23T04:03:19.249Z",
@@ -67,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-10T15:06:42.959Z"
+  "updatedAt": "2026-12-11T01:13:38.243Z"
 }
