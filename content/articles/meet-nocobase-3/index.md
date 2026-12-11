@@ -31,6 +31,7 @@ NocoBase 3 takes that off your plate. The foundation provides these capabilities
 
 To see how NocoBase compares with other approaches, watch this video or read two pages from our FAQ:
 
+🎬 **Video:** [No-Code vs Low-Code vs Vibe Coding vs NocoBase 3: What's the Difference?](https://www.youtube.com/watch?v=DuJCUcHq6N0)
 
 - [How is NocoBase different from low-code platforms?](https://docs.nocobase.com/faq/low-code/)
 - [How is NocoBase different from vibe coding?](https://docs.nocobase.com/faq/vibe-coding/)
@@ -81,6 +82,7 @@ That makes it a good fit for common business systems: CRM, inventory and order m
 
 Sungrow, a global renewable energy company, used AI and NocoBase to build a quoting system that fits the way they work. The quoting module was in use within about two weeks, and once a design is settled, a quote takes just minutes.
 
+🎬 **Video:** [How Sungrow Built a Quoting System for Large Power Plants with AI and NocoBase](https://www.youtube.com/watch?v=KlzNABrO_XM)
 
 🔎 Learn more: [How a Renewable Energy Industry Leader Is Bringing AI into Its Business](https://www.nocobase.com/customers/sungrow/)
 
