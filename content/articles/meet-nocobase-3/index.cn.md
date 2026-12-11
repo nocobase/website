@@ -33,11 +33,6 @@ NocoBase 3 是全新一代的 NocoBase，一个面向 AI 开发的开源应用�
 想进一步了解 NocoBase 和其他做法的区别，可以看这支视频，以及两篇文档：
 
 
-
-
-
-🎬 视频：[无代码、低代码、Vibe Coding 和 NocoBase 3 有什么区别？](https://www.bilibili.com/video/BV19qCqz9EtK/?spm_id_from=888.80997.embed_other.whitelist&bvid=BV19qCqz9EtK)
-
 * [NocoBase 和低代码平台有什么区别？](https://docs.nocobase.com/zh-CN/faq/low-code/)
 * [NocoBase 和 Vibe Coding 有什么区别？](https://docs.nocobase.com/zh-CN/faq/vibe-coding/)
 
@@ -86,7 +81,6 @@ NocoBase 是为企业应用设计的。用户和权限、登录认证、审批�
 
 全球新能源企业阳光电源，用 AI 和 NocoBase 搭建了一套贴合自己流程的报价系统。大约两周，报价模块就投入使用；方案定下来以后，几分钟就能出一份报价。
 
-🎬 视频：[在大型集团企业里，AI 怎么真正落地？](https://www.bilibili.com/video/BV13xkCzYEwj/?spm_id_from=888.80997.embed_other.whitelist&bvid=BV13xkCzYEwj)
 
 🔎 查看更多：[新能源行业龙头，如何把 AI 用进自己的业务？](https://www.nocobase.com/zh-CN/customers/sungrow/)
 

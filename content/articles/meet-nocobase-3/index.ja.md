@@ -32,7 +32,6 @@ NocoBase 3 は、こうした開発・保守の負担を軽減します。アプ
 
 NocoBase と他の開発手法との違いについては、以下の動画や FAQ をご覧ください。
 
-🎬 **動画**：[ノーコード、ローコード、Vibe Coding、NocoBase 3 の違いとは？](https://www.youtube.com/watch?v=DuJCUcHq6N0)
 
 * [NocoBase とローコードプラットフォームの違いは何ですか？](https://docs.nocobase.com/faq/low-code/)
 * [NocoBase と Vibe Coding の違いは何ですか？](https://docs.nocobase.com/faq/vibe-coding/)
@@ -84,7 +83,6 @@ NocoBase は、業務アプリケーションの開発を目的とした基盤�
 
 再生可能エネルギー事業をグローバルに展開する Sungrow は、AI と NocoBase を活用し、自社の業務プロセスに合わせた見積システムを構築しました。見積モジュールは約 2 週間で運用を開始し、設計内容が確定してから数分で見積書を作成できるようになりました。
 
-🎬 **動画**：[Sungrow が AI と NocoBase で大規模発電所向けの見積システムを構築した方法](https://www.youtube.com/watch?v=KlzNABrO_XM)
 
 🔎 詳細：[再生可能エネルギー業界の大手企業は、AI をどのように自社業務へ取り入れたのか？ ](https://www.nocobase.com/ja-JP/customers/sungrow/)
 
