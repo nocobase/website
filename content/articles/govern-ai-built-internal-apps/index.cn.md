@@ -149,3 +149,17 @@ npx skills@latest add nocobase/skills-v3 --skill nocobase-create-app -g
 关于如何配置这些能力，可以参考[使用 NocoBase 3 构建可靠的企业应用](https://docs.nocobase.com/guides/build-reliable-enterprise-apps/)。
 
 如果你觉得这篇文章有帮助，欢迎分享给正在使用 AI Coding 开发企业内部系统的同事或团队。
+
+
+
+**相关阅读**
+
+* [Twenty vs. NocoCRM：开源 AI CRM 功能、自动化与定价对比](https://www.nocobase.com/zh-CN/blog/twenty-vs-nococrm/)
+* [企业如何安全地使用 AI？7 款开源与自托管平台推荐](https://www.nocobase.com/zh-CN/blog/secure-ai-platforms-for-business/)
+* [24 个开源 AI 平台盘点：个人开发、团队协作与企业部署](https://www.nocobase.com/zh-CN/blog/open-source-ai-platforms-individuals-teams/)
+* [企业 AI 转型：10 个支持自托管的开源项目推荐](https://www.nocobase.com/zh-CN/blog/open-source-enterprise-ai-platforms-github/)
+* [从 AI Coding 到应用治理：企业如何管理不断增长的内部应用？](https://www.nocobase.com/zh-CN/blog/from-ai-coding-to-application-governance/)
+* [企业如何在现有系统中引入 AI？](https://www.nocobase.com/zh-CN/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+* [如何用 AI 和 NocoBase 构建真实的业务系统：以汽车租赁管理系统为例](https://www.nocobase.com/zh-CN/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+* [10 个适合企业使用的开源 AI Agent 平台：从自动化到内部应用](https://www.nocobase.com/zh-CN/blog/open-source-ai-agent-platforms-for-business/)
+* [如何用 AI 搭建一套可投入生产的工单系统](https://www.nocobase.com/zh-CN/blog/build-production-ready-ticketing-system-with-ai/)

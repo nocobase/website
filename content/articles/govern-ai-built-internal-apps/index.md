@@ -149,3 +149,16 @@ When an application requires collaborative development or ongoing iteration, use
 For instructions on configuring these capabilities, see [Build Reliable Enterprise Apps with NocoBase 3](https://docs.nocobase.com/guides/build-reliable-enterprise-apps/).
 
 If you found this article helpful, feel free to share it with colleagues or teams using AI coding to build internal enterprise systems.
+
+
+**Further Reading**
+
+* [Twenty vs. NocoCRM: Open-Source AI CRM Comparison ](https://www.nocobase.com/blog/twenty-vs-nococrm/)
+* [7 Open-Source and Self-Hosted AI Platforms for Secure Business AI](https://www.nocobase.com/blog/secure-ai-platforms-for-business/)
+* [24 Open Source AI Platforms for Individuals and Teams](https://www.nocobase.com/blog/open-source-ai-platforms-individuals-teams/)
+* [10 Open-Source Enterprise AI Platforms You Can Self-Host](https://www.nocobase.com/blog/open-source-enterprise-ai-platforms-github/)
+* [From AI Coding to Application Governance: Managing Internal Apps at Scale](https://www.nocobase.com/blog/from-ai-coding-to-application-governance/)
+* [How to Start Using AI Without Replacing Existing Business Systems](https://www.nocobase.com/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+* [How to Build a Real-World Business System with AI and NocoBase: A Car Rental Management Example](https://www.nocobase.com/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+* [10 Open-Source AI Agent Platforms for Business: From Automation to Internal Apps](https://www.nocobase.com/blog/open-source-ai-agent-platforms-for-business/)
+* [How to Build a Production-Ready Ticketing System with AI](https://www.nocobase.com/blog/build-production-ready-ticketing-system-with-ai/)

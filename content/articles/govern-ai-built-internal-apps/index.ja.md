@@ -149,3 +149,17 @@ my-app ディレクトリに SQLite を使用する NocoBase 3 アプリケー�
 これらの機能の設定方法は、[NocoBase 3 で信頼性の高い企業向けアプリを構築する](https://docs.nocobase.com/guides/build-reliable-enterprise-apps/)を参照してください。
 
 この記事が役に立ちましたら、AI Coding で企業の社内システムを開発している同僚やチームにもぜひ共有してください。
+
+
+
+**関連記事**
+
+* [Twenty vs. NocoCRM：オープンソース AI CRM の比較 ](https://www.nocobase.com/ja-JP/blog/twenty-vs-nococrm/)
+* [企業で AI を安全に活用するには？オープンソース・セルフホスト AI プラットフォーム 7 選](https://www.nocobase.com/ja-JP/blog/secure-ai-platforms-for-business/)
+* [24 のオープンソース AI プラットフォーム：個人・チーム・企業向け](https://www.nocobase.com/ja-JP/blog/open-source-ai-platforms-individuals-teams/)
+* [企業の AI 導入に使えるセルフホスト対応オープンソースプロジェクト 10 選](https://www.nocobase.com/ja-JP/blog/open-source-enterprise-ai-platforms-github/)
+* [AI Coding からアプリケーションガバナンスへ：増え続ける社内アプリをどう管理するか](https://www.nocobase.com/ja-JP/blog/from-ai-coding-to-application-governance/)
+* [NocoBase を活用して既存の企業システムに AI を導入する方法](https://www.nocobase.com/ja-JP/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+* [AI と NocoBase で実際の業務システムを構築する方法：レンタカー管理システムの事例](https://www.nocobase.com/ja-JP/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+* [企業向けオープンソース AI Agent プラットフォーム 10 選：自動化から社内アプリまで](https://www.nocobase.com/ja-JP/blog/open-source-ai-agent-platforms-for-business/)
+* [AI と NocoBase で本番運用できるチケット管理システムを構築する方法](https://www.nocobase.com/ja-JP/blog/build-production-ready-ticketing-system-with-ai/)

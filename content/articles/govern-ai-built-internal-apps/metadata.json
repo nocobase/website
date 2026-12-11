@@ -1,14 +1,14 @@
 {
   "id": 1327,
-  "title": "How to Secure, Govern, and Maintain Internal Apps Built with Coding Agents",
+  "title": "How to Keep Enterprise Internal Systems Built with Coding Agents Secure, Governable, and Maintainable",
   "title_cn": "如何让 Coding Agent 开发的企业内部系统长期安全、可控、可维护",
-  "title_ja": "AI で開発した社内アプリをどう管理するか？権限管理・保守・リリースの実践ガイド",
+  "title_ja": "Coding Agent で開発した企業の社内システムを長期的に安全かつ適切に管理・保守する方法",
   "description": "Learn how to secure and maintain internal apps built with Claude Code and Codex using shared infrastructure, RBAC, and release controls.",
   "description_cn": "如何管理 Claude Code 和 Codex 开发的企业内部系统？通过统一系统底座、角色权限和发布流程，降低安全与维护风险。",
   "description_ja": "AI で開発した社内アプリを長期的に保守するための共通基盤、権限管理、コードレビュー、バックアップ、リリース管理を解説します。\n",
   "slug": "govern-ai-built-internal-apps",
   "publishedAt": "2026-12-11T18:21:52.342Z",
-  "status": "drafted",
+  "status": "published",
   "tags": [
     {
       "createdAt": "2024-07-09T12:38:10.829Z",
@@ -41,9 +41,25 @@
   ],
   "sub_tags": [],
   "category": null,
-  "cover": null,
+  "cover": {
+    "createdAt": "2026-12-11T19:45:46.169Z",
+    "updatedAt": "2026-12-11T19:45:46.198Z",
+    "id": 2727,
+    "title": "Group 48",
+    "filename": "Group 48-srcnyp.png",
+    "extname": ".png",
+    "size": 750301,
+    "mimetype": "image/png",
+    "meta": {},
+    "path": "",
+    "url": "https://static-docs.nocobase.com/Group%2048-srcnyp.png",
+    "preview": "https://static-docs.nocobase.com/Group%2048-srcnyp.png",
+    "storageId": 2,
+    "createdById": 22,
+    "updatedById": 22
+  },
   "hideOnListPage": false,
-  "hideOnBlog": false,
+  "hideOnBlog": true,
   "hideDetailPage": false,
   "about": null,
   "mentions": null,
@@ -51,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-11T18:39:02.697Z"
+  "updatedAt": "2026-12-11T19:47:56.847Z"
 }
