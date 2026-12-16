@@ -8,7 +8,7 @@
   "description_ja": "InvGate と NocoITAM の資産検出、調達・承認、MDM 連携、入退社対応、AI 機能、料金と導入形態を比較します。\n",
   "slug": "invgate-vs-nocoitam",
   "publishedAt": "2026-12-14T16:00:00.000Z",
-  "status": "drafted",
+  "status": "published",
   "tags": [
     {
       "createdAt": "2024-07-09T12:38:10.829Z",
@@ -41,7 +41,23 @@
   ],
   "sub_tags": [],
   "category": null,
-  "cover": null,
+  "cover": {
+    "createdAt": "2026-12-16T18:39:30.951Z",
+    "updatedAt": "2026-12-16T18:39:30.969Z",
+    "id": 2728,
+    "title": "20261217-023843",
+    "filename": "20261217-023843-7td2rq.png",
+    "extname": ".png",
+    "size": 221328,
+    "mimetype": "image/png",
+    "meta": {},
+    "path": "",
+    "url": "https://static-docs.nocobase.com/20261217-023843-7td2rq.png",
+    "preview": "https://static-docs.nocobase.com/20261217-023843-7td2rq.png",
+    "storageId": 2,
+    "createdById": 22,
+    "updatedById": 22
+  },
   "hideOnListPage": false,
   "hideOnBlog": true,
   "hideDetailPage": false,
@@ -51,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-16T15:50:22.578Z"
+  "updatedAt": "2026-12-16T18:39:42.953Z"
 }
