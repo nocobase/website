@@ -2,7 +2,7 @@ InvGate 和 NocoITAM 都是 IT 资产管理（ITAM）系统，可以帮助 IT �
 
 InvGate Asset Management 是一款商业 IT 资产管理产品，擅长自动发现网络中的设备、管理软件许可合规，并可以与 InvGate 的服务台产品配合使用。
 
-NocoITAM 是一款基于 NocoBase 构建的开源 IT 资产管理系统，支持自托管。其内置的 AI Agent 可以在采购审批、设备管理平台（MDM）数据核对和新人入职等环节提供建议，由 IT 人员确认后执行相应操作。
+NocoITAM 是一款基于 NocoBase 构建的开源、自托管 IT 资产管理系统。除了内置 AI Agent，企业还可以将现有的 NocoITAM 系统作为起点，使用 Claude Code、Codex 等 Coding Agent 修改和扩展系统功能，使其更贴合自身的资产管理需求。
 
 ---
 
@@ -172,8 +172,6 @@ NocoITAM 支持自托管，企业可以自主选择 AI 模型，也可以基于 
 你可以通过 [NocoITAM 在线体验](https://solutions-cn.nocobase.com/itam/)了解具体的操作流程，或阅读 [产品文档](https://docs.nocobase.com/zh-CN/apps/itam/)，在自己的环境中部署和评估。
 
 如果这篇文章对你有所帮助，也欢迎分享给正在选择 IT 资产管理系统的同事和朋友。
-
-
 
 **相关阅读**
 

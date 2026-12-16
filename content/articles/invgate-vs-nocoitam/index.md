@@ -2,7 +2,7 @@ InvGate and NocoITAM are both IT asset management (ITAM) systems that help IT te
 
 InvGate Asset Management is a commercial IT asset management product with strengths in automated network device discovery and software license compliance. It can also work alongside InvGate's service desk product.
 
-NocoITAM is an open-source, self-hosted IT asset management system built on NocoBase. Its built-in AI agents provide recommendations during procurement approvals, mobile device management (MDM) data reconciliation, employee onboarding, and other processes. IT staff confirm the recommended actions before they are carried out.
+NocoITAM is an open-source, self-hosted IT asset management system built on NocoBase. In addition to its built-in AI agents, organizations can use NocoITAM as a starting point and modify or extend the system with coding agents such as Claude Code and Codex to meet their specific IT asset management needs.
 
 ---
 
@@ -172,7 +172,6 @@ NocoITAM supports self-hosting, allows enterprises to choose their own AI models
 Explore the [NocoITAM online demo](https://solutions-cn.nocobase.com/itam/) to see how its workflows operate, or read the [product documentation](https://docs.nocobase.com/zh-CN/apps/itam/) to deploy and evaluate it in your own environment.
 
 If you found this article useful, feel free to share it with colleagues and friends who are choosing an IT asset management system.
-
 
 **Further Reading**
 
