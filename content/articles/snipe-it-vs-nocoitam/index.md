@@ -1,0 +1,175 @@
+Snipe-IT and NocoITAM are both open-source IT asset management systems that support self-hosting. They cover the management of devices, accessories, consumables, components, and software licenses.
+
+The main differences lie in business workflows, AI capabilities, and how each system can be customized. Snipe-IT offers mature asset management features and lets teams extend automation through APIs, sync adapters, and MCP. NocoITAM integrates agents into workflows such as procurement approval, MDM discrepancy resolution, and employee onboarding. It also lets businesses use Coding Agents to customize the existing system to better fit their needs.
+
+This article compares how Snipe-IT and NocoITAM handle and automate five common tasks in an IT administrator's daily work: device procurement, MDM data reconciliation, employee onboarding, employee offboarding, and software subscription renewals.
+
+---
+
+💬 Hi there! You are reading the NocoBase blog. NocoBase is an open-source platform for enterprise application development that lets AI take part in building and continuously improving business systems. Come and find us on [GitHub](https://github.com/nocobase/nocobase).
+
+---
+
+## Snipe-IT
+
+![1-1-snipe-it-dashboard-ocph28.png](https://static-docs.nocobase.com/1-1-snipe-it-dashboard-ocph28.png)
+
+Snipe-IT is an open-source IT asset management system developed by Grokability and licensed under AGPL-3.0. It supports asset, software license, accessory, consumable, and component management, as well as checkouts and check-ins, inventory audit reminders, maintenance records, custom fields, CSV import and export, LDAP, SAML single sign-on, and a REST API.
+
+- Website: [https://snipeitapp.com/](https://snipeitapp.com/)
+- GitHub: [https://github.com/grokability/snipe-it](https://github.com/grokability/snipe-it)
+- Pricing: [https://snipeitapp.com/pricing](https://snipeitapp.com/pricing)
+- Deployment: Official hosting or self-hosting
+
+## NocoITAM
+
+![1-2-nocoitam-dashboard-zmv8a9.png](https://static-docs.nocobase.com/1-2-nocoitam-dashboard-zmv8a9.png)
+
+**NocoITAM is an open-source IT asset management system built on NocoBase. It is currently in Beta and licensed under Apache License 2.0.**
+
+NocoBase is an open-source application foundation for AI-driven development. Its current version is NocoBase 3, while the earlier NocoBase 2, an AI + no-code development platform, is still maintained.
+
+NocoITAM covers the entire asset lifecycle, including procurement, receiving, allocation, lending, repairs, inventory audits, and disposal. It comes with three built-in AI Agents: the conversational Asset Steward, the Approval Assistant, and the MDM Discrepancy Follow-up Agent. The latter two work in the background. Teams can configure AI models according to their needs.
+
+The recommended way to use NocoITAM is to start with the existing system and customize it to your business requirements using Coding Agents such as Claude Code and Codex. AI can help with development tasks ranging from adjusting data models and modifying pages to refining approval workflows and adding new business modules and AI Agents.
+
+Businesses do not need to build an IT asset management system from scratch or be limited to the predefined features and configuration options of traditional software.
+
+- Website: [https://www.nocobase.com/solution-itam/](https://www.nocobase.com/solution-itam/)
+- Product documentation: [https://docs.nocobase.com/apps/itam/](https://docs.nocobase.com/apps/itam/)
+- Deployment: Self-hosting
+
+## 1. Device Procurement: Purchasing 5 Laptops
+
+**In Snipe-IT**, employees can request assets marked as requestable, and administrators decide whether to issue them. The system supports order records with order numbers, suppliers, dates, and line items, as well as inbound and outbound inventory records. However, it does not yet provide a complete procurement workflow with status transitions, approvals, and receiving. Administrators need to look up information such as available inventory and historical purchase prices for the same device model themselves.
+
+![2-1-snipe-it-order-management-z7oajp.png](https://static-docs.nocobase.com/2-1-snipe-it-order-management-z7oajp.png)
+
+**In NocoITAM**, purchase orders support submission, approval, ordering, and receiving. Asset IDs are generated automatically when devices are received into inventory.
+
+![2-2-nocoitam-purchase-order-xt2fmp.png](https://static-docs.nocobase.com/2-2-nocoitam-purchase-order-xt2fmp.png)
+
+Once a purchase order is submitted, the Approval Assistant automatically analyzes the following information:
+
+- Available and unused inventory for devices of the same model or category;
+- Historical purchase prices for devices of the same model;
+- Approval history for similar purchase requests;
+- Whether the purchase request description is complete.
+
+When approvers open a purchase order, they can review the purchase recommendation and draft approval comments generated by the agent, such as "There are already 3 devices of the same model in stock. We recommend purchasing only 2." The final approval decision remains with the approver.
+
+![2-3-nocoitam-ai-purchase-approval-cuke0n.png](https://static-docs.nocobase.com/2-3-nocoitam-ai-purchase-approval-cuke0n.png)
+
+## 2. MDM Synchronization and Asset Data Reconciliation
+
+**In Snipe-IT**, the system provides more than 20 sync adapters (currently in Beta), including Microsoft Intune, Jamf Pro, Jamf School, Fleet, Addigy, and Sophos, and supports custom HTTP adapters. The community also offers several synchronization tools for Jamf and Intune.
+
+![3-1-snipe-it-sync-adapters-4h0bt4.png](https://static-docs.nocobase.com/3-1-snipe-it-sync-adapters-4h0bt4.png)
+
+**In NocoITAM**, Microsoft Intune and Jamf Pro are currently supported. Device data is synchronized every night and reconciled with the asset register using serial numbers.
+
+![3-2-nocoitam-mdm-integration-wmoam6.png](https://static-docs.nocobase.com/3-2-nocoitam-mdm-integration-wmoam6.png)
+
+After synchronization, the MDM Discrepancy Follow-up Agent analyzes discrepancies, generates recommendations, and assigns them to the appropriate people:
+
+- The actual device user differs from the asset register: Recommend that the device owner update the assigned user based on MDM data;
+- A device exists in MDM but has no corresponding entry in the asset register: Recommend that the asset administrator add an asset record;
+- A device has been offline for an extended period, making it unclear whether it has been returned: Mark it as requiring manual action and explain why.
+
+The responsible person can review the recommendations in their inbox, select the actions to take, and confirm them. Each reconciliation result is recorded in the device history.
+
+![3-3-nocoitam-mdm-difference-review-2qt4k1.png](https://static-docs.nocobase.com/3-3-nocoitam-mdm-difference-review-2qt4k1.png)
+
+## 3. Employee Onboarding and Asset Allocation
+
+**In Snipe-IT**, administrators can use Predefined Kits to assign a set of assets to a new employee in one go. Employee information can also be synchronized to the system through SCIM. Administrators are responsible for selecting the specific device configurations and available inventory.
+
+![4-1-snipe-it-predefined-kits-i2985d.png](https://static-docs.nocobase.com/4-1-snipe-it-predefined-kits-i2985d.png)
+
+**In NocoITAM**, administrators can set up onboarding configurations in advance by department and job role, specifying the devices, accessories, and software license seats new employees need.
+
+Once an onboarding date is set in an employee's record, the related onboarding tasks appear in the to-do list. The Asset Steward recommends suitable devices based on the onboarding configuration, available inventory, and device condition, and explains its recommendations, for example, avoiding monitors with dead pixels. If items are out of stock or in insufficient supply, administrators can generate a purchase order directly.
+
+![4-2-nocoitam-employee-onboarding-ea5gti.png](https://static-docs.nocobase.com/4-2-nocoitam-employee-onboarding-ea5gti.png)
+
+## 4. Employee Offboarding and Asset Recovery
+
+**In Snipe-IT**, administrators can check in assets assigned to departing employees in bulk or transfer them to other employees. The system also supports handling asset check-ins through its MCP server using external AI clients such as Claude. For bulk destructive operations, the system offers a preview and confirmation mechanism. The official documentation does not currently describe a dedicated employee offboarding workflow.
+
+![5-1-snipe-it-asset-check-in-g0n2qn.png](https://static-docs.nocobase.com/5-1-snipe-it-asset-check-in-g0n2qn.png)
+
+**In NocoITAM**, the system compiles a list of devices, accessories, and software license seats assigned to departing employees, along with responsibilities such as asset audits, and tracks the completion of asset recovery, license seat release, and responsibility handover item by item.
+
+![5-2-nocoitam-employee-offboarding-dc8jed.png](https://static-docs.nocobase.com/5-2-nocoitam-employee-offboarding-dc8jed.png)
+
+## 5. Software Licenses and Subscription Renewals
+
+**In Snipe-IT**, the system sends reminders before software licenses expire. Administrators can also see the remaining available seats for each license in the license list to help inform renewal decisions.
+
+![6-1-snipe-it-license-seats-ullmcx.png](https://static-docs.nocobase.com/6-1-snipe-it-license-seats-ullmcx.png)
+
+**In NocoITAM**, software licenses are divided into perpetual and subscription licenses, and seats can be assigned to people or devices. The system checks for overallocated license seats and underused subscription seats, and provides adjustment recommendations before renewal.
+
+![6-2-nocoitam-subscription-seats-hsly65.png](https://static-docs.nocobase.com/6-2-nocoitam-subscription-seats-hsly65.png)
+
+For example, if a software subscription has 12 purchased seats but only 8 are currently assigned, the system prompts administrators to assess whether they can reduce the subscription by 4 seats at renewal.
+
+![6-3-nocoitam-subscription-renewal-rp7dhw.png](https://static-docs.nocobase.com/6-3-nocoitam-subscription-renewal-rp7dhw.png)
+
+## AI Capabilities and Automation
+
+The two products take different approaches to AI integration.
+
+Through its MCP server, Snipe-IT allows external AI clients such as Claude to query and act on asset data within the user's permissions. Teams can connect Snipe-IT to their existing AI tools and extend automation through APIs and other integrations.
+
+NocoITAM has built-in agents designed for specific business scenarios. The Approval Assistant and the MDM Discrepancy Follow-up Agent handle their respective tasks in the background, while the Asset Steward lets users query asset information, analyze issues, and receive recommended actions through conversation.
+
+![7-2-nocoitam-agent-team-xq7iwc.png](https://static-docs.nocobase.com/7-2-nocoitam-agent-team-xq7iwc.png)
+
+NocoITAM also offers AI features within business pages, such as extracting procurement information from quotations or delivery notes, assisting with repair diagnostics, and looking up specifications online when creating new asset models.
+
+![7-3-nocoitam-asset-steward-mgzvwi.png](https://static-docs.nocobase.com/7-3-nocoitam-asset-steward-mgzvwi.png)
+
+Administrators can use business guidance to set rules for company purchasing budgets, device configuration standards, and replacement cycles for agents to reference when performing business tasks. Changes to business records are carried out after confirmation by the relevant responsible person.
+
+![7-4-nocoitam-business-guidance-k7em3e.png](https://static-docs.nocobase.com/7-4-nocoitam-business-guidance-k7em3e.png)
+
+## Pricing and Customization
+
+Snipe-IT is licensed under AGPL-3.0. Its self-hosted version is free with no limits on the number of users or assets. Its official basic hosting service costs $39.99 per month or $399.99 per year. Developers can extend its functionality through the REST API, third-party integrations, or source code modifications.
+
+NocoITAM is licensed under Apache License 2.0 and supports free self-hosting. Thanks to NocoBase's architecture for AI-driven development, businesses can use Coding Agents such as Claude Code and Codex to directly modify and extend the existing system.
+
+For example, businesses can add multi-level procurement approvals, design dedicated asset management pages, integrate other device management platforms, or introduce new AI Agents to meet internal management requirements. As business needs evolve, teams can continue to use AI to adapt and develop the system.
+
+When self-hosting either product, teams need to account for server and ongoing maintenance costs. Using AI features also involves the corresponding model usage costs.
+
+## Conclusion
+
+**If your team needs a mature open-source IT asset management system, consider Snipe-IT.**
+
+Snipe-IT has strengths in device management platform integrations, mobile operations, and its community ecosystem. It also offers official hosting, making it suitable for teams looking to deploy a mature asset management system quickly.
+
+**If your team wants AI to take part in daily asset management and wants to keep customizing its business system with AI, consider NocoITAM.**
+
+Businesses can use NocoITAM's existing procurement approval, MDM discrepancy resolution, employee onboarding and offboarding, and software license management features. They can also use Coding Agents to modify and extend the entire system according to their business needs.
+
+This is the product design philosophy shared by NocoITAM and NocoCRM: provide a ready-to-use business system that users can continue developing with AI to build enterprise applications that truly fit their business.
+
+NocoITAM is currently in Beta. Visit the [NocoITAM website](https://www.nocobase.com/solution-itam/) to learn more about its features and deployment options.
+
+If you have colleagues or friends who are evaluating open-source IT asset management systems, feel free to share this article with them.
+
+
+**Further Reading**
+
+* [InvGate vs NocoITAM: IT Asset Management Features, AI, and Pricing Compared](https://www.nocobase.com/blog/invgate-vs-nocoitam/)
+* [How to Keep Enterprise Internal Systems Built with Coding Agents Secure, Governable, and Maintainable](https://www.nocobase.com/blog/govern-ai-built-internal-apps/)
+* [Twenty vs. NocoCRM: Open-Source AI CRM Comparison](https://www.nocobase.com/blog/twenty-vs-nococrm/)
+* [7 Open-Source and Self-Hosted AI Platforms for Secure Business AI](https://www.nocobase.com/blog/secure-ai-platforms-for-business/)
+* [24 Open Source AI Platforms for Individuals and Teams](https://www.nocobase.com/blog/open-source-ai-platforms-individuals-teams/)
+* [10 Open-Source Enterprise AI Platforms You Can Self-Host](https://www.nocobase.com/blog/open-source-enterprise-ai-platforms-github/)
+* [From AI Coding to Application Governance: Managing Internal Apps at Scale](https://www.nocobase.com/blog/from-ai-coding-to-application-governance/)
+* [How to Start Using AI Without Replacing Existing Business Systems](https://www.nocobase.com/blog/add-ai-to-existing-enterprise-systems-with-nocobase/)
+* [How to Build a Real-World Business System with AI and NocoBase: A Car Rental Management Example](https://www.nocobase.com/blog/build-car-rental-management-system-with-ai-and-nocobase/)
+* [10 Open-Source AI Agent Platforms for Business: From Automation to Internal Apps](https://www.nocobase.com/blog/open-source-ai-agent-platforms-for-business/)
