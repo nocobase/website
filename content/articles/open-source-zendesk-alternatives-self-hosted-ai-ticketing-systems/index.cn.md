@@ -12,13 +12,13 @@ Zendesk 成立于 2007 年，并在很长一段时间里定义了现代客服工
 
 另一方面，**AI 正在改变工单系统的角色**。企业不再只需要自动回复，而是希望 AI 能在权限控制下访问真实数据、调用历史案例、触发工作流动作，让支持流程真正走向自动化。
 
-在这篇文章中，我们将梳理最值得关注的 Zendesk 开源替代方案。其中既包括像 Zammad、osTicket 这样发展多年、能力成熟的经典项目，也包括一些如 NocoBase 更强调扩展性、自动化，甚至开始与 AI 场景结合的新一代方案。
+在这篇文章中，我们将梳理最值得关注的 Zendesk 开源替代方案。其中既包括像 Zammad、osTicket 这样发展多年、能力成熟的经典项目，也包括一些如 NocoSupport 更强调扩展性、自动化，甚至开始与 AI 场景结合的新一代方案。
 
 无论你希望快速替换 Zendesk，还是想为 AI 支持流程打下基础，都可以在下面的对比中找到适合自己的方向。
 
 ---
 
-💬 嗨！你正在阅读 NocoBase 博客。NocoBase 是一个极易扩展的 AI 无代码/低代码开发平台，用于构建企业应用、内部工具和各类系统。它完全支持自托管，基于插件架构设计，开发者友好。→ [欢迎在 GitHub 上了解我们](https://github.com/nocobase/nocobase)
+💬 嗨！你正在阅读 NocoBase 博客。NocoBase 是一个面向企业应用开发的开源平台，让 AI 参与业务系统的构建和持续改进。欢迎在 [GitHub](https://github.com/nocobase/nocobase) 上了解我们。
 
 ---
 
@@ -31,121 +31,138 @@ Zendesk 成立于 2007 年，并在很长一段时间里定义了现代客服工
 * 是否支持扩展集成，能随着业务迭代？
 * 在 AI 趋势下，是否具备进一步智能化的潜力？
 
-下面是本文评估开源替代品：
+下面是本文评估的开源替代品：
 
-1. **NocoBase**：面向业务系统的 AI 工单基础设施，让 AI 在真实数据与工作流中参与处理
+1. **NocoSupport**：基于 [NocoBase](https://www.nocobase.com/zh-CN/) 和 AI 开发的开源 B2B 客服系统，支持自托管、SLA 管理、AI Agent 和研发协作，也可通过 AI 编码工具进一步定制。
 2. **Zammad**：成熟的开源 help desk，功能全面，典型的 Zendesk 替代方案之一
 3. **FreeScout**：轻量级共享邮箱工单工具，适合中小团队快速上线
 4. **osTicket**：经典的开源工单系统，覆盖核心支持流程，稳定但偏传统
 5. **GLPI**：面向企业内部 IT 服务管理（ITSM）的工单与资产管理平台
 
-如果你只想寻找一个成熟、直接可用的传统 Zendesk 开源替代方案，可以重点关注 **Zammad**；而如果你希望搭建一个能够与业务深度集成、并为 AI 支持流程打下基础的系统级底座，那么 **NocoBase** 会更值得深入了解。
+如果你只想寻找一个成熟、直接可用的传统 Zendesk 开源替代方案，可以重点关注 **Zammad**；而如果你希望搭建一个能够与业务深度集成、并为 AI 支持流程打下基础的系统级底座，那么 **NocoSupport** 会更值得深入了解。
 
 接下来让我为你详细介绍每一个开源替代方案。
 
 💡 如果你正在从零选择工单系统，可以先看 **[6 个开源工单系统](https://www.nocobase.com/cn/blog/open-source-ticketing-systems)**，重点比较工单流转、权限管理和自动化等基础能力。
 
-### NocoBase
+### NocoSupport
 
-**官网**： [https://www.nocobase.com/](https://www.nocobase.com/?utm_source=chatgpt.com)
+**官网**：[https://www.nocobase.com/zh-CN/solution-support/](https://www.nocobase.com/zh-CN/solution-support/)
 
-**GitHub**： [https://github.com/nocobase/nocobase](https://github.com/nocobase/nocobase)
+**GitHub**：[https://github.com/nocobase/NocoSupport](https://github.com/nocobase/NocoSupport)
 
-**GitHub Stars**：21.4k
+**在线体验**：[NocoSupport](https://solutions-cn.nocobase.com/support/)
 
-**在线体验：**[AI 驱动的智能工单系统](https://www.nocobase.com/cn/solutions/ticketing-v2)
+NocoSupport 是一款基于 [NocoBase](https://www.nocobase.com/zh-CN/) 构建的**开源、支持自托管的客户支持工单系统**，目前处于 Beta 阶段，主要面向为企业客户提供技术支持和售后服务的 B2B 团队。
 
-NocoBase 是一个**开源、自托管、AI 驱动的无代码/低代码开发平台**，以数据模型驱动和插件化架构为核心，可以快速构建与迭代企业业务系统。它不仅能用于构建 CRM、项目管理，还支持构建可扩展的智能工单系统。
+![01-NocoSupport-Ticket-workspace-dmregf.png](https://static-docs.nocobase.com/01-NocoSupport-Ticket-workspace-dmregf.png)
 
-![NocoBase1.PNG](https://static-docs.nocobase.com/NocoBase1-p08slg.PNG)
+在 B2B 客户支持中，一张工单往往涉及客户购买的服务、产品版本、历史沟通记录以及研发团队的处理进度。客服人员需要在多个系统之间查找信息，并持续跟进问题的解决情况。
 
-NocoBase 的工单系统覆盖从请求接入、自动分派、SLA 管理到知识沉淀的完整支持流程。
+NocoSupport 将这些信息集中到工单中，并通过 AI Agent 协助客服完成分诊、问题调查和回复起草等工作。
 
-与传统 help desk 产品不同，NocoBase 是一个**数据模型驱动的平台**：你可以先定义工单背后的业务结构（客户、服务等级、资产、流程节点），再在此基础上组合页面、权限与自动化规则。
+例如，当多家企业客户反馈同一个产品 Bug 时，客服可以：
 
-因此，工单系统不再是固定模板，而是可以随着业务持续迭代：
+* 通过 AI Agent 查找并归组同类工单
+* 根据各家客户购买的服务分别计算 SLA
+* 将多张工单关联到同一个研发任务
+* 在问题修复后分别通知相关客户，并将解决方案补充到知识库中
 
-* 你可以把工单与 CRM、项目管理或内部审批流程打通
-* 为不同团队配置不同的数据权限与处理视图
-* 在业务流程中嵌入 AI 员工，让 AI 基于真实数据执行分类、检索和回复建议
+对于经常需要与研发团队协作，同时希望自主部署客服系统、选择 AI 模型和定制业务流程的企业，NocoSupport 是一个值得关注的开源 Zendesk 替代方案。
 
-这种系统级的可扩展性，是 NocoBase 在开源 Zendesk 替代品中最不同的一点。
+#### Email 工单
 
-#### **Email 工单**
+NocoSupport 支持通过多种渠道接收和管理客户请求，包括：
 
-NocoBase 的工单系统支持**多源统一接入**，包括：
+* 邮件、网页表单和客户工单中心
+* Slack、Microsoft Teams、Discord 和飞书
+* WhatsApp 和微信客服
+* API 接入
 
-* 公开表单
-* 客户门户
-* 邮件解析/转工单
-* API/Webhook 接入
+接入客服邮箱后，客户发送的邮件会转为工单，后续邮件回复也会关联到原有工单。客服可以直接在工单中回复，客户仍然通过邮件接收消息。
 
-所有渠道的请求都能自动去重并纳入统一工单入口，能够覆盖典型的邮件转工单场景。
+![02-NocoSupport-Channel-integrations-d9d2uq.webp](https://static-docs.nocobase.com/02-NocoSupport-Channel-integrations-d9d2uq.webp)
 
-![NocoBase2.gif](https://static-docs.nocobase.com/NocoBase2-na72wr.gif)
+对于通过 Slack、Teams 或飞书与客户沟通的 B2B 团队，还可以将群组或频道与客户公司绑定。客户在群内提交问题后，系统可以识别对应的客户公司，客服在工单中发送的回复也会回到原来的沟通渠道。
 
-在 NocoBase 中，邮件转工单也可以与 AI 员工协作。比如，当一轮邮件沟通结束后，你可以直接调用 AI 员工 Dex 自动整理邮件内容，并将关键信息填入工单表单中。整个过程只需一次点击，无需手动复制、粘贴或重复输入，就能快速生成一条结构化工单。
+#### 知识库
 
-#### **知识库**
+NocoSupport 支持在系统中编写和管理知识库文章，也可以接入已有的外部产品文档，供 AI Agent 在调查问题和起草回复时参考。
 
-NocoBase 工单系统包含**知识自动沉淀能力**：
+当现有知识库无法回答客户的问题时，Agent 会将其记录为**知识缺口（Knowledge Gaps）**。
 
-* 工单解决过程可以自动转为知识条目
-* 新工单创建时可基于已有知识推荐相似解决方案
-* AI 员工可以辅助查找已有知识，并生成建议回复
+![03-NocoSupport-Knowledge-gaps-zi4p7s.webp](https://static-docs.nocobase.com/03-NocoSupport-Knowledge-gaps-zi4p7s.webp)
 
-这让工单系统不仅处理请求，还逐步构建知识库闭环。
+客服人员可以查看对应的原始工单，并让 Agent 根据已有的处理记录生成知识补充建议。例如，将某个软件 Bug 的出现原因、受影响的版本、临时解决方案及最终修复方式整理成一篇知识库文章。
 
-![NocoBase3.gif](https://static-docs.nocobase.com/NocoBase3-p503vt.gif)
+后续遇到类似问题时，客服和 AI Agent 都可以直接参考这些内容。
 
-**自动化/SLA**
+#### 自动化与 SLA
 
-系统支持完整的 **自动化与 SLA 管理机制**：
+NocoSupport 将 SLA 与客户实际购买的服务关联起来。企业可以在服务目录中配置不同的支持方案，并分别设置：
 
-* 定义不同优先级（如 P0–P3）对应响应与解决时效
-* 自动追踪响应/解决时间、超时预警与升级机制
-* 流程自动流转与规则触发能力
+* 服务时间和工作日
+* 不同工单优先级对应的首次响应时限
+* 后续响应时限及解决时限
+* 客户所购服务的生效时间和到期时间
 
-![NocoBase4.png](https://static-docs.nocobase.com/NocoBase4-5kmvne.png)
+![04-NocoSupport-Service-catalog-ua1s6i.png](https://static-docs.nocobase.com/04-NocoSupport-Service-catalog-ua1s6i.png)
 
-智能工单流程将 SLA 纳入生命周期的每个环节，而不是仅作为静态字段。
+例如，标准支持服务要求在 4 个工作小时内首次回复，高级支持服务要求在 1 个工作小时内首次回复。即使两家客户提交了相同的问题，系统也会按照各自生效的服务计算截止时间。
 
-#### **RBAC**
+客服人员可以在工单列表中查看即将超时或已经超时的工单，并在详情页中查看各项 SLA 的完成情况。
 
-作为一个企业应用开发平台，NocoBase 本身具备完善的**角色与权限控制（RBAC）机制**。这一能力在其工单模块中也被继承：
+此外，团队还可以通过分配规则和工作流配置自动分派、超时提醒、工单重新打开及自动关闭等操作。
 
-* 基于用户角色与数据范围控制访问
-* 可以为不同角色配置不同权限和视图
-* 支持行级、字段级权限约束
-* AI 员工同样支持 RBAC
+#### RBAC
 
-![NocoBase5.png](https://static-docs.nocobase.com/NocoBase5-y8x54g.png)
+NocoSupport 提供基于角色的访问控制（RBAC），预置了客服和主管两种业务角色。
 
-这种权限架构非常适合企业级服务台与多团队协作场景。
+* **客服**：处理工单、回复客户、添加内部备注、管理客户信息、创建任务及发起审批。
+* **主管**：在客服权限的基础上，管理客户购买的服务、业务配置、AI Agent 及相关数据分析。
 
-#### **扩展与集成**
+![05-NocoSupport-Roles-and-permissions-ve0jge.png](https://static-docs.nocobase.com/05-NocoSupport-Roles-and-permissions-ve0jge.png)
 
-NocoBase 的扩展能力并不只是加几个字段，而是面向系统级集成设计的。
+例如，客服人员可以查看客户购买的服务及对应的 SLA，但修改服务内容和有效期需要主管权限。
 
-一方面，它提供开放 API、SSO、Webhook 和工作流中的 HTTP 请求节点，方便与 CRM、资产管理、告警系统等外部服务联动。
+对于有更复杂权限需求的企业，还可以基于 NocoBase 的权限体系进一步定制角色、数据访问范围和操作权限。
 
-另一方面，NocoBase 的插件体系允许你在服务端和界面侧持续扩展能力，例如自定义区块、字段和业务动作，让工单系统可以随着业务需求不断演进，而不是停留在固定模板里。
+#### 扩展与集成
 
-![NocoBase6.png](https://static-docs.nocobase.com/NocoBase6-uwhzw1.png)
+NocoSupport 支持将客户工单与研发任务、内部审批以及外部研发管理工具关联起来。
 
-以前端扩展为例，在 NocoBase 的工单系统中，一些更灵活的页面展示可以通过 **JS 区块**来实现。这些区块的代码可以由 AI 员工直接生成并完成配置。你只需要描述想要的效果，AI 就能快速产出可用的展示组件。
+当多个客户反馈同一个问题时，客服可以创建一个研发任务，并将相关工单关联到该任务。研发任务完成后，各张工单的负责人都会收到通知，方便分别跟进客户反馈。
 
-更重要的是，这些区块并不是孤立的“脚本片段”，它们依然运行在系统的数据模型和权限体系之上，可以与工单字段、流程状态以及其他页面区块联动，让界面和业务逻辑随着需求持续扩展。
+![06-NocoSupport-Linked-tickets-xfliyv.png](https://static-docs.nocobase.com/06-NocoSupport-Linked-tickets-xfliyv.png)
 
-#### **AI 能力**
+如果研发团队已经在使用 GitHub、Linear、Jira 或 NocoBase Studio，也可以关联已有的研发事项，跟进问题的处理进度。
 
-从上面的各个维度可以看到，NocoBase 的 AI 能力贯穿在工单系统的各个环节之中：从邮件转工单的信息整理，到知识检索与回复建议，再到工作流中的自动分类与分派，AI 员工都可以作为系统的一部分参与执行。
+NocoSupport 基于 NocoBase 构建。NocoBase 是一个面向 AI 开发的开源应用底座，提供身份认证、权限管理、工作流、文件管理和 AI 接入等基础能力。
 
-在许多传统工单系统中，AI 的主要形态往往是**自动客服机器人**或**回复生成**，更多停留在工单处理的最后一步：帮助客服更快回答用户。
+企业可以使用 Claude Code、Codex 等 AI 编码工具，在现有源码的基础上进一步定制客服系统。例如，在工单详情页增加客户使用的产品版本及历史升级记录，或者与已有的 CRM、合同管理和资产管理系统集成。
 
-![NocoBase7.png](https://static-docs.nocobase.com/NocoBase7-m9r2ai.png)
+#### AI 能力
 
-而在 NocoBase 中，AI 员工使用场景非常广泛，可以跟你自己的业务系统来个性化设置。
+NocoSupport 内置了多个参与日常客户支持工作的 AI Agent，覆盖从收到工单到调查问题、起草回复和完善知识库的多个环节。
+
+* **工单分诊**：添加标签、判断优先级，并查找近 30 天内反馈相同问题的工单。
+* **问题调查**：检索历史工单、知识库、关联任务及授权访问的 GitHub 仓库，整理调查结果和参考来源。
+* **工单摘要**：总结客户诉求、当前处理进度及下一步需要完成的工作。
+* **回复起草**：结合知识库、内部备注及调查结果生成回复草稿，供客服确认或修改。
+* **自动回复**：针对知识库已有明确答案的问题，在完成试运行和评测后开启自动发送。
+* **多语言翻译**：协助客服阅读客户消息，并将回复翻译成客户使用的语言。
+
+![07-NocoSupport-AI-investigation-4c2kmo.png](https://static-docs.nocobase.com/07-NocoSupport-AI-investigation-4c2kmo.png)
+
+例如，当客户反馈软件升级后无法正常登录时，调查 Agent 可以查找类似工单、相关 GitHub Issue、Pull Request 和版本发布记录，将调查结果整理成一条带有参考来源的内部备注，并为客服起草回复。
+
+团队可以自行选择 AI 模型，修改 Agent 使用的 Skills，并通过评测用例检查更换模型或调整 Skills 后的实际表现。
+
+![08-NocoSupport-Agent-evaluations-gere5c.png](https://static-docs.nocobase.com/08-NocoSupport-Agent-evaluations-gere5c.png)
+
+更多功能可以参考 [NocoSupport 官方文档](https://docs.nocobase.com/zh-CN/apps/support/)。
+
+📖 延伸阅读：[Chatwoot vs. NocoSupport：两款开源客服系统的功能与使用成本对比](https://www.nocobase.com/zh-CN/blog/chatwoot-vs-nocosupport/)
 
 ### Zammad
 
@@ -159,25 +176,25 @@ Zammad 是一款成熟的**开源工单与客服支持系统**，发布于 2016 
 
 ![Zammad1.png](https://static-docs.nocobase.com/Zammad1-sshj01.png)
 
-#### **Email 工单**
+#### Email 工单
 
 Zammad 原生支持**邮件转工单机制**，并且可以将来自各种渠道的客户请求（包括邮件、聊天消息）转换成结构化工单，让客服团队无需手工录入即可处理大量来信。
 
 ![Zammad2.png](https://static-docs.nocobase.com/Zammad2-ikwx76.png)
 
-#### **知识库**
+#### 知识库
 
 Zammad 内置**知识库与文本模块**功能，支持团队创建常见问题回答、标准回复模板以及可查询的客户帮助内容。客服人员和最终用户均可从知识库中查找信息，从而减少重复工单提交。
 
 ![Zammad3.png](https://static-docs.nocobase.com/Zammad3-ln6l3a.png)
 
-#### **自动化/SLA**
+#### 自动化/SLA
 
 Zammad 内建对 SLA 的支持，让团队可以为不同类型的请求定义明确的响应和解决时间目标。管理员可以根据工单类别、客户群体或优先级设置**首次响应时间、更新响应时间和最终解决时间**，并根据这些时间点自动追踪和升级工单状态。系统还会基于定义的业务时间进行 SLA 计算，并在临近或超过目标时通过通知提示相关人员，从而帮助团队按承诺及时处理客户请求。
 
 ![Zammad4.png](https://static-docs.nocobase.com/Zammad4-lmfbx5.png)
 
-#### **RBAC**
+#### RBAC
 
 Zammad 的权限控制是以 **Roles（角色）+ Groups（工单组）访问级别**为核心。角色本质上是一组权限集合，除了内置的 admin、agent、customer 角色外，也支持自定义角色，并为不同角色配置不同的权限项。
 
@@ -185,7 +202,7 @@ Zammad 的权限控制是以 **Roles（角色）+ Groups（工单组）访问级
 
 ![Zammad5.png](https://static-docs.nocobase.com/Zammad5-181ish.png)
 
-#### **扩展与集成**
+#### 扩展与集成
 
 Zammad 提供全面的 **REST API**，你可以通过 API 与其他业务系统或自动化服务联动；**Webhook** 功能则让工单事件可以实时推送到第三方平台，实现跨系统数据联动。Zammad 也支持多种身份验证集成，例如将现有的 LDAP/Active Directory 与单点登录（SAML、OpenID Connect）接入，这让权限与访问控制可以与企业身份体系保持一致。
 
@@ -193,9 +210,9 @@ Zammad 提供全面的 **REST API**，你可以通过 API 与其他业务系统�
 
 ![Zammad6.png](https://static-docs.nocobase.com/Zammad6-blwrqc.png)
 
-#### **AI 能力**
+#### AI 能力
 
-Zammad没有内建 AI 代理或智能工单执行功能。AI 通常需要通过外部集成（如调用 LLM 接口或与自动化引擎配合）来实现智能辅助手段。
+Zammad 没有内建 AI 代理或智能工单执行功能。AI 通常需要通过外部集成（如调用 LLM 接口或与自动化引擎配合）来实现智能辅助手段。
 
 从当前产品状态看：
 
@@ -216,7 +233,7 @@ FreeScout 是一个轻量级开源帮助台系统，定位为**开源 Help Scout
 
 ![FreeScout1.png](https://static-docs.nocobase.com/FreeScout1-0qtoo9.png)
 
-**Email 工单**
+#### Email 工单
 
 FreeScout 的核心功能之一就是**邮件转工单**：
 
@@ -228,7 +245,7 @@ FreeScout 的核心功能之一就是**邮件转工单**：
 
 对于多数邮件驱动的支持流程，这是 FreeScout 的基础能力，且逻辑清晰、运行稳定。
 
-#### **知识库**
+#### 知识库
 
 FreeScout 提供了**基础的知识库模块**，可以用来发布常见问题、标准答案和帮助文档，但与某些更成熟的帮助台系统相比，其内容管理能力相对简单：
 
@@ -239,7 +256,7 @@ FreeScout 提供了**基础的知识库模块**，可以用来发布常见问题
 
 整体而言，它适合用作问题解答汇总，但不够强大或复杂。
 
-#### **自动化/SLA**
+#### 自动化/SLA
 
 FreeScout 的自动化能力是基础级别的：
 
@@ -250,19 +267,19 @@ FreeScout 的自动化能力是基础级别的：
 
 但它不具备像企业级工单系统那样的细粒度 **SLA 管理、复杂条件判断与工作流链**。通常需要借助插件或外部自动化引擎来实现更复杂的流程需求。
 
-#### **RBAC**
+#### RBAC
 
 FreeScout 提供基础的**角色与权限控制**，让管理员可以管理用户在系统中的可见性和操作权限。
 
 系统默认有管理员和普通用户两类角色，管理员可以在 “设置 → 权限（Settings → Permissions）” 中为不同用户分配不同权限。
 
-#### **扩展与集成**
+#### 扩展与集成
 
-FreeScout 的扩展主要通过官方的 [Modules 模块体系](https://freescout.net/modules/)实现，户可以根据团队规模和支持流程启用不同模块，例如团队协作、客户门户、自动化规则、SSO 登录、Telegram 通知等。这种模块化设计让 FreeScout 保持了轻量和易部署的特点，也适合中小团队快速补齐所需功能。
+FreeScout 的扩展主要通过官方的 [Modules 模块体系](https://freescout.net/modules/)实现，用户可以根据团队规模和支持流程启用不同模块，例如团队协作、客户门户、自动化规则、SSO 登录、Telegram 通知等。这种模块化设计让 FreeScout 保持了轻量和易部署的特点，也适合中小团队快速补齐所需功能。
 
 ![FreeScout5b.png](https://static-docs.nocobase.com/FreeScout5-prh0ab.png)
 
-#### **AI 能力**
+#### AI 能力
 
 FreeScout 本身没有内置 AI 功能，也没有原生为 AI 场景设计的能力。
 
@@ -290,9 +307,9 @@ osTicket 的整体功能覆盖了常规支持团队所需的核心能力：
 
 在界面设计和工作体验方面，osTicket 保持了它一贯的“实用优先”风格，虽然没有最新产品那种华丽或模块化的配置界面，但其稳定、清晰且经过长期社区验证的 workflow 支持，依然让它成为很多团队选择的经典开源方案。
 
-需要注意的是，osTicket **不具备任何原生的 AI 能力**，无法希望实现智能回复、自动分类或基于上下文的智能辅助。
+需要注意的是，osTicket **不具备任何原生的 AI 能力**，无法直接实现智能回复、自动分类或基于上下文的智能辅助。
 
-除了面向客服的工单系统之外，开源社区中也有不少面向其他[工单场景的项目](https://github.com/topics/ticketing)，例如 GLPI 和 Attendize 。
+除了面向客服的工单系统之外，开源社区中也有不少面向其他[工单场景的项目](https://github.com/topics/ticketing)，例如 GLPI 和 Attendize。
 
 ### GLPI
 
@@ -312,9 +329,9 @@ osTicket 的整体功能覆盖了常规支持团队所需的核心能力：
 
 第一类是**成熟的开源 help desk**，例如 Zammad、osTicket、FreeScout。它们覆盖邮件转工单、知识库、SLA 和基础权限体系，适合希望快速摆脱 SaaS 成本、获得自托管能力的团队。
 
-第二类则开始走向新的方向：工单系统不再只是“客服工具”，而是企业业务流程的一部分，并逐步进入 **AI 驱动的阶段**。以 NocoBase 为代表的新一代方案，把工单放在数据模型、权限、工作流和 AI 员工的统一上下文中，使 AI 不只是生成回复，而是真正参与到分类、检索、流程推进和系统搭建中。
+第二类则开始走向新的方向：工单系统不再只是“客服工具”，而是企业业务流程的一部分，并逐步进入 **AI 驱动的阶段**。以 NocoSupport 为代表的新一代方案，把工单放在数据模型、权限、工作流和 AI 员工的统一上下文中，使 AI 不只是生成回复，而是真正参与到分类、检索、流程推进和系统搭建中。
 
-如果你的目标只是替换 Zendesk，一个成熟的开源 help desk 可能已经足够；但如果你希望工单系统未来能够与业务深度集成，并成为 AI 支持流程的基础，那么选择 NocoBase 会更具长期价值。
+如果你的目标只是替换 Zendesk，一个成熟的开源 help desk 可能已经足够；但如果你希望工单系统未来能够与业务深度集成，并成为 AI 支持流程的基础，那么选择 NocoSupport 会更具长期价值。
 
 ❤️ 感谢你阅读到这里，如果你觉得这篇文章内容还不错，欢迎分享给更多朋友！
 
