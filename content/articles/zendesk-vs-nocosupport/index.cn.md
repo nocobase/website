@@ -1,8 +1,14 @@
-之前我们在《[开源 Zendesk 替代，自部署 AI 工单系统](https://www.nocobase.com/zh-CN/blog/open-source-zendesk-alternatives-self-hosted-ai-ticketing-systems/?utm_source=chatgpt.com)》中，介绍了几款可以自主部署的开源工单系统，并从工单管理、权限、扩展性和 AI 能力等方面进行了比较。
+之前我们在《[开源 Zendesk 替代，自部署 AI 工单系统](https://www.nocobase.com/zh-CN/blog/open-source-zendesk-alternatives-self-hosted-ai-ticketing-systems/)》中，介绍了几款可以自主部署的开源工单系统，并从工单管理、权限、扩展性和 AI 能力等方面进行了比较。
 
 这一次，我们将结合具体的 B2B 客户支持场景，对比 Zendesk 和 NocoSupport。
 
 [Zendesk](https://www.zendesk.com/) 是一款商业化的客户服务平台，提供工单管理、在线聊天、电话客服、知识库、AI Agent 和第三方应用集成等功能。
+
+---
+
+💬 嗨！你正在阅读 NocoBase 博客。NocoBase 是一个面向企业应用开发的开源平台，让 AI 参与业务系统的构建和持续改进。欢迎在 [GitHub](https://github.com/nocobase/nocobase) 上了解我们。
+
+---
 
 [NocoSupport](https://github.com/nocobase/NocoSupport) 是一款基于 NocoBase 构建的开源客户支持工单系统，目前处于 Beta 阶段，主要面向 B2B 客户支持团队，支持自托管。
 
@@ -18,13 +24,13 @@
 
 从收到这条消息，到研发团队修复 Bug，再到客服通知客户并关闭工单，我们来看看 Zendesk 和 NocoSupport 分别如何处理，以及一个 10 人的客户支持团队需要承担多少使用成本。
 
-### 1. 客户如何提交问题？
+## 1. 客户如何提交问题？
 
 在 B2B 客户支持中，企业经常通过 Slack、Microsoft Teams 或飞书群与客户保持沟通。客户在群里提出的问题，如何转为一张可以持续跟进的工单？
 
 **Zendesk** 提供邮件、网页表单、在线聊天、WhatsApp、电话等多种客户沟通渠道。
 
-对于使用 Slack 的团队，可以安装官方提供的 [Slack for Zendesk Support 集成](https://support.zendesk.com/hc/en-us/articles/4408843621530-Using-the-Slack-for-Zendesk-Support-integration?utm_source=chatgpt.com)。配置完成后，北湾食品的财务主管可以在 Slack Connect 共享频道中通过 `@zendesk` 创建工单。
+对于使用 Slack 的团队，可以安装官方提供的 [Slack for Zendesk Support 集成](https://support.zendesk.com/hc/en-us/articles/4408843621530-Using-the-Slack-for-Zendesk-Support-integration)。配置完成后，北湾食品的财务主管可以在 Slack Connect 共享频道中通过 `@zendesk` 创建工单。
 
 ![1-1-zendesk-slack-ticket-61yfen.png](https://static-docs.nocobase.com/1-1-zendesk-slack-ticket-61yfen.png)
 
@@ -36,7 +42,7 @@
 
 如果企业还需要网站实时聊天、电话客服等功能，Zendesk 提供的渠道选择更加丰富。
 
-### 2. 如何根据客户购买的服务计算 SLA？
+## 2. 如何根据客户购买的服务计算 SLA？
 
 根据北湾食品购买的标准支持服务，这张周四下午 2 点提交的高优先级工单，最晚需要在当天 6 点前首次回复。
 
@@ -44,7 +50,7 @@
 
 Zendesk 和 NocoSupport 都可以管理这类 SLA（Service Level Agreement，服务级别协议），但配置方式有所不同。
 
-#### Zendesk
+### Zendesk
 
 Zendesk 通过组织（Organization）管理企业客户及其联系人，支持根据邮箱域名自动将用户归入相应的组织。
 
@@ -54,9 +60,9 @@ Zendesk 支持为不同优先级的工单设置首次回复时间、后续回复
 
 ![2-1-zendesk-first-reply-targets-zff4x5.png](https://static-docs.nocobase.com/2-1-zendesk-first-reply-targets-zff4x5.png)
 
-需要注意的是，Zendesk 的 SLA 依赖系统提供的工单优先级字段。如果工单没有设置优先级，相应的 [SLA 策略](https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies?utm_source=chatgpt.com)将无法生效。
+需要注意的是，Zendesk 的 SLA 依赖系统提供的工单优先级字段。如果工单没有设置优先级，相应的 [SLA 策略](https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies)将无法生效。
 
-#### NocoSupport
+### NocoSupport
 
 NocoSupport 将客户公司、联系人和所购服务关联起来。企业可以在服务目录中为不同的服务等级设置工作时间，以及不同优先级对应的首次响应、后续响应和解决时限。
 
@@ -70,13 +76,13 @@ NocoSupport 将客户公司、联系人和所购服务关联起来。企业可�
 
 客服人员可以在工单列表中查看即将超时或已经超时的工单，也可以在工单详情中查看各项 SLA 的完成情况。
 
-更多配置方式可以参考 [NocoSupport 服务与 SLA 文档](https://docs.nocobase.com/zh-CN/apps/support/services-and-sla/?utm_source=chatgpt.com)。
+更多配置方式可以参考 [NocoSupport 服务与 SLA 文档](https://docs.nocobase.com/zh-CN/apps/support/services-and-sla/)。
 
-### 3. 如何分配工单和处理同类问题？
+## 3. 如何分配工单和处理同类问题？
 
 月结期间，另外两家企业也反馈了发票导出金额与总账不一致的问题。虽然三家企业分别提交了工单，但这些问题可能来自同一个程序 Bug。
 
-**Zendesk** 可以通过业务规则将工单分配给相应的团队或客服人员。使用 Copilot 的[智能分诊功能](https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage?utm_source=chatgpt.com)后，还可以根据客户消息识别问题主题、语言、情绪和自定义实体，辅助工单分类和分配。
+**Zendesk** 可以通过业务规则将工单分配给相应的团队或客服人员。使用 Copilot 的[智能分诊功能](https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage)后，还可以根据客户消息识别问题主题、语言、情绪和自定义实体，辅助工单分类和分配。
 
 ![3-1-zendesk-tickets-by-intent-w6jz25.png](https://static-docs.nocobase.com/3-1-zendesk-tickets-by-intent-w6jz25.png)
 
@@ -90,7 +96,7 @@ NocoSupport 将客户公司、联系人和所购服务关联起来。企业可�
 
 ![3-3-nocosupport-similar-tickets-h0qqg6.webp](https://static-docs.nocobase.com/3-3-nocosupport-similar-tickets-h0qqg6.webp)
 
-### 4. AI Agent 能为客服团队做什么？
+## 4. AI Agent 能为客服团队做什么？
 
 面对发票金额与总账不一致的问题，客服通常需要确认客户使用的 ERP 版本、此前是否出现过类似问题，以及研发团队是否已经提供了解决方案。
 
@@ -120,17 +126,17 @@ Zendesk 和 NocoSupport 都提供 AI Agent，但 AI 参与客户支持工作的�
 
 ![4-3-nocosupport-draft-review-4imq72.png](https://static-docs.nocobase.com/4-3-nocosupport-draft-review-4imq72.png)
 
-团队还可以根据自身的产品和服务规范修改 Agent 使用的 Skills。在更换 AI 模型或修改 Skills 后，可以通过已有的[评测用例](https://docs.nocobase.com/zh-CN/apps/support/evaluations/?utm_source=chatgpt.com)检查分诊、调查和回复等任务的表现。
+团队还可以根据自身的产品和服务规范修改 Agent 使用的 Skills。在更换 AI 模型或修改 Skills 后，可以通过已有的[评测用例](https://docs.nocobase.com/zh-CN/apps/support/evaluations/)检查分诊、调查和回复等任务的表现。
 
 ![4-4-nocosupport-skill-evaluations-xnunjb.png](https://static-docs.nocobase.com/4-4-nocosupport-skill-evaluations-xnunjb.png)
 
-### 5. 如何与研发团队协作？
+## 5. 如何与研发团队协作？
 
 经过进一步排查，技术支持团队确认，发票导出金额与总账不一致，是由于 ERP 系统在导出发票和汇总总账时采用了不同的四舍五入规则。
 
 这个问题需要研发团队修改代码。在正式修复之前，客服还需要与相关负责人确认是否可以向客户提供临时解决方案。
 
-**Zendesk** 可以通过 [Jira 集成](https://support.zendesk.com/hc/en-us/articles/4408827996058-Using-the-Zendesk-Support-for-Jira-integration?utm_source=chatgpt.com)，让客服直接在工单中创建新的 Issue，或者关联已有的 Issue，跟进研发团队的处理进度。
+**Zendesk** 可以通过 [Jira 集成](https://support.zendesk.com/hc/en-us/articles/4408827996058-Using-the-Zendesk-Support-for-Jira-integration)，让客服直接在工单中创建新的 Issue，或者关联已有的 Issue，跟进研发团队的处理进度。
 
 ![5-1-zendesk-jira-linked-tickets-y2sp84.png](https://static-docs.nocobase.com/5-1-zendesk-jira-linked-tickets-y2sp84.png)
 
@@ -146,11 +152,11 @@ Zendesk 和 NocoSupport 都提供 AI Agent，但 AI 参与客户支持工作的�
 
 任务完成后，系统会在每张关联工单的时间线上记录任务完成情况，并通知相应的工单负责人。客服可以分别联系三家客户，确认问题是否已经解决。
 
-对于需要内部确认的临时解决方案，客服也可以在工单中[发起审批](https://docs.nocobase.com/zh-CN/apps/support/tasks-and-approvals/?utm_source=chatgpt.com)，保留相关的申请及审批记录。
+对于需要内部确认的临时解决方案，客服也可以在工单中[发起审批](https://docs.nocobase.com/zh-CN/apps/support/tasks-and-approvals/)，保留相关的申请及审批记录。
 
 ![5-4-nocosupport-approval-history-yz4uml.png](https://static-docs.nocobase.com/5-4-nocosupport-approval-history-yz4uml.png)
 
-### 6. 问题解决后，如何更新知识库？
+## 6. 问题解决后，如何更新知识库？
 
 研发团队发布修复版本后，客服在原来的 Slack 频道中通知北湾食品重新导出发票。财务主管确认金额与总账一致，工单关闭。
 
@@ -158,13 +164,13 @@ Zendesk 和 NocoSupport 都提供 AI Agent，但 AI 参与客户支持工作的�
 
 ![6-1-zendesk-knowledge-recommendations-o7q7r6.png](https://static-docs.nocobase.com/6-1-zendesk-knowledge-recommendations-o7q7r6.png)
 
-**NocoSupport** 会将 Agent 起草回复时无法从知识库中找到答案的问题记录为「[知识缺口](https://docs.nocobase.com/zh-CN/apps/support/knowledge-gaps/?utm_source=chatgpt.com)」。
+**NocoSupport** 会将 Agent 起草回复时无法从知识库中找到答案的问题记录为「[知识缺口](https://docs.nocobase.com/zh-CN/apps/support/knowledge-gaps/)」。
 
 客服可以查看对应的原始工单，并让 Agent 生成补充建议，将本次问题的原因、受影响的 ERP 版本、临时解决方案和修复版本整理到知识库中，供后续查询和使用。
 
 ![6-2-nocosupport-knowledge-gaps-31jal2.png](https://static-docs.nocobase.com/6-2-nocosupport-knowledge-gaps-31jal2.png)
 
-### 部署方式与定制开发
+## 部署方式与定制开发
 
 **Zendesk** 采用 SaaS 模式，企业无需自行部署和维护底层服务器。对于有定制需求的团队，Zendesk 提供自定义字段、业务规则、API 和[应用市场](https://www.zendesk.com/marketplace/)，可以与现有的业务系统集成。
 
@@ -178,7 +184,7 @@ NocoSupport 基于 [NocoBase](https://www.nocobase.com/zh-CN/) 构建。
 
 例如，前面提到的 ERP 软件公司可以在工单详情页增加客户使用的产品版本、已购买的功能模块和历史升级记录，或者将客户支持系统与现有的 CRM、合同管理系统及研发管理系统集成。
 
-### Zendesk 与 NocoSupport 的使用成本对比
+## Zendesk 与 NocoSupport 的使用成本对比
 
 假设这家 ERP 软件公司拥有 10 名客户支持人员，需要使用工单管理、SLA、跨部门协作和 AI 辅助客服功能。
 
@@ -198,16 +204,31 @@ NocoSupport 基于 [NocoBase](https://www.nocobase.com/zh-CN/) 构建。
 
 Zendesk 的实际使用成本还可能包括额外的 AI 自动解决量、电话服务、第三方应用及定制开发费用。
 
-NocoSupport 采用 [NocoBase License](https://github.com/nocobase/NocoSupport/blob/main/LICENSE.txt?utm_source=chatgpt.com)，应用本身不按客服坐席数量收费，实际使用成本主要来自服务器、AI 模型、第三方服务及系统部署维护。如果需要额外的商业功能，还需考虑相应的授权费用。
+NocoSupport 采用 [NocoBase License](https://github.com/nocobase/NocoSupport/blob/main/LICENSE.txt)，应用本身不按客服坐席数量收费，实际使用成本主要来自服务器、AI 模型、第三方服务及系统部署维护。如果需要额外的商业功能，还需考虑相应的授权费用。
 
-Zendesk 和 NocoSupport，应该如何选择？
+## Zendesk 和 NocoSupport，应该如何选择？
 
 如果企业希望使用成熟的 SaaS 客服平台，需要同时管理邮件、在线聊天、电话和社交媒体等多个渠道，并希望通过现有的应用市场和第三方集成扩展客服系统，可以优先考虑 **Zendesk**。
 
 如果企业主要提供 B2B 技术支持，需要根据客户购买的服务管理 SLA，经常与研发团队共同处理客户问题，同时希望自主部署系统、选择 AI 模型，或者使用 AI 编码工具进一步定制业务流程，可以优先考虑 **NocoSupport**。
 
-目前，NocoSupport 仍处于 Beta 阶段。你可以通过在线体验了解工单管理、AI 调查和研发协作的实际处理方式，也可以从 GitHub 获取源码，自行部署和测试。
+目前，NocoSupport 仍处于 Beta 阶段。你可以通过[在线体验](https://www.nocobase.com/zh-CN/solution-support/)了解工单管理、AI 调查和研发协作的实际处理方式，也可以从 [GitHub](https://github.com/nocobase/NocoSupport) 获取源码，自行部署和测试。
 
-如果你也在考虑其他开源客服系统，可以继续阅读《[Chatwoot vs. NocoSupport：两款开源客服系统的功能与使用成本对比](https://www.nocobase.com/zh-CN/blog/chatwoot-vs-nocosupport/?utm_source=chatgpt.com)》，进一步了解以客户对话为中心和以工单处理为中心的两款客服系统，在多渠道沟通、SLA 管理、AI Agent 和自托管成本上的区别。
+如果你也在考虑其他开源客服系统，可以继续阅读《[Chatwoot vs. NocoSupport：两款开源客服系统的功能与使用成本对比](https://www.nocobase.com/zh-CN/blog/chatwoot-vs-nocosupport/)》，进一步了解以客户对话为中心和以工单处理为中心的两款客服系统，在多渠道沟通、SLA 管理、AI Agent 和自托管成本上的区别。
 
 如果这篇文章对你有所帮助，也欢迎分享给正在进行客服系统选型的同事和朋友。
+
+
+
+**相关阅读**
+
+* [Chatwoot vs. NocoSupport：两款开源客服系统的功能与使用成本对比](https://www.nocobase.com/zh-CN/blog/chatwoot-vs-nocosupport/)
+* [ServiceNow ITAM vs. NocoITAM：企业级与开源 IT 资产管理系统对比](https://www.nocobase.com/zh-CN/blog/servicenow-itam-vs-nocoitam/)
+* [Snipe-IT vs. NocoITAM：两款开源 IT 资产管理系统的功能与 AI 对比](https://www.nocobase.com/zh-CN/blog/snipe-it-vs-nocoitam/)
+* [InvGate vs. NocoITAM：商业 IT 资产管理平台与开源 Agent 资产管理的对比](https://www.nocobase.com/zh-CN/blog/invgate-vs-nocoitam/)
+* [如何让 Coding Agent 开发的企业内部系统长期安全、可控、可维护](https://www.nocobase.com/zh-CN/blog/govern-ai-built-internal-apps/)
+* [Twenty vs. NocoCRM：开源 AI CRM 功能、自动化与定价对比](https://www.nocobase.com/zh-CN/blog/twenty-vs-nococrm/)
+* [企业如何安全地使用 AI？7 款开源与自托管平台推荐](https://www.nocobase.com/zh-CN/blog/secure-ai-platforms-for-business/)
+* [24 个开源 AI 平台盘点：个人开发、团队协作与企业部署](https://www.nocobase.com/zh-CN/blog/open-source-ai-platforms-individuals-teams/)
+* [企业 AI 转型：10 个支持自托管的开源项目推荐](https://www.nocobase.com/zh-CN/blog/open-source-enterprise-ai-platforms-github/)
+* [从 AI Coding 到应用治理：企业如何管理不断增长的内部应用？](https://www.nocobase.com/zh-CN/blog/from-ai-coding-to-application-governance/)
