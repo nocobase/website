@@ -1,0 +1,71 @@
+---
+// Production-only GA4 base instrumentation for legacy V2 site (nocode.nocobase.com).
+// Keeps cookie_domain unified with V3 (*.nocobase.com) and tags site_version='v2' + client_env.
+const ALLOWED_HOSTS = [
+  'nocode.nocobase.com',
+  'www.nocobase.com',
+  'nocobase.com',
+  'nocobase.ru',
+];
+const GA4_ID = 'G-237XXSVYHE';
+const boot = `(() => {
+  var HOSTS = ${JSON.stringify(ALLOWED_HOSTS)};
+  var host = (location.hostname || '').toLowerCase();
+  if (HOSTS.indexOf(host) === -1) return;
+
+  var detectClientEnv = function () {
+    try {
+      var ua = navigator.userAgent || '';
+      var w = screen && screen.width || 0;
+      var h = screen && screen.height || 0;
+      var badRes = (w === 1280 && h === 1200) || (w === 800 && h === 600) ||
+        (w === 1366 && h === 1366) || (w === 1280 && h === 1280) ||
+        (w === 1600 && h === 1600) || (w === 1280 && h === 1600);
+      var noLang = !navigator.languages || navigator.languages.length === 0;
+      if (navigator.webdriver || /HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(ua) || badRes || noLang) {
+        return 'automated';
+      }
+    } catch (_) {}
+    return 'standard';
+  };
+
+  var sectionOf = function (pathname) {
+    var segs = String(pathname || '/').split('/').filter(Boolean);
+    if (segs.length && /^(en|cn|zh|zh-cn|zh-tw|ja|ja-jp|de|fr|es|pt|id|vi|ru|ko)$/i.test(segs[0])) {
+      segs.shift();
+    }
+    return segs[0] || 'home';
+  };
+
+  var clientEnv = detectClientEnv();
+  var cookieDomain = (host === 'nocobase.com' || host.slice(-13) === '.nocobase.com') ? 'nocobase.com' : 'auto';
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', '${GA4_ID}', {
+    cookie_domain: cookieDomain,
+    send_page_view: false,
+  });
+  window.gtag('set', 'user_properties', {
+    client_env: clientEnv,
+    site_version: 'v2',
+  });
+  window.gtag('event', 'page_view', {
+    site_app: 'legacy_v2',
+    site_version: 'v2',
+    page_lang: (document.documentElement.lang || 'en').trim(),
+    site_section: sectionOf(location.pathname),
+    client_env: clientEnv,
+    page_location: location.href,
+    page_path: location.pathname,
+    page_title: document.title,
+  });
+
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
+  document.head.appendChild(s);
+})();`;
+---
+<script is:inline set:html={boot}></script>

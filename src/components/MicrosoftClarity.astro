@@ -1,5 +1,7 @@
 <script is:inline type="text/javascript">
   (function(c, l, a, r, i, t, y) {
+    var host = (location.hostname || '').toLowerCase();
+    if (['nocode.nocobase.com', 'www.nocobase.com', 'nocobase.com', 'nocobase.ru'].indexOf(host) === -1) return;
     c[a] = c[a] || function() { (c[a].q = c[a].q || []).push(arguments); };
     t = l.createElement(r);
     t.async = 1;
