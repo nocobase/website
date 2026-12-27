@@ -4,6 +4,7 @@ import HreflangLinks from "../components/HreflangLinks.astro";
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import DocSearch from "../components/DocSearch.astro";
 import MicrosoftClarity from "../components/MicrosoftClarity.astro";
+import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getGithubStarLabel } from "../utils/github-stars";
 
 const year = new Date().getFullYear();
@@ -402,20 +403,7 @@ const githubStars = await getGithubStarLabel();
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"/>
     <!--  END Brevo Form -->
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script
-      type="text/javascript"
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-237XXSVYHE"></script>
-    <script type="text/javascript">
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "G-237XXSVYHE");
-    </script>
+    <GoogleAnalytics />
 
   </head>
 
