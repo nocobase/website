@@ -138,8 +138,10 @@ const boot = String.raw`(() => {
 
   window.nbTrack = function (eventName, params) {
     if (!eventName || typeof window.gtag !== 'function') return;
-    if (eventName === 'engaged_read' && attr.ms.indexOf('er') === -1) {
-      attr.ms.push('er');
+    var code = eventName === 'engaged_read' ? 'er' : eventName === 'demo_launch' ? 'dm' : '';
+    if (code && attr.ms.indexOf(code) === -1) {
+      attr.ms.push(code);
+      if (attr.ms.length > 16) attr.ms = attr.ms.slice(-16);
       writeCookie('nb_attr', JSON.stringify(attr), 7776000);
     }
     try {
@@ -188,19 +190,27 @@ const boot = String.raw`(() => {
     if (!el) return;
     var href = el.getAttribute('href') || '';
     var ctaId = el.getAttribute('data-track-cta') || '';
+    var isDemo = /demo[a-z0-9-]*\.nocobase\.com/i.test(href);
     if (!ctaId && href) {
       if (/github\.com\/nocobase/i.test(href)) ctaId = 'github';
-      else if (/demo\.nocobase\.com/i.test(href)) ctaId = 'demo';
+      else if (isDemo) ctaId = 'demo';
       else if (/\/(pricing|commercial)\b/i.test(href)) ctaId = 'pricing';
       else if (/\/contact\b/i.test(href)) ctaId = 'contact';
       else if (/\/partner\b|\/find-partner\b/i.test(href)) ctaId = 'partner';
       else if (/customer\.nocobase\.com/i.test(href)) ctaId = 'customer_portal';
     }
+    var label = (el.textContent || '').trim().slice(0, 60);
+    if (isDemo || ctaId === 'demo') {
+      window.nbTrack('demo_launch', {
+        demo_url: href.slice(0, 200),
+        demo_label: label,
+      });
+    }
     if (!ctaId) return;
     window.nbTrack('cta_click', {
       cta_id: ctaId,
       cta_href: href.slice(0, 200),
-      cta_text: (el.textContent || '').trim().slice(0, 60),
+      cta_text: label,
     });
   });
 })();`;
