@@ -1,14 +1,14 @@
 {
   "id": 1348,
-  "title": "NocoBase v2.4.0-alpha.28",
-  "title_cn": "NocoBase v2.4.0-alpha.28",
-  "title_ja": null,
+  "title": "NocoBase v2.4.0-alpha.28: Fixed a failure when creating a portal from a template downloaded from npm",
+  "title_cn": "NocoBase v2.4.0-alpha.28：修复了使用从 npm 下载的模板创建门户时失败的问题",
+  "title_ja": "NocoBase v2.4.0-alpha.28：npm からダウンロードしたテンプレートを使用してポータルを作成すると、作成に失敗する問題を修正しました",
   "description": "Release Note of v2.4.0-alpha.28",
   "description_cn": "v2.4.0-alpha.28 更新日志",
   "description_ja": null,
   "slug": "v2.4.0-alpha.28",
-  "publishedAt": null,
-  "status": "drafted",
+  "publishedAt": "2026-12-27T16:00:00.000Z",
+  "status": "published",
   "tags": [
     {
       "createdAt": "2024-06-18T06:25:03.110Z",
@@ -39,17 +39,46 @@
       }
     }
   ],
-  "sub_tags": [],
+  "sub_tags": [
+    {
+      "createdAt": "2025-01-22T06:50:37.402Z",
+      "updatedAt": "2026-06-24T12:43:08.688Z",
+      "id": 115,
+      "title": "Alpha",
+      "title_cn": null,
+      "sort": 114,
+      "description": null,
+      "description_cn": null,
+      "displayOnPage": null,
+      "slug": null,
+      "displayOnBlog": null,
+      "keywords": null,
+      "keywords_cn": null,
+      "title_ja": null,
+      "description_ja": null,
+      "keywords_ja": null,
+      "displayOnAiBlueprint": false,
+      "displayOnAiBlueprintPage": false,
+      "createdById": 9,
+      "updatedById": 9,
+      "article_sub_tags": {
+        "createdAt": "2026-12-28T15:29:09.755Z",
+        "updatedAt": "2026-12-28T15:29:09.755Z",
+        "articles_id": 1348,
+        "tags_id": 115
+      }
+    }
+  ],
   "category": null,
   "cover": null,
   "hideOnListPage": false,
-  "hideOnBlog": false,
-  "hideDetailPage": false,
+  "hideOnBlog": true,
+  "hideDetailPage": true,
   "about": null,
   "mentions": null,
   "author": "nocobase [bot]",
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-28T07:24:55.755Z"
+  "updatedAt": "2026-12-28T15:29:09.733Z"
 }

@@ -8,7 +8,7 @@
   "description_ja": "Intercom と NocoSupport の AI による顧客対応、SLA 管理、開発チームとの連携、10 人のチームでの利用費用を比較します。",
   "slug": "intercom-vs-nocosupport",
   "publishedAt": "2026-12-27T16:00:00.000Z",
-  "status": "drafted",
+  "status": "published",
   "tags": [
     {
       "createdAt": "2024-07-09T12:38:10.829Z",
@@ -41,7 +41,23 @@
   ],
   "sub_tags": [],
   "category": null,
-  "cover": null,
+  "cover": {
+    "createdAt": "2026-12-28T15:12:18.799Z",
+    "updatedAt": "2026-12-28T15:12:18.807Z",
+    "id": 2758,
+    "title": "en2",
+    "filename": "en2-ktynmi.jpg",
+    "extname": ".jpg",
+    "size": 279188,
+    "mimetype": "image/jpeg",
+    "meta": {},
+    "path": "",
+    "url": "https://static-docs.nocobase.com/en2-ktynmi.jpg",
+    "preview": "https://static-docs.nocobase.com/en2-ktynmi.jpg",
+    "storageId": 2,
+    "createdById": 22,
+    "updatedById": 22
+  },
   "hideOnListPage": false,
   "hideOnBlog": true,
   "hideDetailPage": false,
@@ -51,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-28T14:54:07.403Z"
+  "updatedAt": "2026-12-28T15:15:08.172Z"
 }

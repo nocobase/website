@@ -219,3 +219,17 @@ Consider **NocoSupport** if your team primarily provides B2B technical support, 
 NocoSupport is still in beta. You can [try it online](https://www.nocobase.com/solution-support/) to see how ticket handling works, or get the source code from [GitHub](https://github.com/nocobase/NocoSupport) to deploy and test it yourself.
 
 If you found this article helpful, feel free to share it with colleagues and friends who are evaluating customer support systems.
+
+
+**Further Reading**
+
+* [Zendesk vs. NocoSupport: Which Is Better for B2B Customer Support? ](https://www.nocobase.com/blog/zendesk-vs-nocosupport/)
+* [Chatwoot vs. NocoSupport: Open-Source Customer Support Software Compared](https://www.nocobase.com/blog/chatwoot-vs-nocosupport/)
+* [ServiceNow ITAM vs. NocoITAM: Enterprise vs. Open-Source IT Asset Management](https://www.nocobase.com/blog/servicenow-itam-vs-nocoitam/)
+* [Snipe-IT vs. NocoITAM: Open-Source IT Asset Management Comparison](https://www.nocobase.com/blog/snipe-it-vs-nocoitam/)
+* [InvGate vs NocoITAM: IT Asset Management Features, AI, and Pricing Compared](https://www.nocobase.com/blog/invgate-vs-nocoitam/)
+* [How to Keep Enterprise Internal Systems Built with Coding Agents Secure, Governable, and Maintainable](https://www.nocobase.com/blog/govern-ai-built-internal-apps/)
+* [Twenty vs. NocoCRM: Open-Source AI CRM Comparison](https://www.nocobase.com/blog/twenty-vs-nococrm/)
+* [7 Open-Source and Self-Hosted AI Platforms for Secure Business AI](https://www.nocobase.com/blog/secure-ai-platforms-for-business/)
+* [24 Open Source AI Platforms for Individuals and Teams](https://www.nocobase.com/blog/open-source-ai-platforms-individuals-teams/)
+* [10 Open-Source Enterprise AI Platforms You Can Self-Host](https://www.nocobase.com/blog/open-source-enterprise-ai-platforms-github/)

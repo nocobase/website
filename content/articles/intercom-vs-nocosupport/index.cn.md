@@ -219,3 +219,18 @@ NocoSupport 采用 [NocoBase License](https://github.com/nocobase/NocoSupport/bl
 目前，NocoSupport 仍处于 Beta 阶段。你可以通过[在线体验](https://www.nocobase.com/zh-CN/solution-support/)了解实际的工单处理流程，也可以从 [GitHub](https://github.com/nocobase/NocoSupport) 获取源码，自行部署和测试。
 
 如果这篇文章对你有所帮助，也欢迎分享给正在进行客服系统选型的同事和朋友。
+
+
+
+**相关阅读**
+
+* [Zendesk vs NocoSupport：B2B 客户支持全流程与成本对比](https://www.nocobase.com/zh-CN/blog/zendesk-vs-nocosupport/)
+* [Chatwoot vs. NocoSupport：两款开源客服系统的功能与使用成本对比](https://www.nocobase.com/zh-CN/blog/chatwoot-vs-nocosupport/)
+* [ServiceNow ITAM vs. NocoITAM：企业级与开源 IT 资产管理系统对比](https://www.nocobase.com/zh-CN/blog/servicenow-itam-vs-nocoitam/)
+* [Snipe-IT vs. NocoITAM：两款开源 IT 资产管理系统的功能与 AI 对比](https://www.nocobase.com/zh-CN/blog/snipe-it-vs-nocoitam/)
+* [InvGate vs. NocoITAM：商业 IT 资产管理平台与开源 Agent 资产管理的对比](https://www.nocobase.com/zh-CN/blog/invgate-vs-nocoitam/)
+* [如何让 Coding Agent 开发的企业内部系统长期安全、可控、可维护](https://www.nocobase.com/zh-CN/blog/govern-ai-built-internal-apps/)
+* [Twenty vs. NocoCRM：开源 AI CRM 功能、自动化与定价对比](https://www.nocobase.com/zh-CN/blog/twenty-vs-nococrm/)
+* [企业如何安全地使用 AI？7 款开源与自托管平台推荐](https://www.nocobase.com/zh-CN/blog/secure-ai-platforms-for-business/)
+* [24 个开源 AI 平台盘点：个人开发、团队协作与企业部署](https://www.nocobase.com/zh-CN/blog/open-source-ai-platforms-individuals-teams/)
+* [企业 AI 转型：10 个支持自托管的开源项目推荐](https://www.nocobase.com/zh-CN/blog/open-source-enterprise-ai-platforms-github/)

@@ -219,3 +219,18 @@ NocoSupport は [NocoBase License](https://github.com/nocobase/NocoSupport/blob/
 NocoSupport は現在もベータ版です。[オンラインデモ](https://www.nocobase.com/ja-JP/solution-support/)でチケット対応の流れを確認したり、[GitHub](https://github.com/nocobase/NocoSupport) からソースコードを取得して自社環境に導入し、テストしたりできます。
 
 この記事が参考になりましたら、サポートシステムを検討中の同僚やご友人にもぜひご紹介ください。
+
+
+**関連記事**
+
+* [Zendesk vs. NocoSupport：B2B カスタマーサポートにはどちらが適しているか](https://www.nocobase.com/ja-JP/blog/zendesk-vs-nocosupport/)
+* [Chatwoot vs NocoSupport：オープンソースのカスタマーサポートシステムの機能・SLA・費用を比較](https://www.nocobase.com/ja-JP/blog/chatwoot-vs-nocosupport/)
+* [ServiceNow ITAM vs NocoITAM：IT 資産管理機能・AI・料金を比較](https://www.nocobase.com/ja-JP/blog/servicenow-itam-vs-nocoitam/)
+* [Snipe-IT vs NocoITAM：IT 資産管理機能・AI・料金を比較](https://www.nocobase.com/ja-JP/blog/snipe-it-vs-nocoitam/)
+* [InvGate vs NocoITAM：IT 資産管理機能・AI・料金を比較](https://www.nocobase.com/ja-JP/blog/invgate-vs-nocoitam/)
+* [Coding Agent で開発した企業の社内システムを長期的に安全かつ適切に管理・保守する方法](https://www.nocobase.com/ja-JP/blog/govern-ai-built-internal-apps/)
+* [Twenty vs. NocoCRM：オープンソース AI CRM の比較](https://www.nocobase.com/ja-JP/blog/twenty-vs-nococrm/)
+* [企業で AI を安全に活用するには？オープンソース・セルフホスト AI プラットフォーム 7 選](https://www.nocobase.com/ja-JP/blog/secure-ai-platforms-for-business/)
+* [24 のオープンソース AI プラットフォーム：個人・チーム・企業向け](https://www.nocobase.com/ja-JP/blog/open-source-ai-platforms-individuals-teams/)
+* [企業の AI 導入に使えるセルフホスト対応オープンソースプロジェクト 10 選](https://www.nocobase.com/ja-JP/blog/open-source-enterprise-ai-platforms-github/)
+* [AI Coding からアプリケーションガバナンスへ：増え続ける社内アプリをどう管理するか](https://www.nocobase.com/ja-JP/blog/from-ai-coding-to-application-governance/)
