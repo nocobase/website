@@ -42,18 +42,18 @@
   "sub_tags": [],
   "category": null,
   "cover": {
-    "createdAt": "2026-12-28T15:12:18.799Z",
-    "updatedAt": "2026-12-28T15:12:18.807Z",
-    "id": 2758,
-    "title": "en2",
-    "filename": "en2-ktynmi.jpg",
-    "extname": ".jpg",
-    "size": 279188,
-    "mimetype": "image/jpeg",
+    "createdAt": "2026-12-29T09:15:48.904Z",
+    "updatedAt": "2026-12-29T09:15:48.921Z",
+    "id": 2759,
+    "title": "intercom-nocosupport-2000x647-en",
+    "filename": "intercom-nocosupport-2000x647-en-0jkq5s.webp",
+    "extname": ".webp",
+    "size": 121976,
+    "mimetype": "image/webp",
     "meta": {},
     "path": "",
-    "url": "https://static-docs.nocobase.com/en2-ktynmi.jpg",
-    "preview": "https://static-docs.nocobase.com/en2-ktynmi.jpg",
+    "url": "https://static-docs.nocobase.com/intercom-nocosupport-2000x647-en-0jkq5s.webp",
+    "preview": "https://static-docs.nocobase.com/intercom-nocosupport-2000x647-en-0jkq5s.webp",
     "storageId": 2,
     "createdById": 22,
     "updatedById": 22
@@ -67,5 +67,5 @@
   "ai_generated": false,
   "ai_generated_cn": null,
   "ai_generated_ja": null,
-  "updatedAt": "2026-12-28T15:15:08.172Z"
+  "updatedAt": "2026-12-29T09:15:55.885Z"
 }
